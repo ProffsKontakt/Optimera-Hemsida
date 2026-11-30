@@ -38,6 +38,84 @@ export type NewsContent = {
 };
 
 const CONTENT: Record<string, NewsContent> = {
+  "ny-elbilspremie-2027-36-000-kronor-oavsett-inkomst": {
+    tldr: [
+      "Förslaget gäller nya bilar som köps eller leasas 2027–2028 och är inte beslutat. C har i en egen motion föreslagit att en bilbonus på 50 000 kr utreds, även för begagnade bilar.",
+      "Dagens premie ger 46 800 kr till hushåll på landsbygden med inkomst under gränsen. Av 28 262 ansökningar fram till 15 november fick 46 procent avslag.",
+      "En elbil som skaffas i år omfattas inte av förslaget. Uppfyller du villkoren för dagens premie kan du söka den nu, även för en begagnad bil.",
+    ],
+    sections: [
+      {
+        h2: "Blir det en ny elbilspremie 2027?",
+        body: [
+          "Det är inte beslutat. Moderaterna, Kristdemokraterna och Liberalerna föreslår i en gemensam budgetmotion för 2027, lämnad till riksdagen den 27 november, att en ny elbilspremie införs som ”riktas till alla oavsett inkomst och geografisk hemvist”.",
+          "Premien ska enligt motionen gälla nyregistrerade bilar som kostar upp till 550 000 kronor att köpa, eftersom köpare i det segmentet bedöms vara mest priskänsliga. Både köp och leasing ska ingå. Premien ska betalas ut med 1 000 kronor i månaden i tre år, sammanlagt 36 000 kronor, och gälla bilar som köps eller leasas under 2027 och 2028.",
+          "Partierna vill finansiera premien genom att öka anslaget för åtgärder inom EU:s sociala klimatfond med 377 miljoner kronor 2027 och 954 miljoner kronor 2028. Motionen säger inte hur premien ska sökas eller vilken myndighet som ska betala ut den.",
+        ],
+      },
+      {
+        h2: "Vad betyder en ny regering för elbilspremien?",
+        body: [
+          "M, C, KD och L har skrivit en inriktningsöverenskommelse för den regering de vill bilda tillsammans. Där står att ett elektrifieringsmål ska införas för att, tillsammans med andra åtgärder, öka försäljningen av elfordon, ”bland annat genom att elbilspremien breddas”. Hur premien ska breddas framgår inte.",
+          "Centerpartiet har inte skrivit under budgetmotionen från M, KD och L. I en egen motion den 26 november vill C att regeringen utreder möjligheten att införa ”en bilbonus på 50 000 kronor för elbilar eller gasbilar”, som även ska gälla begagnade miljöbilar ”till en kostnad om max 500 000 kronor”. C vill också att regeringen överväger miljöleasing av nya och begagnade el- och gasbilar.",
+          "Förslagen går alltså isär. M, KD och L vill ge 36 000 kronor för nya bilar, medan C vill utreda en större bonus som också gäller begagnade bilar. Enligt överenskommelsen ska regeringen söka stöd för sin budget genom förhandlingar i riksdagens finansutskott. Vad en ny regering till slut föreslår är inte känt.",
+        ],
+      },
+      {
+        h2: "Vilka villkor gäller för elbilspremien i dag?",
+        body: [
+          "Dagens elbilspremie går att söka hos Naturvårdsverket sedan den 18 mars 2026. Den gäller hushåll som bor i premiens stödområde, som omfattar Sveriges landsbygdskommuner och områden i andra kommuner som SCB klassar som landsbygd.",
+          "Hushållets inkomst får vara högst 80 procent av medelinkomsten i Sverige, justerat efter hur många personer inkomsterna ska räcka till, och ingen i hushållet får betala statlig inkomstskatt. Enligt Naturvårdsverkets exempel är gränsen 372 000 kronor om året för en vuxen, 561 720 kronor för två vuxna och 911 400 kronor för två vuxna med två barn.",
+          "Premien gäller köp eller leasing av en elbil, inte laddhybrid, och både nya och begagnade bilar. Vid köp ska bilen kosta 64 800–450 000 kronor, och vid leasing ska månadskostnaden vara 1 800–4 600 kronor. Ingen i hushållet får ha ägt eller leasat en elbil eller laddhybrid de senaste 12 månaderna, och premien går bara att få en gång.",
+          "För ansökningar till och med den 30 juni 2028 är premien 46 800 kronor, som betalas ut varje månad i 36 månader. Har hushållet en inkomst under 50 procent av medelinkomsten kan det också få ett starttillägg på 18 000 kronor. Premien finansieras till 75 procent av EU:s sociala klimatfond.",
+          "Fram till den 15 november hade Naturvårdsverket fått 28 262 ansökningar. Av dem hade 14 736 beviljats och 13 028 fått avslag, vilket motsvarar 46 procent av ansökningarna.",
+        ],
+      },
+      {
+        h2: "Vad vill de andra partierna med elbilspremien?",
+        body: [
+          "Socialdemokraterna vill i sin budgetmotion lägga 200 miljoner kronor mer på stödet, så att fler kan köpa eller leasa en elbil. Partiet vill att regeringen ser över hur stödkriterierna kan breddas, till exempel genom att premien blir tillgänglig på fler platser i landet eller att inkomstkraven ses över, och att ett bättre system finns på plats den 1 juli 2027.",
+          "Miljöpartiet vill öka anslaget med 750 miljoner kronor så att fler hushåll i områden där kollektivtrafiken är svag kan få den inkomstprövade premien. Vänsterpartiet vill att regeringen tar fram en bredare elbilspremie som gör det möjligt för fler hushåll i hela landet att ställa om till elbil. Partiet skriver att dagens premie har kritiserats för snäva och krångliga villkor.",
+          "Sverigedemokraternas budgetmotion nämner inte elbilspremien. Samtliga förslag är motioner till riksdagen, inte beslut.",
+        ],
+      },
+      {
+        h2: "Vad betyder det för din kalkyl?",
+        body: [
+          "Räkna inte med den nya premien än. Den är ett förslag, och enligt motionen gäller den bilar som köps eller leasas under 2027 och 2028. En elbil som skaffas i år omfattas alltså inte av förslaget som det är skrivet, och hur premien ska sökas är inte bestämt.",
+          "Uppfyller du villkoren för dagens premie kan du söka den redan nu, även för en begagnad elbil. Den ger 46 800 kronor, mer än de 36 000 kronor som M, KD och L föreslår. Du kan söka före köpet eller senast två månader efter att du har skaffat bilen. Motionen säger inte om de två premierna ska gå att kombinera.",
+          "Ska bilen laddas hemma med en laddbox ger installationen grönt avdrag, skattereduktion för grön teknik, om du anlitar ett företag. Avdraget är 50 procent av kostnaden för arbete och material och högst 50 000 kronor per person och år, sammanlagt för laddningspunkter, solceller och batterier som lagrar egen el. För solceller är avdraget 15 procent och för batterierna 50 procent.",
+        ],
+        bullets: [
+          "Förslaget: 1 000 kr i månaden i tre år, 36 000 kr, för nya bilar upp till 550 000 kr som köps eller leasas 2027–2028. Inte beslutat.",
+          "I dag: 46 800 kr för hushåll i stödområdet under inkomstgränsen, för nya och begagnade elbilar som kostar högst 450 000 kr.",
+          "Laddbox: grönt avdrag med 50 procent av arbete och material, högst 50 000 kr per person och år.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Blir det en ny elbilspremie 2027?",
+        a: "Det är inte beslutat. M, KD och L föreslår i sin budgetmotion 1 000 kronor i månaden i tre år, sammanlagt 36 000 kronor, för nya bilar upp till 550 000 kronor som köps eller leasas 2027 och 2028 – oavsett inkomst och bostadsort. I överenskommelsen mellan M, C, KD och L står att elbilspremien ska breddas, men inte hur.",
+      },
+      {
+        q: "Kan man få elbilspremie vid leasing?",
+        a: "Ja. Dagens premie gäller både köp och leasing av elbil, och vid leasing ska månadskostnaden vara 1 800–4 600 kronor. Även den premie som M, KD och L föreslår för 2027 och 2028 ska gälla både köp och leasing, men den är inte beslutad.",
+      },
+      {
+        q: "Gäller elbilspremien begagnad bil?",
+        a: "Ja, dagens premie gäller både nya och begagnade elbilar som kostar 64 800–450 000 kronor. Förslaget från M, KD och L gäller bara nyregistrerade bilar, medan Centerpartiet vill utreda en bilbonus som även gäller begagnade miljöbilar.",
+      },
+      {
+        q: "Vilken inkomst får man ha för elbilspremie 2026?",
+        a: "Hushållets inkomst får vara högst 80 procent av medelinkomsten, justerat efter hushållets storlek, och ingen i hushållet får betala statlig inkomstskatt. Enligt Naturvårdsverket är gränsen 372 000 kronor om året för en vuxen och 561 720 kronor för två vuxna. För de flesta utgår myndigheten från inkomsterna 2025 i Skatteverkets beslut om slutlig skatt.",
+      },
+      {
+        q: "Vilka villkor gäller för elbilspremien?",
+        a: "Du ska bo i stödområdet, som omfattar landsbygdskommuner och områden som SCB klassar som landsbygd, och hushållet ska klara inkomstgränsen. Bilen ska vara en elbil, inte laddhybrid, och ingen i hushållet får ha ägt eller leasat en elbil eller laddhybrid de senaste 12 månaderna. Premien går bara att få en gång, och bilen får inte användas i näringsverksamhet.",
+      },
+    ],
+  },
   "kommer-60-oringen-tillbaka-centerpartiet-kristersson-regering": {
     tldr: [
       "Skattereduktionen var 60 öre per inmatad kWh, högst 18 000 kr per år, och gäller inte el som matas in från 1 januari 2026. Deklarationen 2027 blir den första utan.",

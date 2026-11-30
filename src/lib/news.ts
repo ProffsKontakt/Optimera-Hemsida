@@ -79,6 +79,85 @@ export type NewsArticle = {
 
 export const NEWS: NewsArticle[] = [
   {
+    slug: "ny-elbilspremie-2027-36-000-kronor-oavsett-inkomst",
+    status: "published",
+    title:
+      "Blir det en ny elbilspremie 2027? M, KD och L föreslår 36 000 kronor oavsett inkomst och bostadsort",
+    excerpt:
+      "Blir det en ny elbilspremie 2027? Inget är beslutat. I en gemensam budgetmotion föreslår M, KD och L 1 000 kronor i månaden i tre år till den som köper eller leasar en ny elbil för högst 550 000 kronor – utan krav på inkomst eller bostadsort. I överenskommelsen inför en ny regering med C står att elbilspremien ska breddas. Här är förslagen, vilka villkor som gäller för dagens premie och vad det betyder om du funderar på elbil.",
+    category: "Stöd & avdrag",
+    publishedAt: "2026-11-30",
+    updatedAt: "2026-11-30",
+    readTimeMin: 6,
+    image: {
+      src: "/news/ny-elbilspremie-2027-36-000-kronor-oavsett-inkomst-grafik.jpg",
+      alt: "Grafik: Blir det en ny elbilspremie 2027? M, KD och L föreslår 36 000 kronor på tre år för nya bilar upp till 550 000 kronor som skaffas 2027–2028. Dagens premie ger 46 800 kronor på landsbygden under en inkomstgräns, 46 procent av 28 262 ansökningar fick avslag fram till 15 november och C vill utreda en bilbonus på 50 000 kronor",
+      credit: "Grafik: Optimera Energi · Källa: Sveriges riksdag, Naturvårdsverket",
+    },
+    searchPhrases: [
+      "ny elbilspremie 2027",
+      "elbilspremie 2027",
+      "elbilspremie ny regering",
+      "ny regering elbil",
+      "elbilspremie leasing",
+      "elbilspremie begagnad bil",
+      "elbilspremie 2026 inkomst",
+      "elbilspremien villkor",
+    ],
+    sources: [
+      {
+        title: "Budgetmotion 2027 (motion 2026/27:2981 av Mattias Karlsson m.fl., M, KD, L)",
+        publisher: "Sveriges riksdag",
+        url: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/budgetmotion-2027_he022981/",
+      },
+      {
+        title: "Regeringens inriktning – utgångspunkter (inriktningsöverenskommelse mellan M, C, KD och L)",
+        publisher: "Centerpartiet",
+        url: "https://www.centerpartiet.se/download/18.4e79d75f1a217be647248f6/1795796828079/Inriktningoverenskommelse.pdf",
+      },
+      {
+        title: "Villkor för elbilspremien",
+        publisher: "Naturvårdsverket",
+        url: "https://www.naturvardsverket.se/bidrag/elbilspremien/villkor-for-elbilspremien/",
+      },
+      {
+        title: "Om elbilspremien – statistik över ansökningar 18 mars–15 november 2026",
+        publisher: "Naturvårdsverket",
+        url: "https://www.naturvardsverket.se/bidrag/elbilspremien/om-elbilspremien/",
+      },
+      {
+        title: "Klimat och energi (motion 2026/27:2535 av Rickard Nordin m.fl., C)",
+        publisher: "Sveriges riksdag",
+        url: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/klimat-och-energi_he022535/",
+      },
+      {
+        title: "En budget som tar Sverige på allvar (motion 2026/27:2942 av Magdalena Andersson m.fl., S)",
+        publisher: "Sveriges riksdag",
+        url: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/en-budget-som-tar-sverige-pa-allvar_he022942/",
+      },
+      {
+        title: "Miljöpartiets budgetmotion för 2027 (motion 2026/27:2940 av Amanda Lind m.fl., MP)",
+        publisher: "Sveriges riksdag",
+        url: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/miljopartiets-budgetmotion-for-2027-_he022940/",
+      },
+      {
+        title: "Transporteffektivt och hållbart samhälle (motion 2026/27:2172 av Malin Östh m.fl., V)",
+        publisher: "Sveriges riksdag",
+        url: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/transporteffektivt-och-hallbart-samhalle_he022172/",
+      },
+      {
+        title: "Sverigedemokraternas budgetmotion 2027 – Full fart framåt (motion 2026/27:2924 av Jimmie Åkesson, SD)",
+        publisher: "Sveriges riksdag",
+        url: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/sverigedemokraternas-budgetmotion-2027-full-fart_he022924/",
+      },
+      {
+        title: "Så fungerar skattereduktionen för grön teknik",
+        publisher: "Skatteverket",
+        url: "https://www.skatteverket.se/privat/fastigheterochbostad/gronteknik/safungerarskattereduktionenforgronteknik.4.676f4884175c97df4192870.html",
+      },
+    ],
+  },
+  {
     slug: "kommer-60-oringen-tillbaka-centerpartiet-kristersson-regering",
     status: "published",
     title:
