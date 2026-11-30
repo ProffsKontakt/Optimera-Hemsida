@@ -787,7 +787,7 @@ export const QUESTIONS: SolarQuestion[] = [
         label: "Räkna på ditt hus i kalkylatorn"
       }
     ],
-    updatedAt: "2026-10-03"
+    updatedAt: "2026-11-30"
   },
   {
     slug: "skugga-pa-solceller",
@@ -799,8 +799,8 @@ export const QUESTIONS: SolarQuestion[] = [
       {
         h2: "Därför slår skugga hårt",
         paragraphs: [
-          "I en seriekoppling styrs strömmen av den svagaste länken. Även när panelen bara är delvis skuggad, till exempel över en enda cell, påverkas därför en större del av den, ibland hela panelen. Panelerna har förbikopplingsdioder, så kallade bypassdioder, som leder strömmen förbi en skuggad grupp av celler, men den gruppens el går förlorad. Sitter flera paneler i samma sträng kan en skuggad panel också dra ner de andra.",
-          "Skuggor flyttar sig över dagen och året. På vintern står solen lågt och skuggorna blir långa, men då är produktionen liten ändå."
+          "I en seriekoppling styrs strömmen av den svagaste länken. Även när panelen bara är delvis skuggad, till exempel över en enda cell, påverkas därför en större del av den, ibland hela panelen, enligt Energimyndigheten. Alla paneler har förbikopplingsdioder, så kallade bypassdioder, som leder strömmen förbi en skuggad grupp av celler, men den gruppens el går förlorad. Tillsammans med växelriktarens effektoptimering gör dioderna att ofta bara de skuggade panelerna tappar i produktion, medan de oskuggade fortsätter som vanligt, enligt Energiforsks skuggningshandbok.",
+          "Skuggor flyttar sig över dagen och året, och ju lägre solen står, desto längre blir de. Ett träd som inte skuggar panelerna på sommaren kan därför göra det på vintern, men då är solinstrålningen också som svagast."
         ]
       },
       {
@@ -810,8 +810,8 @@ export const QUESTIONS: SolarQuestion[] = [
         ],
         bullets: [
           "Lägg panelerna där det är skuggfritt, och lämna hellre en skuggad del av taket tom.",
-          "Låt skuggade paneler, eller takfall med olika riktning, gå till egna ingångar på växelriktaren. Varje ingång optimeras då för sig.",
-          "Moduloptimerare eller mikroväxelriktare styr varje panel separat, så att en skuggad panel inte drar ner resten. De kostar extra och ger fler komponenter att underhålla, så de passar främst där skugga faktiskt förekommer."
+          "Koppla paneler som skuggas samtidigt, eller takfall med olika riktning, till en egen ingång på växelriktaren. Varje ingång optimeras då för sig. Blandas skuggade och oskuggade paneler på samma ingång förbikopplas de skuggade ofta och bidrar inte alls, enligt Energiforsk.",
+          "Moduloptimerare eller mikroväxelriktare styr varje panel separat. Enligt Energiforsk kan de göra nytta vid splittrad skugga, till exempel från träd, men de är verkningslösa mot vissa skarpa skuggor, till exempel från kanter. De kostar extra och ger mer underhåll, enligt Energimyndigheten, så de passar främst där skugga faktiskt förekommer."
         ]
       }
     ],
@@ -829,9 +829,14 @@ export const QUESTIONS: SolarQuestion[] = [
         url: "https://www.energimyndigheten.se/effektiv-energianvandning/guider/solelportalen/har-mitt-hus-ratt-forutsattningar/sa-undersoker-du-forutsattningarna/"
       },
       {
-        title: "Solceller växelriktare (test)",
-        publisher: "Energimyndigheten",
-        url: "https://www.energimyndigheten.se/effektiv-energianvandning/tester/tester-a-o/solceller-vaxelriktare/"
+        title: "Skuggningshandbok – Design av solcellssystem för minimerad inverkan av skuggning (rapport 2017:385)",
+        publisher: "Energiforsk",
+        url: "https://energiforsk.se/media/28623/skuggningshandbok-energiforskrapport-2017-385.pdf"
+      },
+      {
+        title: "Välj en anläggning som passar dina behov",
+        publisher: "Energimyndigheten (Solelportalen)",
+        url: "https://www.energimyndigheten.se/effektiv-energianvandning/guider/solelportalen/hur-stor-anlaggning-passar-mig/valj-en-anlaggning-som-passar-dina-behov/"
       },
       {
         title: "Långtidstest av solcellssystem för villatak",
@@ -861,7 +866,7 @@ export const QUESTIONS: SolarQuestion[] = [
         label: "Tjänst: solpaneler"
       }
     ],
-    updatedAt: "2026-10-03"
+    updatedAt: "2026-11-30"
   },
   {
     slug: "vad-gor-en-vaxelriktare",
@@ -877,7 +882,7 @@ export const QUESTIONS: SolarQuestion[] = [
         ],
         bullets: [
           "Omvandlar likström (DC) från panelerna till växelström (AC). Nya växelriktare har en verkningsgrad på omkring 98 procent.",
-          "Söker hela tiden den arbetspunkt där panelerna ger mest effekt, så kallad MPPT. Har den flera sådana ingångar kan takfall med olika riktning eller skugga styras var för sig.",
+          "Söker hela tiden den arbetspunkt där panelerna ger mest effekt, så kallad MPPT. En växelriktare har vanligen en eller flera sådana effektoptimerare, och paneler som skuggas samtidigt kan då kopplas till en egen ingång och styras för sig.",
           "Har ett skydd som hindrar anläggningen från att mata ut el på nätet vid strömavbrott. En vanlig anläggning ger därför ingen el vid avbrott; det kräver batteri och särskild styrutrustning.",
           "Visar produktion och eventuella larm, så att du kan följa att anläggningen fungerar."
         ]
@@ -885,9 +890,9 @@ export const QUESTIONS: SolarQuestion[] = [
       {
         h2: "Typer och livslängd",
         paragraphs: [
-          "I villor är en central växelriktare vanligast. Alternativen är mikroväxelriktare på varje panel eller optimerare på panelerna. Till ett batteri kan man använda en hybridväxelriktare, som hanterar både solel och batteri.",
-          "Energimyndigheten anger att en växelriktare bör ha minst 5 års produktgaranti och en livslängd på cirka 15 år eller mer, medan panelerna håller 25–30 år. En kostnadsbedömning som Energimyndigheten publicerade 2018 räknar med byte efter typiskt 15 år. Sveriges äldsta solcellsanläggning, från 1984 i Huvudsta, ger i dag något mer el än när den byggdes, eftersom växelriktarna bytts mot effektivare.",
-          "Tänk också på placeringen. Växelriktaren kan surra något, och Fraunhofer ISE rekommenderar att den monteras utanför sovrum och vardagsrum."
+          "Oftast har anläggningen en gemensam växelriktare. Ibland används i stället mikroväxelriktare på varje panel eller optimerare på panelerna, framför allt för att minska förlusterna vid skugga. Till ett batteri finns produkter med en integrerad växelriktare, ofta kallad hybridväxelriktare, som kopplar samman solcellerna och batteriet.",
+          "Energimyndigheten anger att en växelriktare bör ha minst 5 års produktgaranti och en livslängd på cirka 15 år eller mer, medan panelerna bör hålla cirka 25 år eller mer. En kostnadsbedömning som Energimyndigheten publicerade 2018 räknar med byte efter typiskt 15 år. Sveriges äldsta solcellsanläggning, från 1984 i Huvudsta, ger i dag något mer el än när den byggdes, eftersom växelriktarna bytts mot effektivare.",
+          "Tänk också på placeringen. Växelriktaren ger ofta ifrån sig ett hörbart ljud, och Fraunhofer ISE skriver att den bör monteras utanför vardagsrum och sovrum."
         ]
       }
     ],
@@ -917,12 +922,22 @@ export const QUESTIONS: SolarQuestion[] = [
         url: "https://www.energimyndigheten.se/globalassets/fornybart/solenergi/ovriga-rapporter/teknisk-ekonomisk-kostnadsbedomning-av-solceller-i-sverige.pdf"
       },
       {
+        title: "Skuggningshandbok – Design av solcellssystem för minimerad inverkan av skuggning (rapport 2017:385)",
+        publisher: "Energiforsk",
+        url: "https://energiforsk.se/media/28623/skuggningshandbok-energiforskrapport-2017-385.pdf"
+      },
+      {
+        title: "Koppla batterier till solcellerna",
+        publisher: "Energimyndigheten (Solelportalen)",
+        url: "https://www.energimyndigheten.se/effektiv-energianvandning/guider/solelportalen/hur-stor-anlaggning-passar-mig/batterier-kopplat-till-solceller/"
+      },
+      {
         title: "Drift och underhåll av din solcellsanläggning",
         publisher: "Energimyndigheten",
         url: "https://www.energimyndigheten.se/effektiv-energianvandning/guider/solelportalen/drift-och-underhall-av-din-solcellsanlaggning/"
       },
       {
-        title: "Aktuelle Fakten zur Photovoltaik in Deutschland (version 20.8.2026)",
+        title: "Aktuelle Fakten zur Photovoltaik in Deutschland (Fassung vom 11.11.2026)",
         publisher: "Fraunhofer ISE",
         url: "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/aktuelle-fakten-zur-photovoltaik-in-deutschland.pdf"
       }
@@ -944,7 +959,7 @@ export const QUESTIONS: SolarQuestion[] = [
         label: "Solcellsbatteri: pris, storlek och märken"
       }
     ],
-    updatedAt: "2026-10-03"
+    updatedAt: "2026-11-30"
   },
   {
     slug: "hur-mycket-el-producerar-solceller",
