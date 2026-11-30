@@ -1276,6 +1276,10 @@ export const CONCEPTS: BatteryConcept[] = [
     ],
     faq: [
       {
+        q: "När börjar kvartspris på el?",
+        a: "Det har redan börjat. Elbörsens dagen före-marknad gick över till 15-minuterspriser den 30 september 2025, med första leveransdag den 1 oktober 2025, enligt Svenska kraftnät. Om du själv betalar per kvart beror på ditt elavtal."
+      },
+      {
         q: "Kvartspris eller rörligt – vad ska jag välja?",
         a: "Med rörligt menas oftast månadspris. Kvartspris lönar sig om du kan flytta en betydande del av förbrukningen till billiga tider, till exempel med batteri, styrd värmepump eller elbilsladdning. Kan du inte styra något är månadspris enklare och ger mindre risk."
       },
@@ -1302,6 +1306,9 @@ export const CONCEPTS: BatteryConcept[] = [
     ],
     searchPhrases: [
       "kvartspris el",
+      "vad är kvartspris el",
+      "vad betyder kvartspris på el",
+      "när börjar kvartspris på el",
       "kvartspris eller rörligt",
       "kvartspris eller månadspris",
       "15 minuters pris el",
@@ -1372,7 +1379,7 @@ export const CONCEPTS: BatteryConcept[] = [
         label: "Guide: Så jämför du elavtal"
       }
     ],
-    updatedAt: "2026-10-26"
+    updatedAt: "2026-11-30"
   },
   {
     slug: "effektavgift",
@@ -1443,15 +1450,22 @@ export const CONCEPTS: BatteryConcept[] = [
       },
       {
         q: "Tas effekttarifferna bort?",
-        a: "Kravet är borttaget, men inte avgifterna i sig. Ei upphävde i juni 2026 föreskrifterna som krävde effekttariffer i alla nät senast 2027. Nätbolagen bestämmer nu själva: Ellevio och Mälarenergi har tagit bort sina, Vattenfall Eldistribution har pausat sitt införande och till exempel Sollentuna Energi & Miljö har kvar sin."
+        a: "Kravet är borta, men inte avgifterna i sig. Ei upphävde i juni 2026 föreskrifterna som krävde effekttariffer i alla nät senast 2027. Nätbolagen bestämmer nu själva: Ellevio och Mälarenergi har tagit bort sina, Vattenfall Eldistribution har pausat sitt införande och till exempel Sollentuna Energi & Miljö har kvar sin."
       },
       {
         q: "Kommer effektavgifterna tillbaka?",
         a: "Det är inte bestämt. Ei ska lämna förslag på en ny utformning av effektavgifter till regeringen senast den 12 april 2027 och vill göra avgifterna mer enhetliga och begripliga. Vad som händer efter förslaget vet inte heller Ei i dag."
+      },
+      {
+        q: "Är effektavgift lagligt?",
+        a: "Ja. Det finns inget i lagstiftningen som säger att effektavgifter är otillåtna, skriver Ei. Sedan kravet upphävdes i juni 2026 bestämmer nätbolagen själva, men avgifterna ska följa ellagen och EU:s elmarknadsförordning, som bland annat kräver att de speglar kostnaderna och är transparenta. Effektavgiften är alltså inte borttagen överallt."
       }
     ],
     searchPhrases: [
       "vad är effektavgift",
+      "är effektavgift lagligt",
+      "är effektavgift borta nu",
+      "är effektavgiften borttagen",
       "effektavgift 2026",
       "effekttariff",
       "effektavgift ellevio",
@@ -1494,7 +1508,7 @@ export const CONCEPTS: BatteryConcept[] = [
       {
         title: "Prismodell för elnätsavgiften",
         publisher: "Mälarenergi",
-        url: "https://www.malarenergi.se/elnat/effektsmart/prismodellen/"
+        url: "https://www.malarenergi.se/elnat/prismodellen/"
       },
       {
         title: "Så funkar effektavgiften",
@@ -1521,7 +1535,7 @@ export const CONCEPTS: BatteryConcept[] = [
         label: "Solcellsbatteri till villa"
       }
     ],
-    updatedAt: "2026-10-12"
+    updatedAt: "2026-11-30"
   },
   {
     slug: "peak-shaving-och-effektvakt",

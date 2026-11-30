@@ -858,7 +858,8 @@ export const QUESTIONS: SolarQuestion[] = [
       "vaderstreck-och-lutning",
       "vad-gor-en-vaxelriktare",
       "hur-mycket-el-producerar-solceller",
-      "solceller-nar-det-ar-molnigt"
+      "solceller-nar-det-ar-molnigt",
+      "vad-ar-optimerare-till-solceller"
     ],
     links: [
       {
@@ -947,7 +948,8 @@ export const QUESTIONS: SolarQuestion[] = [
       "hur-lange-haller-solceller",
       "solceller-vid-stromavbrott",
       "hur-fungerar-solceller",
-      "vad-ar-kwp"
+      "vad-ar-kwp",
+      "vad-ar-optimerare-till-solceller"
     ],
     concepts: [
       "vaxelriktare-hybrid-ac-dc",
@@ -1571,7 +1573,8 @@ export const QUESTIONS: SolarQuestion[] = [
       "solceller-pa-vintern",
       "hur-mycket-el-producerar-solceller",
       "skugga-pa-solceller",
-      "vaderstreck-och-lutning"
+      "vaderstreck-och-lutning",
+      "solceller-genom-fonster"
     ],
     updatedAt: "2026-10-03"
   },
@@ -1743,6 +1746,156 @@ export const QUESTIONS: SolarQuestion[] = [
     updatedAt: "2026-10-26"
   },
   {
+    slug: "vad-ar-optimerare-till-solceller",
+    category: "produktion-och-teknik",
+    question: "Vad är optimerare till solceller – och behövs de?",
+    description: "En optimerare styr varje solpanel för sig, så att skuggade paneler påverkar resten mindre. Den gör mest nytta vid splittrad skugga, sällan på ett skuggfritt tak.",
+    shortAnswer: "En optimerare är elektronik på varje solpanel som söker panelens bästa arbetspunkt, så att en skuggad panel påverkar de andra mindre. Enligt Energiforsk gör optimerare mest nytta vid splittrad skugga, till exempel från träd. På ett skuggfritt tak behövs de sällan.",
+    body: [
+      {
+        h2: "Vad är optimerare för solceller?",
+        paragraphs: [
+          "Panelerna kopplas vanligen i serie till strängar, och i växelriktaren sitter en eller flera effektoptimerare, så kallade MPPT, som söker den arbetspunkt där strängen ger mest effekt. En moduloptimerare gör samma sak för varje panel för sig. En mikroväxelriktare fungerar på samma sätt, men gör också om panelens likström till växelström, enligt Energiforsks skuggningshandbok."
+        ]
+      },
+      {
+        h2: "Behövs optimerare till solceller?",
+        paragraphs: [
+          "Ofta inte. Alla solpaneler har förbikopplingsdioder, och tillsammans med växelriktarens effektoptimering begränsar de enligt Energiforsk kraftigt hur mycket skugga påverkar produktionen. Ofta tappar bara de skuggade panelerna, medan resten fortsätter som vanligt.",
+          "Enligt Energiforsk kan optimerare göra nytta vid splittrad skugga, till exempel från ett träd, men de är verkningslösa mot vissa skarpa skuggor, till exempel från en kant. Installatörer rekommenderar ofta optimerare när delar av anläggningen hamnar i skugga, men de är ett extra tillbehör som kostar mer och ökar underhållet, påpekar Energimyndigheten."
+        ]
+      },
+      {
+        h2: "Solceller med optimerare eller inte – så bedömer du",
+        paragraphs: [
+          "Utgå från hur taket ser ut:"
+        ],
+        bullets: [
+          "Skuggfritt tak: optimerare gör minst nytta, eftersom de främst är till för att hantera skugga.",
+          "Skugga över delar av taket, till exempel från träd: optimerare kan göra nytta. Ibland räcker det att koppla paneler som skuggas samtidigt till en egen ingång på växelriktaren.",
+          "Optimerare mäter varje panel för sig. I Energimyndighetens långtidstest hjälpte det till att hitta trasiga paneler i ett av systemen."
+        ]
+      }
+    ],
+    searchPhrases: [
+      "vad är optimerare solceller",
+      "optimerare solceller",
+      "optimerare till solceller",
+      "behövs optimerare till solceller",
+      "solceller optimerare eller inte",
+      "hur fungerar optimerare solceller"
+    ],
+    sources: [
+      {
+        title: "Skuggningshandbok – Design av solcellssystem för minimerad inverkan av skuggning (rapport 2017:385)",
+        publisher: "Energiforsk",
+        url: "https://energiforsk.se/media/28623/skuggningshandbok-energiforskrapport-2017-385.pdf"
+      },
+      {
+        title: "Långtidstest av solcellssystem för villatak",
+        publisher: "Energimyndigheten",
+        url: "https://www.energimyndigheten.se/effektiv-energianvandning/tester/tester-a-o/langtidstest-av-solcellssystem-for-villatak/"
+      },
+      {
+        title: "Så undersöker du förutsättningarna",
+        publisher: "Energimyndigheten (Solelportalen)",
+        url: "https://www.energimyndigheten.se/effektiv-energianvandning/guider/solelportalen/har-mitt-hus-ratt-forutsattningar/sa-undersoker-du-forutsattningarna/"
+      }
+    ],
+    related: [
+      "skugga-pa-solceller",
+      "vad-gor-en-vaxelriktare",
+      "vaderstreck-och-lutning",
+      "hur-mycket-producerar-en-solpanel"
+    ],
+    concepts: [
+      "vaxelriktare-hybrid-ac-dc"
+    ],
+    links: [
+      {
+        href: "/tjanster/solpaneler",
+        label: "Tjänst: solpaneler"
+      }
+    ],
+    updatedAt: "2026-11-30"
+  },
+  {
+    slug: "solceller-genom-fonster",
+    category: "produktion-och-teknik",
+    question: "Fungerar solceller genom fönster?",
+    description: "Ja, men de ger betydligt mindre el än utomhus. Glaset släpper bara igenom en del av solenergin, och vinkeln och skugga från karmar sänker mer.",
+    shortAnswer: "Ja, en solcell laddar bakom ett fönster, men ger betydligt mindre el än utomhus. Glaset släpper bara igenom en del av solenergin, och solcellens ström sjunker i takt med ljuset. Fönstrets vinkel och skugga från karmar och spröjs drar ner ännu mer.",
+    body: [
+      {
+        h2: "Fungerar solceller genom fönster?",
+        paragraphs: [
+          "Ja. En solcellslampa eller en solcellsladdare laddas även bakom ett fönster, men glaset tar en del av ljuset. Hur mycket ljus och solenergi ett fönster släpper in anges av dess ljustransmission och solfaktor, det så kallade g-värdet. Ett lågt g-värde betyder att en låg andel av solenergin kommer in i rummet, och solskyddsglas har just låg solfaktor, enligt Glasbranschföreningen.",
+          "Det märks direkt på solcellen. Strömmen från en solcell följer ljusets intensitet linjärt, så hälften så starkt ljus ger ungefär hälften så stor ström, enligt PVEducation. Vid svagt ljus kan verkningsgraden dessutom sjunka."
+        ]
+      },
+      {
+        h2: "Laddar solceller genom fönster lika bra som utomhus?",
+        paragraphs: [
+          "Nej. Ett fönster sitter lodrätt, och ljus som träffar en yta snett sprids över en större yta, så att intensiteten per kvadratmeter blir lägre, enligt PVEducation. När Energimyndigheten anger hur mycket el solceller ger utgår myndigheten från söderläge, 30–50 graders lutning och ingen skugga.",
+          "Karmar, spröjs, gardiner och persienner skuggar också. Redan delvis skugga sänker produktionen, påpekar Energimyndigheten."
+        ]
+      },
+      {
+        h2: "Så får en solcellsladdare mest ljus bakom glas",
+        paragraphs: [
+          "Det här hjälper för till exempel en solcellslampa eller en liten laddare:"
+        ],
+        bullets: [
+          "Välj ett fönster mot söder.",
+          "Ställ solcellen nära glaset och vinkla den mot solen.",
+          "Dra undan gardiner och persienner, och ställ den utomhus när det går."
+        ]
+      }
+    ],
+    searchPhrases: [
+      "fungerar solceller genom fönster",
+      "kan solceller laddas genom fönster",
+      "solceller genom fönster",
+      "laddar solceller genom fönster",
+      "fungerar solceller bakom glas",
+      "solpanel bakom glas"
+    ],
+    sources: [
+      {
+        title: "Glas i funktion (ljustransmission och solfaktor)",
+        publisher: "Glasbranschföreningen",
+        url: "https://gbf.se/anlita-foretag/glas-och-metallentreprenad/glas-i-funktion"
+      },
+      {
+        title: "Effect of Light Intensity",
+        publisher: "PVEducation",
+        url: "https://www.pveducation.org/pvcdrom/solar-cell-operation/effect-of-light-intensity"
+      },
+      {
+        title: "Arbitrary Orientation and Tilt",
+        publisher: "PVEducation",
+        url: "https://www.pveducation.org/pvcdrom/properties-of-sunlight/arbitrary-orientation-and-tilt"
+      },
+      {
+        title: "Välj en anläggning som passar dina behov",
+        publisher: "Energimyndigheten (Solelportalen)",
+        url: "https://www.energimyndigheten.se/effektiv-energianvandning/guider/solelportalen/hur-stor-anlaggning-passar-mig/valj-en-anlaggning-som-passar-dina-behov/"
+      },
+      {
+        title: "Så undersöker du förutsättningarna",
+        publisher: "Energimyndigheten (Solelportalen)",
+        url: "https://www.energimyndigheten.se/effektiv-energianvandning/guider/solelportalen/har-mitt-hus-ratt-forutsattningar/sa-undersoker-du-forutsattningarna/"
+      }
+    ],
+    related: [
+      "solceller-pa-balkongen",
+      "vaderstreck-och-lutning",
+      "skugga-pa-solceller",
+      "solceller-nar-det-ar-molnigt"
+    ],
+    updatedAt: "2026-11-30"
+  },
+  {
     slug: "solceller-pa-platt-tak",
     category: "planering-tak-och-bygglov",
     question: "Kan man ha solceller på platt tak?",
@@ -1896,7 +2049,8 @@ export const QUESTIONS: SolarQuestion[] = [
       "anmala-solceller-till-natagaren",
       "solceller-radhus-och-brf",
       "bygglov-for-solceller",
-      "kan-solceller-borja-brinna"
+      "kan-solceller-borja-brinna",
+      "solceller-genom-fonster"
     ],
     links: [
       {
