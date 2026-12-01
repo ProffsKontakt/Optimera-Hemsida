@@ -49,7 +49,9 @@ export type NewsArticle = {
    * Bildpolicy (Julian 18/11 2026, skärpt efter upphovsrättskrav):
    * ENDAST eget material. Tillåtet är egen datagrafik ("Grafik: Optimera
    * Energi · Källa: …"), egna foton ("Foto: Optimera Energi") och egna
-   * genererade bilder utan verkliga personer, logotyper eller varumärken.
+   * genererade bilder utan verkliga personer, logotyper eller varumärken
+   * (märk dem "(genererad bild)" i credit). Nyhetsbilder ska vara färgstarka:
+   * ett eget/genererat foto av ämnet med nyckeltalen ovanpå.
    * FÖRBJUDET: bilder från nyhetsbyråer (TT, Getty m.fl.), tidningar,
    * TV-skärmdumpar, bildsök, pressbilder och mediebanker (riksdagen,
    * myndigheter, Vattenfall m.fl. – villkoren gäller redaktionellt bruk,
@@ -483,9 +485,9 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-11-15",
     readTimeMin: 6,
     image: {
-      src: "/news/forsmark-3-stopp-kortslutning-fyra-av-sex-reaktorer-grafik.jpg",
-      alt: "Grafik över läget i kärnkraften den 15 november 2026: Forsmark 2 och Oskarshamn 3 är i drift, Forsmark 3 och Ringhals 4 planeras åter 20 november, Ringhals 3 den 27 november och Forsmark 1 på full effekt efter 3 december",
-      credit: "Grafik: Optimera Energi · Källa: Vattenfall, OKG",
+      src: "/news/forsmark-3-stopp-kortslutning-fyra-av-sex-reaktorer-bild.jpg",
+      alt: "Genererad bild av ett kärnkraftverk vid kusten i solnedgång, med grafik över läget i kärnkraften den 15 november 2026: Forsmark 2 och Oskarshamn 3 är i drift, Forsmark 3 och Ringhals 4 planeras åter 20 november, Ringhals 3 den 27 november och Forsmark 1 på full effekt efter 3 december",
+      credit: "Grafik: Optimera Energi (genererad bild) · Källa: Vattenfall, OKG",
     },
     searchPhrases: [
       "forsmark 3 kortslutning",
@@ -802,9 +804,9 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-10-24",
     readTimeMin: 7,
     image: {
-      src: "/news/nar-startar-ringhals-4-igen-karnkraft-ur-drift-november-2026-grafik.jpg",
-      alt: "Tidslinje över planerade återstarter: Forsmark 1 den 17 november med 520 av 1 098 megawatt, Ringhals 3 den 18 november och Ringhals 4 den 20 november",
-      credit: "Grafik: Optimera Energi · Källa: Vattenfall",
+      src: "/news/nar-startar-ringhals-4-igen-karnkraft-ur-drift-november-2026-bild.jpg",
+      alt: "Genererad bild av ett kärnkraftverk sett över vattnet en höstdag, med tidslinje över planerade återstarter: Forsmark 1 den 17 november med 520 av 1 098 megawatt, Ringhals 3 den 18 november och Ringhals 4 den 20 november",
+      credit: "Grafik: Optimera Energi (genererad bild) · Källa: Vattenfall",
     },
     searchPhrases: [
       "när startar ringhals 4 igen",
@@ -882,9 +884,9 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-10-21",
     readTimeMin: 7,
     image: {
-      src: "/news/solcellsforetag-konkurs-garanti-forskott-2026-grafik.jpg",
-      alt: "Grafik med fyra rutor om vad som gäller när ett solcellsföretag går i konkurs: reklamationsrätten upphör, tillverkarens garanti gäller, förskott blir oftast en oprioriterad fordran och krav kan riktas mot kreditgivaren",
-      credit: "Grafik: Optimera Energi · Källa: Konsumentverket",
+      src: "/news/solcellsforetag-konkurs-garanti-forskott-2026-bild.jpg",
+      alt: "Genererad bild av en villa med halvfärdig solcellsinstallation och byggnadsställning, med grafik med fyra rutor om vad som gäller när ett solcellsföretag går i konkurs: reklamationsrätten upphör, tillverkarens garanti gäller, förskott blir oftast en oprioriterad fordran och krav kan riktas mot kreditgivaren",
+      credit: "Grafik: Optimera Energi (genererad bild) · Källa: Konsumentverket",
     },
     searchPhrases: [
       "vad händer om solcellsföretag går i konkurs",
@@ -962,9 +964,9 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-10-18",
     readTimeMin: 8,
     image: {
-      src: "/news/blir-det-extra-val-andersson-nedrostad-budget-elskatt-elstod-grafik.jpg",
-      alt: "Stapeldiagram över statsministeromröstningen om Magdalena Andersson: 99 ja, 248 nej, 0 avstår och 2 frånvarande",
-      credit: "Grafik: Optimera Energi · Källa: Sveriges riksdag",
+      src: "/news/blir-det-extra-val-andersson-nedrostad-budget-elskatt-elstod-bild.jpg",
+      alt: "Genererad bild av en hand som trycker på en röstknapp i en plenisal, med stapeldiagram över statsministeromröstningen om Magdalena Andersson: 99 ja, 248 nej, 0 avstår och 2 frånvarande",
+      credit: "Grafik: Optimera Energi (genererad bild) · Källa: Sveriges riksdag",
     },
     searchPhrases: [
       "blir det extra val",
@@ -1042,9 +1044,9 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-10-15",
     readTimeMin: 8,
     image: {
-      src: "/news/elbrist-i-vinter-svenska-kraftnat-effektbrist-elpriser-grafik.jpg",
-      alt: "Grafik över Svenska kraftnäts vinterbedömning: låg risk för effektbrist, stor risk för höga elpriser, vattenmagasinen 75,3 procent fulla vecka 41 och 1,42 kronor per kWh i elområde 4 den 1–15 oktober",
-      credit: "Grafik: Optimera Energi · Källa: Svenska kraftnät, Nord Pool",
+      src: "/news/elbrist-i-vinter-svenska-kraftnat-effektbrist-elpriser-bild.jpg",
+      alt: "Genererad bild av kraftledningar över ett snöigt landskap i skymningen, med grafik över Svenska kraftnäts vinterbedömning: låg risk för effektbrist, stor risk för höga elpriser, vattenmagasinen 75,3 procent fulla vecka 41 och 1,42 kronor per kWh i elområde 4 den 1–15 oktober",
+      credit: "Grafik: Optimera Energi (genererad bild) · Källa: Svenska kraftnät, Nord Pool",
     },
     searchPhrases: [
       "elbrist i vinter",
@@ -1196,9 +1198,9 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-10-09",
     readTimeMin: 7,
     image: {
-      src: "/news/elnatsavgift-2027-flaskhalsintakter-8-miljarder-grafik.jpg",
-      alt: "Grafik över flaskhalsintäkterna 2027: drygt 8,3 miljarder kronor totalt, varav drygt 2 miljarder sänker energiavgiften och drygt 6,3 miljarder den fasta avgiften, medan den fasta stamnätsavgiften ändå höjs med cirka 20 procent",
-      credit: "Grafik: Optimera Energi · Källa: Svenska kraftnät",
+      src: "/news/elnatsavgift-2027-flaskhalsintakter-8-miljarder-bild.jpg",
+      alt: "Genererad bild av en kraftledningsgata genom skog sedd från luften, med grafik över flaskhalsintäkterna 2027: drygt 8,3 miljarder kronor totalt, varav drygt 2 miljarder sänker energiavgiften och drygt 6,3 miljarder den fasta avgiften, medan den fasta stamnätsavgiften ändå höjs med cirka 20 procent",
+      credit: "Grafik: Optimera Energi (genererad bild) · Källa: Svenska kraftnät",
     },
     searchPhrases: [
       "elnätsavgift 2027",
@@ -1344,9 +1346,9 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-10-03",
     readTimeMin: 6,
     image: {
-      src: "/news/andersson-sonderar-igen-statsministeromrostning-tidslinje-grafik.jpg",
-      alt: "Tidslinje för regeringsbildningen i oktober 2026: sonderingsuppdraget startar 5 oktober, återrapport senast 12 oktober och statsministeromröstning tidigast 14 oktober",
-      credit: "Grafik: Optimera Energi · Källa: Sveriges riksdag",
+      src: "/news/andersson-sonderar-igen-statsministeromrostning-tidslinje-bild.jpg",
+      alt: "Genererad bild av en talarstol med mikrofoner i en korridor, med tidslinje för regeringsbildningen i oktober 2026: sonderingsuppdraget startar 5 oktober, återrapport senast 12 oktober och statsministeromröstning tidigast 14 oktober",
+      credit: "Grafik: Optimera Energi (genererad bild) · Källa: Sveriges riksdag",
     },
     searchPhrases: [
       "när blir det ny regering efter valet",
@@ -1425,9 +1427,9 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-10-03",
     readTimeMin: 6,
     image: {
-      src: "/news/regeringsbildningen-last-budgeten-12-november-elstoden-grafik.jpg",
-      alt: "Grafik om budgeten och grönt avdrag: budgeten lämnas senast 12 november, grönt avdrag 15 procent för solceller och 50 procent för batteri och laddbox, tak 50 000 kronor per person och år",
-      credit: "Grafik: Optimera Energi · Källa: Sveriges riksdag, Skatteverket",
+      src: "/news/regeringsbildningen-last-budgeten-12-november-elstoden-bild.jpg",
+      alt: "Genererad bild av ett köksbord med miniräknare och ett grannhus med solceller, med grafik om budgeten och grönt avdrag: budgeten lämnas senast 12 november, grönt avdrag 15 procent för solceller och 50 procent för batteri och laddbox, tak 50 000 kronor per person och år",
+      credit: "Grafik: Optimera Energi (genererad bild) · Källa: Sveriges riksdag, Skatteverket",
     },
     searchPhrases: [
       "grönt avdrag 2027",
@@ -1499,9 +1501,9 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-09-27",
     readTimeMin: 6,
     image: {
-      src: "/news/kina-fasar-ut-exportrabatter-batteripriser-2027-grafik.jpg",
-      alt: "Stapeldiagram över Kinas exportrabatt på batterier: 9 procent tidigare, 6 procent under 2026 och 0 procent från 1 januari 2027",
-      credit: "Grafik: Optimera Energi · Källa: Senergia",
+      src: "/news/kina-fasar-ut-exportrabatter-batteripriser-2027-bild.jpg",
+      alt: "Genererad bild av en containerhamn i soluppgången, med stapeldiagram över Kinas exportrabatt på batterier: 9 procent tidigare, 6 procent under 2026 och 0 procent från 1 januari 2027",
+      credit: "Grafik: Optimera Energi (genererad bild) · Källa: Senergia",
     },
     sources: [
       {
@@ -1555,9 +1557,9 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-10-03",
     readTimeMin: 6,
     image: {
-      src: "/news/vinterns-elpriser-2026-prognos-dyrare-soder-grafik.jpg",
-      alt: "Grafik över vinterprognosen: 100–110 öre per kWh i södra Sverige och 45–55 öre i norr, samt cirka 6 800 kronor mer för en villa i elområde 3 och runt 9 000 kronor mer i elområde 4 än förra vintern",
-      credit: "Grafik: Optimera Energi · Källa: Tibber, E.ON",
+      src: "/news/vinterns-elpriser-2026-prognos-dyrare-soder-bild.jpg",
+      alt: "Genererad bild av en röd villa i vinterlandskap, med grafik över vinterprognosen: 100–110 öre per kWh i södra Sverige och 45–55 öre i norr, samt cirka 6 800 kronor mer för en villa i elområde 3 och runt 9 000 kronor mer i elområde 4 än förra vintern",
+      credit: "Grafik: Optimera Energi (genererad bild) · Källa: Tibber, E.ON",
     },
     sources: [
       {
@@ -1610,9 +1612,9 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-09-21",
     readTimeMin: 5,
     image: {
-      src: "/news/valresultatet-faststallt-176-173-vad-hander-nu-elen-grafik.jpg",
-      alt: "Stapeldiagram över det fastställda valresultatet 2026: 176 mandat för S, MP, V och C mot 173 för Tidöpartierna, med majoritetsgränsen 175 markerad",
-      credit: "Grafik: Optimera Energi · Källa: Valmyndigheten",
+      src: "/news/valresultatet-faststallt-176-173-vad-hander-nu-elen-bild.jpg",
+      alt: "Genererad bild av en tom plenisal, med stapeldiagram över det fastställda valresultatet 2026: 176 mandat för S, MP, V och C mot 173 för Tidöpartierna, med majoritetsgränsen 175 markerad",
+      credit: "Grafik: Optimera Energi (genererad bild) · Källa: Valmyndigheten",
     },
     sources: [
       {
@@ -1659,9 +1661,9 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-10-03",
     readTimeMin: 6,
     image: {
-      src: "/news/effektavgifter-2026-stoppat-krav-ny-modell-batteri-grafik.jpg",
-      alt: "Tidslinje för effektavgifterna: kravet stoppas i mars 2026, Ellevio tar bort sin effektavgift 1 juni, föreskrifterna upphävs senast 30 juni och Energimarknadsinspektionen föreslår ny modell senast 12 april 2027",
-      credit: "Grafik: Optimera Energi · Källa: Regeringen, Energimarknadsinspektionen, Ellevio",
+      src: "/news/effektavgifter-2026-stoppat-krav-ny-modell-batteri-bild.jpg",
+      alt: "Genererad bild av ett ställverk med transformator, med tidslinje för effektavgifterna: kravet stoppas i mars 2026, Ellevio tar bort sin effektavgift 1 juni, föreskrifterna upphävs senast 30 juni och Energimarknadsinspektionen föreslår ny modell senast 12 april 2027",
+      credit: "Grafik: Optimera Energi (genererad bild) · Källa: Regeringen, Energimarknadsinspektionen, Ellevio",
     },
     sources: [
       {
@@ -1725,9 +1727,9 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-09-15",
     readTimeMin: 6,
     image: {
-      src: "/news/efter-valet-2026-rysarjamnt-vad-hander-med-elen-grafik.jpg",
-      alt: "Stapeldiagram över det preliminära valresultatet den 15 september 2026: 176 mandat för det rödgröna blocket mot 173 för Tidöpartierna, med majoritetsgränsen 175 markerad",
-      credit: "Grafik: Optimera Energi · Källa: Valmyndigheten",
+      src: "/news/efter-valet-2026-rysarjamnt-vad-hander-med-elen-bild.jpg",
+      alt: "Genererad bild av en valurna och valkuvert i en vallokal, med stapeldiagram över det preliminära valresultatet den 15 september 2026: 176 mandat för det rödgröna blocket mot 173 för Tidöpartierna, med majoritetsgränsen 175 markerad",
+      credit: "Grafik: Optimera Energi (genererad bild) · Källa: Valmyndigheten",
     },
     sources: [
       {
@@ -1781,9 +1783,9 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-09-06",
     readTimeMin: 7,
     image: {
-      src: "/news/valet-2026-solceller-elpriser-en-vecka-kvar-grafik.jpg",
-      alt: "Grafik över reglerna inför valet 2026: grönt avdrag 14,55 procent för solceller och 48,5 procent för batteri och laddbox, Villaeffekten 30 procent av materialkostnaden upp till 60 000 kronor, och 60-öringen borttagen sedan 1 januari 2026",
-      credit: "Grafik: Optimera Energi · Källa: Boverket m.fl.",
+      src: "/news/valet-2026-solceller-elpriser-en-vecka-kvar-bild.jpg",
+      alt: "Genererad bild av en valurna och valkuvert i en vallokal, med grafik över reglerna inför valet 2026: grönt avdrag 14,55 procent för solceller och 48,5 procent för batteri och laddbox, Villaeffekten 30 procent av materialkostnaden upp till 60 000 kronor, och 60-öringen borttagen sedan 1 januari 2026",
+      credit: "Grafik: Optimera Energi (genererad bild) · Källa: Boverket m.fl.",
     },
     sources: [
       {
