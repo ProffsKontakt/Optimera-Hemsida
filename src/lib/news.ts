@@ -92,9 +92,9 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-11-30",
     readTimeMin: 6,
     image: {
-      src: "/news/ny-elbilspremie-2027-36-000-kronor-oavsett-inkomst-grafik.jpg",
-      alt: "Grafik: Blir det en ny elbilspremie 2027? M, KD och L föreslår 36 000 kronor på tre år för nya bilar upp till 550 000 kronor som skaffas 2027–2028. Dagens premie ger 46 800 kronor på landsbygden under en inkomstgräns, 46 procent av 28 262 ansökningar fick avslag fram till 15 november och C vill utreda en bilbonus på 50 000 kronor",
-      credit: "Grafik: Optimera Energi · Källa: Sveriges riksdag, Naturvårdsverket",
+      src: "/news/ny-elbilspremie-2027-36-000-kronor-oavsett-inkomst-foto.jpg",
+      alt: "Genererad bild av en elbil som laddas vid en Zaptec-laddbox på en villavägg med nyckeltal. Blir det en ny elbilspremie 2027? M, KD och L föreslår 36 000 kronor på tre år för nya bilar upp till 550 000 kronor som skaffas 2027–2028. Dagens premie ger 46 800 kronor på landsbygden under en inkomstgräns, 46 procent av 28 262 ansökningar fick avslag fram till 15 november och C vill utreda en bilbonus på 50 000 kronor",
+      credit: "Grafik: Optimera Energi (genererad bild) · Källa: Sveriges riksdag, Naturvårdsverket",
     },
     searchPhrases: [
       "ny elbilspremie 2027",
@@ -171,9 +171,9 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-11-27",
     readTimeMin: 7,
     image: {
-      src: "/news/kommer-60-oringen-tillbaka-centerpartiet-kristersson-regering-grafik.jpg",
-      alt: "Grafik: Kommer 60-öringen tillbaka? Riksdagen röstar den 30 november om Ulf Kristersson som statsminister för M, C, KD och L. I Ny Tekniks valenkät svarade C ja till att återinföra 60-öringen och M, KD och L nej. Den högsta skattereduktionen var 18 000 kronor per år",
-      credit: "Grafik: Optimera Energi · Källa: Skatteverket, Ny Teknik, Sveriges riksdag",
+      src: "/news/kommer-60-oringen-tillbaka-centerpartiet-kristersson-regering-foto.jpg",
+      alt: "Genererad bild av en vit villa med solceller på taket med nyckeltal. Kommer 60-öringen tillbaka? Riksdagen röstar den 30 november om Ulf Kristersson som statsminister för M, C, KD och L. I Ny Tekniks valenkät svarade C ja till att återinföra 60-öringen och M, KD och L nej. Den högsta skattereduktionen var 18 000 kronor per år",
+      credit: "Grafik: Optimera Energi (genererad bild) · Källa: Skatteverket, Ny Teknik, Sveriges riksdag",
     },
     searchPhrases: [
       "kommer 60 öringen tillbaka",
@@ -250,9 +250,9 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-11-24",
     readTimeMin: 7,
     image: {
-      src: "/news/vem-far-elstod-2026-regler-flytt-lagenhet-fritidshus-grafik.jpg",
-      alt: "Grafik: Enligt regeringens förslag till elstöd för oktober–december 2026 får den som har elnätsavtalet den 30 november stödet för hela novembers förbrukning. Stöd ges för 90 procent av förbrukningen, taket är 5 000 kWh i månaden per uttagspunkt, och snittpriset i elområde 3 var 1,75 kronor per kWh den 1–24 november, över gränsen 1,50 kronor",
-      credit: "Grafik: Optimera Energi · Källa: Regeringen, Nord Pool",
+      src: "/news/vem-far-elstod-2026-regler-flytt-lagenhet-fritidshus-foto.jpg",
+      alt: "Genererad bild av ett bostadsområde med tända fönster i skymningen med nyckeltal. Enligt regeringens förslag till elstöd för oktober–december 2026 får den som har elnätsavtalet den 30 november stödet för hela novembers förbrukning. Stöd ges för 90 procent av förbrukningen, taket är 5 000 kWh i månaden per uttagspunkt, och snittpriset i elområde 3 var 1,75 kronor per kWh den 1–24 november, över gränsen 1,50 kronor",
+      credit: "Grafik: Optimera Energi (genererad bild) · Källa: Regeringen, Nord Pool",
     },
     searchPhrases: [
       "vem får elstöd 2026",
@@ -325,9 +325,9 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-11-21",
     readTimeMin: 7,
     image: {
-      src: "/news/blir-det-elstod-2027-hogkostnadsskyddet-upphor-elomrade-3-november-grafik.jpg",
-      alt: "Grafik: Regeringens högkostnadsskydd för el gäller till och med 31 december 2026, och för 2027 finns inget beslut. Snittpriset 1–21 november 2026 var 1,76 kronor per kWh i elområde 3, 2,67 kronor i elområde 4 och 0,37 kronor i elområde 1 och 2, mot gränsen 1,50 kronor",
-      credit: "Grafik: Optimera Energi · Källa: Regeringen, Nord Pool",
+      src: "/news/blir-det-elstod-2027-hogkostnadsskyddet-upphor-elomrade-3-november-foto.jpg",
+      alt: "Genererad bild av ett vardagsrum en snöig vinterkväll med nyckeltal. Regeringens högkostnadsskydd för el gäller till och med 31 december 2026, och för 2027 finns inget beslut. Snittpriset 1–21 november 2026 var 1,76 kronor per kWh i elområde 3, 2,67 kronor i elområde 4 och 0,37 kronor i elområde 1 och 2, mot gränsen 1,50 kronor",
+      credit: "Grafik: Optimera Energi (genererad bild) · Källa: Regeringen, Nord Pool",
     },
     searchPhrases: [
       "blir det elstöd 2027",
@@ -405,9 +405,9 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-11-18",
     readTimeMin: 7,
     image: {
-      src: "/news/far-man-tillbaka-pengar-pa-elen-svenska-kraftnat-flaskhalsinkomster-grafik.jpg",
-      alt: "Grafik: Svenska kraftnät väntar sig 30 miljarder kronor eller mer i flaskhalsinkomster 2026. Snittpriset 1–18 november 2026 var 0,32 kronor per kWh i elområde 1 och 2, 1,80 kronor i elområde 3 och 2,76 kronor i elområde 4",
-      credit: "Grafik: Optimera Energi · Källa: Svenska kraftnät, Nord Pool",
+      src: "/news/far-man-tillbaka-pengar-pa-elen-svenska-kraftnat-flaskhalsinkomster-foto.jpg",
+      alt: "Genererad bild av kraftledningar över en älvdal på hösten med nyckeltal. Svenska kraftnät väntar sig 30 miljarder kronor eller mer i flaskhalsinkomster 2026. Snittpriset 1–18 november 2026 var 0,32 kronor per kWh i elområde 1 och 2, 1,80 kronor i elområde 3 och 2,76 kronor i elområde 4",
+      credit: "Grafik: Optimera Energi (genererad bild) · Källa: Svenska kraftnät, Nord Pool",
     },
     searchPhrases: [
       "får man tillbaka pengar på elen",
@@ -485,7 +485,7 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-11-15",
     readTimeMin: 6,
     image: {
-      src: "/news/forsmark-3-stopp-kortslutning-fyra-av-sex-reaktorer-bild.jpg",
+      src: "/news/forsmark-3-stopp-kortslutning-fyra-av-sex-reaktorer-foto.jpg",
       alt: "Genererad bild av ett kärnkraftverk vid kusten i solnedgång, med grafik över läget i kärnkraften den 15 november 2026: Forsmark 2 och Oskarshamn 3 är i drift, Forsmark 3 och Ringhals 4 planeras åter 20 november, Ringhals 3 den 27 november och Forsmark 1 på full effekt efter 3 december",
       credit: "Grafik: Optimera Energi (genererad bild) · Källa: Vattenfall, OKG",
     },
@@ -564,9 +564,9 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-11-06",
     readTimeMin: 6,
     image: {
-      src: "/news/behover-man-soka-elstod-forsakringskassan-utbetalning-2027.jpg",
-      alt: "Stapeldiagram över elstödet för oktober 2026 i elområde 4 enligt regeringens exempel: 12 kronor för en mindre lägenhet med 2 500 kWh per år, 24 kronor för en större lägenhet med 5 000 kWh, 48 kronor för en villa med 10 000 kWh och 96 kronor för en villa med direktverkande el och 20 000 kWh",
-      credit: "Grafik: Optimera Energi · Källa: Regeringskansliet",
+      src: "/news/behover-man-soka-elstod-forsakringskassan-utbetalning-2027-foto.jpg",
+      alt: "Genererad bild av färgglada brevlådor en frostig morgon med nyckeltal. Diagrammets uppgifter: över elstödet för oktober 2026 i elområde 4 enligt regeringens exempel: 12 kronor för en mindre lägenhet med 2 500 kWh per år, 24 kronor för en större lägenhet med 5 000 kWh, 48 kronor för en villa med 10 000 kWh och 96 kronor för en villa med direktverkande el och 20 000 kWh",
+      credit: "Grafik: Optimera Energi (genererad bild) · Källa: Regeringskansliet",
       creditUrl:
         "https://www.regeringen.se/contentassets/47b2f5d87ff64cecb95afea2f98255dc/presentationsbilder-fran-presstraff-den-3-november-2026-om-hogkostnadsskyddets-utformning.pdf",
     },
@@ -645,9 +645,9 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-10-30",
     readTimeMin: 6,
     image: {
-      src: "/news/elstod-oktober-2026-elomrade-4-hogkostnadsskydd.jpg",
-      alt: "Stapeldiagram över spotpriset per månad i elområde 4 2026: från 0,67 till 1,20 kronor per kWh januari–september, 1,57 kronor i oktober över en streckad linje vid 1,50 kronor, och terminspris på 2,03 kronor för november, 1,62 för december och 1,74 för januari 2027, efter en markering att skyddet gäller till och med 31 december",
-      credit: "Grafik: Optimera Energi · Källa: Nord Pool och Euronext",
+      src: "/news/elstod-oktober-2026-elomrade-4-hogkostnadsskydd-foto.jpg",
+      alt: "Genererad bild av havsbaserade vindkraftverk sedda från en strand med nyckeltal. Diagrammets uppgifter: över spotpriset per månad i elområde 4 2026: från 0,67 till 1,20 kronor per kWh januari–september, 1,57 kronor i oktober över en streckad linje vid 1,50 kronor, och terminspris på 2,03 kronor för november, 1,62 för december och 1,74 för januari 2027, efter en markering att skyddet gäller till och med 31 december",
+      credit: "Grafik: Optimera Energi (genererad bild) · Källa: Nord Pool och Euronext",
       creditUrl: "https://data.nordpoolgroup.com/auction/day-ahead/prices?deliveryDate=2026-10-31&currency=SEK&aggregation=Monthly&deliveryAreas=SE1,SE2,SE3,SE4",
     },
     searchPhrases: [
@@ -724,9 +724,9 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-10-27",
     readTimeMin: 7,
     image: {
-      src: "/news/elpris-november-2026-terminer-prognos.jpg",
-      alt: "Stapeldiagram över spotpriset i november: i elområde 3 0,67 kronor per kWh 2024, 0,70 kronor 2025 och 1,25 kronor i terminspris för 2026, i elområde 4 0,85, 0,81 och 1,90 kronor. Oktober 2026 ligger på 0,73 respektive 1,38 kronor, och en streckad linje markerar 1,50 kronor, gränsen för högkostnadsskyddet",
-      credit: "Grafik: Optimera Energi · Källa: Nord Pool och Euronext",
+      src: "/news/elpris-november-2026-terminer-prognos-foto.jpg",
+      alt: "Genererad bild av kraftledningar över frostiga åkrar i soluppgången med nyckeltal. Diagrammets uppgifter: över spotpriset i november: i elområde 3 0,67 kronor per kWh 2024, 0,70 kronor 2025 och 1,25 kronor i terminspris för 2026, i elområde 4 0,85, 0,81 och 1,90 kronor. Oktober 2026 ligger på 0,73 respektive 1,38 kronor, och en streckad linje markerar 1,50 kronor, gränsen för högkostnadsskyddet",
+      credit: "Grafik: Optimera Energi (genererad bild) · Källa: Nord Pool och Euronext",
       creditUrl: "https://live.euronext.com/en/product/commodities-futures/NSBM-DAMS/market-information",
     },
     searchPhrases: [
@@ -804,7 +804,7 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-10-24",
     readTimeMin: 7,
     image: {
-      src: "/news/nar-startar-ringhals-4-igen-karnkraft-ur-drift-november-2026-bild.jpg",
+      src: "/news/nar-startar-ringhals-4-igen-karnkraft-ur-drift-november-2026-foto.jpg",
       alt: "Genererad bild av ett kärnkraftverk sett över vattnet en höstdag, med tidslinje över planerade återstarter: Forsmark 1 den 17 november med 520 av 1 098 megawatt, Ringhals 3 den 18 november och Ringhals 4 den 20 november",
       credit: "Grafik: Optimera Energi (genererad bild) · Källa: Vattenfall",
     },
@@ -884,7 +884,7 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-10-21",
     readTimeMin: 7,
     image: {
-      src: "/news/solcellsforetag-konkurs-garanti-forskott-2026-bild.jpg",
+      src: "/news/solcellsforetag-konkurs-garanti-forskott-2026-foto.jpg",
       alt: "Genererad bild av en villa med halvfärdig solcellsinstallation och byggnadsställning, med grafik med fyra rutor om vad som gäller när ett solcellsföretag går i konkurs: reklamationsrätten upphör, tillverkarens garanti gäller, förskott blir oftast en oprioriterad fordran och krav kan riktas mot kreditgivaren",
       credit: "Grafik: Optimera Energi (genererad bild) · Källa: Konsumentverket",
     },
@@ -964,7 +964,7 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-10-18",
     readTimeMin: 8,
     image: {
-      src: "/news/blir-det-extra-val-andersson-nedrostad-budget-elskatt-elstod-bild.jpg",
+      src: "/news/blir-det-extra-val-andersson-nedrostad-budget-elskatt-elstod-foto.jpg",
       alt: "Genererad bild av en hand som trycker på en röstknapp i en plenisal, med stapeldiagram över statsministeromröstningen om Magdalena Andersson: 99 ja, 248 nej, 0 avstår och 2 frånvarande",
       credit: "Grafik: Optimera Energi (genererad bild) · Källa: Sveriges riksdag",
     },
@@ -1044,7 +1044,7 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-10-15",
     readTimeMin: 8,
     image: {
-      src: "/news/elbrist-i-vinter-svenska-kraftnat-effektbrist-elpriser-bild.jpg",
+      src: "/news/elbrist-i-vinter-svenska-kraftnat-effektbrist-elpriser-foto.jpg",
       alt: "Genererad bild av kraftledningar över ett snöigt landskap i skymningen, med grafik över Svenska kraftnäts vinterbedömning: låg risk för effektbrist, stor risk för höga elpriser, vattenmagasinen 75,3 procent fulla vecka 41 och 1,42 kronor per kWh i elområde 4 den 1–15 oktober",
       credit: "Grafik: Optimera Energi (genererad bild) · Källa: Svenska kraftnät, Nord Pool",
     },
@@ -1118,9 +1118,9 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-10-12",
     readTimeMin: 9,
     image: {
-      src: "/news/elstod-2026-hogkostnadsskydd-elomrade-4-oktober.jpg",
-      alt: "Stapeldiagram över spotpriset i elområde 4 per dygn den 1–12 oktober 2026: från 0,45 kronor den 9 oktober till 2,18 kronor den 7 oktober, med ett snitt på 1,36 kronor, under gränsen 1,50 kronor för högkostnadsskyddet",
-      credit: "Grafik: Optimera Energi · Källa: Nord Pool",
+      src: "/news/elstod-2026-hogkostnadsskydd-elomrade-4-oktober-foto.jpg",
+      alt: "Genererad bild av en kullerstensgata med tända fönster en regnig kväll med nyckeltal. Diagrammets uppgifter: över spotpriset i elområde 4 per dygn den 1–12 oktober 2026: från 0,45 kronor den 9 oktober till 2,18 kronor den 7 oktober, med ett snitt på 1,36 kronor, under gränsen 1,50 kronor för högkostnadsskyddet",
+      credit: "Grafik: Optimera Energi (genererad bild) · Källa: Nord Pool",
       creditUrl: "https://data.nordpoolgroup.com/auction/day-ahead/prices?deliveryDate=2026-10-12&currency=SEK&aggregation=Daily&deliveryAreas=SE1,SE2,SE3,SE4",
     },
     searchPhrases: [
@@ -1198,7 +1198,7 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-10-09",
     readTimeMin: 7,
     image: {
-      src: "/news/elnatsavgift-2027-flaskhalsintakter-8-miljarder-bild.jpg",
+      src: "/news/elnatsavgift-2027-flaskhalsintakter-8-miljarder-foto.jpg",
       alt: "Genererad bild av en kraftledningsgata genom skog sedd från luften, med grafik över flaskhalsintäkterna 2027: drygt 8,3 miljarder kronor totalt, varav drygt 2 miljarder sänker energiavgiften och drygt 6,3 miljarder den fasta avgiften, medan den fasta stamnätsavgiften ändå höjs med cirka 20 procent",
       credit: "Grafik: Optimera Energi (genererad bild) · Källa: Svenska kraftnät",
     },
@@ -1279,9 +1279,9 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-10-06",
     readTimeMin: 8,
     image: {
-      src: "/news/varfor-ar-elpriset-sa-hogt-just-nu-oktober-2026-diagram.jpg",
-      alt: "Stapeldiagram över spotpriset i elområde 4 per månad från januari 2024 till september 2026, där september 2026 sticker ut med 1,20 kronor per kWh",
-      credit: "Grafik: Optimera Energi · Källa: Nord Pool",
+      src: "/news/varfor-ar-elpriset-sa-hogt-just-nu-oktober-2026-foto.jpg",
+      alt: "Genererad bild av en vattenkraftsdamm med lågt vattenstånd med nyckeltal. Diagrammets uppgifter: över spotpriset i elområde 4 per månad från januari 2024 till september 2026, där september 2026 sticker ut med 1,20 kronor per kWh",
+      credit: "Grafik: Optimera Energi (genererad bild) · Källa: Nord Pool",
       creditUrl: "https://data.nordpoolgroup.com/auction/day-ahead/prices?deliveryDate=2026-09-30&currency=SEK&aggregation=Monthly&deliveryAreas=SE3,SE4",
     },
     searchPhrases: [
@@ -1346,7 +1346,7 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-10-03",
     readTimeMin: 6,
     image: {
-      src: "/news/andersson-sonderar-igen-statsministeromrostning-tidslinje-bild.jpg",
+      src: "/news/andersson-sonderar-igen-statsministeromrostning-tidslinje-foto.jpg",
       alt: "Genererad bild av en talarstol med mikrofoner i en korridor, med tidslinje för regeringsbildningen i oktober 2026: sonderingsuppdraget startar 5 oktober, återrapport senast 12 oktober och statsministeromröstning tidigast 14 oktober",
       credit: "Grafik: Optimera Energi (genererad bild) · Källa: Sveriges riksdag",
     },
@@ -1427,7 +1427,7 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-10-03",
     readTimeMin: 6,
     image: {
-      src: "/news/regeringsbildningen-last-budgeten-12-november-elstoden-bild.jpg",
+      src: "/news/regeringsbildningen-last-budgeten-12-november-elstoden-foto.jpg",
       alt: "Genererad bild av ett köksbord med miniräknare och ett grannhus med solceller, med grafik om budgeten och grönt avdrag: budgeten lämnas senast 12 november, grönt avdrag 15 procent för solceller och 50 procent för batteri och laddbox, tak 50 000 kronor per person och år",
       credit: "Grafik: Optimera Energi (genererad bild) · Källa: Sveriges riksdag, Skatteverket",
     },
@@ -1501,7 +1501,7 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-09-27",
     readTimeMin: 6,
     image: {
-      src: "/news/kina-fasar-ut-exportrabatter-batteripriser-2027-bild.jpg",
+      src: "/news/kina-fasar-ut-exportrabatter-batteripriser-2027-foto.jpg",
       alt: "Genererad bild av en containerhamn i soluppgången, med stapeldiagram över Kinas exportrabatt på batterier: 9 procent tidigare, 6 procent under 2026 och 0 procent från 1 januari 2027",
       credit: "Grafik: Optimera Energi (genererad bild) · Källa: Senergia",
     },
@@ -1557,7 +1557,7 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-10-03",
     readTimeMin: 6,
     image: {
-      src: "/news/vinterns-elpriser-2026-prognos-dyrare-soder-bild.jpg",
+      src: "/news/vinterns-elpriser-2026-prognos-dyrare-soder-foto.jpg",
       alt: "Genererad bild av en röd villa i vinterlandskap, med grafik över vinterprognosen: 100–110 öre per kWh i södra Sverige och 45–55 öre i norr, samt cirka 6 800 kronor mer för en villa i elområde 3 och runt 9 000 kronor mer i elområde 4 än förra vintern",
       credit: "Grafik: Optimera Energi (genererad bild) · Källa: Tibber, E.ON",
     },
@@ -1612,7 +1612,7 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-09-21",
     readTimeMin: 5,
     image: {
-      src: "/news/valresultatet-faststallt-176-173-vad-hander-nu-elen-bild.jpg",
+      src: "/news/valresultatet-faststallt-176-173-vad-hander-nu-elen-foto.jpg",
       alt: "Genererad bild av en tom plenisal, med stapeldiagram över det fastställda valresultatet 2026: 176 mandat för S, MP, V och C mot 173 för Tidöpartierna, med majoritetsgränsen 175 markerad",
       credit: "Grafik: Optimera Energi (genererad bild) · Källa: Valmyndigheten",
     },
@@ -1661,7 +1661,7 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-10-03",
     readTimeMin: 6,
     image: {
-      src: "/news/effektavgifter-2026-stoppat-krav-ny-modell-batteri-bild.jpg",
+      src: "/news/effektavgifter-2026-stoppat-krav-ny-modell-batteri-foto.jpg",
       alt: "Genererad bild av ett ställverk med transformator, med tidslinje för effektavgifterna: kravet stoppas i mars 2026, Ellevio tar bort sin effektavgift 1 juni, föreskrifterna upphävs senast 30 juni och Energimarknadsinspektionen föreslår ny modell senast 12 april 2027",
       credit: "Grafik: Optimera Energi (genererad bild) · Källa: Regeringen, Energimarknadsinspektionen, Ellevio",
     },
@@ -1727,7 +1727,7 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-09-15",
     readTimeMin: 6,
     image: {
-      src: "/news/efter-valet-2026-rysarjamnt-vad-hander-med-elen-bild.jpg",
+      src: "/news/efter-valet-2026-rysarjamnt-vad-hander-med-elen-foto.jpg",
       alt: "Genererad bild av en valurna och valkuvert i en vallokal, med stapeldiagram över det preliminära valresultatet den 15 september 2026: 176 mandat för det rödgröna blocket mot 173 för Tidöpartierna, med majoritetsgränsen 175 markerad",
       credit: "Grafik: Optimera Energi (genererad bild) · Källa: Valmyndigheten",
     },
@@ -1783,7 +1783,7 @@ export const NEWS: NewsArticle[] = [
     updatedAt: "2026-09-06",
     readTimeMin: 7,
     image: {
-      src: "/news/valet-2026-solceller-elpriser-en-vecka-kvar-bild.jpg",
+      src: "/news/valet-2026-solceller-elpriser-en-vecka-kvar-foto.jpg",
       alt: "Genererad bild av en valurna och valkuvert i en vallokal, med grafik över reglerna inför valet 2026: grönt avdrag 14,55 procent för solceller och 48,5 procent för batteri och laddbox, Villaeffekten 30 procent av materialkostnaden upp till 60 000 kronor, och 60-öringen borttagen sedan 1 januari 2026",
       credit: "Grafik: Optimera Energi (genererad bild) · Källa: Boverket m.fl.",
     },
