@@ -38,6 +38,88 @@ export type NewsContent = {
 };
 
 const CONTENT: Record<string, NewsContent> = {
+  "hur-mycket-hojs-elnatsavgiften-2027-vattenfall-ellevio": {
+    tldr: [
+      "Hos Vattenfall går den fasta avgiften för 20 A från 8 085 till 8 495 kr om året och överföringen från 44,5 till 46,5 öre per kWh. Med 20 000 kWh blir det 810 kr mer per år.",
+      "Bolagen hänvisar till investeringar och dyrare material. Ei och Konkurrensverket menar att regleringen har överkompenserat nätbolagen, och från 2027 gäller en ny lag om intäktsramarna.",
+      "Du kan inte byta elnätsbolag. En mindre huvudsäkring sänker den fasta delen – hos Vattenfall kostar 16 A 2 425 kr mindre om året än 20 A.",
+    ],
+    sections: [
+      {
+        h2: "Hur mycket höjs elnätsavgiften 2027?",
+        body: [
+          "Det beror på vilket elnätsbolag du har, hur stor huvudsäkring du har och hur mycket el du använder. Från den 1 januari 2027 höjer Vattenfall Eldistribution elnätsavgiften med i snitt 5 procent och Ellevio med i snitt 4,8 procent. Vattenfall Eldistribution levererar el till mer än 900 000 företag och privatpersoner.",
+          "”Det motsvarar ungefär 14 kronor i månaden för en lägenhetskund och 68 kronor i månaden för en villakund”, säger Lina Aglén, chef för avgiftsfrågor på Vattenfall, till Aftonbladet. Ellevio räknar med mellan 5 och omkring 60 kronor mer i månaden beroende på abonnemang och elanvändning, till exempel 49 kronor för en villa med elvärme som har 20 A säkring och använder 20 000 kWh om året.",
+          "Det kommer ovanpå tidigare höjningar. Vattenfalls förra höjning, den 1 januari 2026, motsvarade enligt Aftonbladet ungefär 130 kronor i månaden för en villa. Eon, det tredje stora elnätsbolaget, hade enligt Nu.se:s genomgång den 2 december inte lämnat något bekräftat besked om priserna för 2027.",
+        ],
+      },
+      {
+        h2: "Vattenfall elnätsavgift 2027: så mycket dyrare blir det",
+        body: [
+          "Vattenfalls prislistor för säkringsabonnemang med enkeltariff visar hur höjningen fördelas. Den fasta avgiften, som beror på huvudsäkringen, går för 16 A från 5 775 till 6 070 kronor om året, för 20 A från 8 085 till 8 495 kronor och för 25 A från 10 125 till 10 640 kronor. Överföringsavgiften för varje kWh som du tar ut från nätet höjs från 44,5 till 46,5 öre. Priserna är inklusive moms, och energiskatten tillkommer.",
+          "Vi har räknat på tre exempel med Vattenfalls priser. En villa med 16 A som använder 10 000 kWh om året får betala 495 kronor mer. En villa med 20 A och 20 000 kWh får betala 810 kronor mer, från 16 985 till 17 795 kronor om året, vilket motsvarar Vattenfalls 68 kronor i månaden. En större villa med 25 A och 25 000 kWh får betala 1 015 kronor mer.",
+        ],
+      },
+      {
+        h2: "Ellevio höjer elnätsavgiften – så mycket blir det",
+        body: [
+          "Ellevios egna exempel för 2027 visar ökningen per månad: 5–10 kronor för en lägenhet med 16 A och 2 000 kWh, 27 kronor för ett radhus med fjärrvärme, 32 kronor för ett fritidshus som använder 10 000 kWh, 49 kronor för en villa med elvärme (20 A, 20 000 kWh) och 61 kronor för en stor villa (25 A, 25 000 kWh).",
+          "”Jag förstår att ingen blir glad över en höjd elnätsavgift. Därför är det viktigt att vi är tydliga med vad pengarna går till”, säger Jonatan Björck, expert på energifrågor på Ellevio. Enligt bolaget går ungefär hälften av elnätsfakturan för en vanlig villakund till staten i form av energiskatt, moms och myndighetsavgifter, och i Ellevios villaexempel är runt 55 procent skatt och moms. Ellevio skriver också att bolagets prisökningar de senaste tio åren har legat i linje med den allmänna kostnadsutvecklingen (KPI).",
+        ],
+      },
+      {
+        h2: "Varför höjs elnätsavgiften?",
+        body: [
+          "Bolagen hänvisar till investeringar och stigande kostnader. Ellevio investerar runt 6 miljarder kronor i elnätet under 2026 och skriver att det har blivit dyrare att köpa material, underhålla anläggningar och anlita entreprenörer, samtidigt som avgifterna till Svenska kraftnät och olika myndigheter ökar. Vattenfall hänvisar till högre kostnader för investeringar i elnäten, och enligt Aftonbladet behöver 35 procent av elnätet bytas ut de kommande tio åren.",
+          "Den 9 oktober skrev vi att Svenska kraftnät använder 8,3 miljarder kronor i flaskhalsintäkter för att sänka avgifterna för stamnätet 2027, men att det inte gick att säga i förväg vad det blir för villan. Eon skriver att återföringen för 2027 är mindre än den för 2026, så att bolagets kostnader för transmissionsnätet ökar, och att beskedet inte innebär någon ny kostnadsminskning utöver den som redan var inräknad.",
+          "Myndigheterna ger en delvis annan bild. Energimarknadsinspektionen (Ei) beslutar hur mycket varje elnätsbolag får ta in, en så kallad intäktsram, för fyra år i taget, och bolagen bestämmer själva sina avgifter inom ramen. Inför perioden 2024–2027 höjdes de samlade intäktsramarna från 168 till 270 miljarder kronor, enligt Konkurrensverket, och Ei har sagt att regleringen överkompenserar elnätsbolagen. Konkurrensverket ser en risk att bolagen tar ut avgifter som inte är skäliga och motiverade av faktiska kostnader, och granskar vidare vilka priser de har valt.",
+          "Den 1 januari 2027 träder en ny lag i kraft som säger att intäktsramarna inte ska vara större än vad bolagen behöver. Ei:s nya metod ska enligt myndigheten ge 37 miljarder kronor lägre ramar för 2028–2031 än dagens metod. Men bolagen får ta med sig outnyttjat utrymme från tidigare år, och för 2024–2027 ser det ut att landa på ungefär 40 miljarder kronor, enligt Ei. Metoden ska alltså bromsa framtida höjningar, inte sänka avgifterna.",
+        ],
+      },
+      {
+        h2: "Kan man byta elnätsbolag?",
+        body: [
+          "Nej. Elnätsbolagen har monopol inom sitt geografiska område, och du måste ha avtal med det bolag som äger elnätet där du bor. På Svenska kraftnäts webbplats nätområden.se kan du se vilket bolag det är. Elnätsbolagen rapporterar sina avgifter till Ei en gång om året, och Ei sammanställer dem så att de går att jämföra.",
+          "Alla bolag höjer inte. Enligt Nu.se:s genomgång av prislistorna lämnar Eskilstuna Energi och Miljö avgifterna oförändrade för villor med 16–25 A, och Mälarenergi sänker för många lägenhetskunder men höjer den fasta avgiften för övriga säkringskunder samtidigt som överföringsavgiften sänks. Sundsvall Elnät höjer med i snitt 5 procent.",
+        ],
+      },
+      {
+        h2: "Vad betyder det för din kalkyl?",
+        body: [
+          "Den fasta delen av elnätsavgiften betalar du oavsett hur mycket el du använder, och den styrs av huvudsäkringen. Hos Vattenfall kostar 16 A 2 425 kronor mindre om året än 20 A 2027. Huvudsäkringen avgör hur mycket el huset kan använda samtidigt, så en mindre säkring förutsätter att den räcker när mycket är igång.",
+          "Den rörliga delen följer det du köper från nätet. Varje kWh som du inte köper slipper överföringsavgiften, 46,5 öre hos Vattenfall 2027, utöver elpriset och energiskatten. Solel som du använder själv räknas på samma sätt: 4 000 kWh egenanvänd solel motsvarar 1 860 kronor i överföringsavgift om året med Vattenfalls priser.",
+          "Matar du in solel på nätet får du ersättning för nätnytta av elnätsbolaget. Hos Vattenfall är den 10,5 öre per kWh för inmatning på lågspänning 2027.",
+        ],
+        bullets: [
+          "Vattenfall 2027: 6 070 kr (16 A), 8 495 kr (20 A) eller 10 640 kr (25 A) om året plus 46,5 öre per kWh, inklusive moms.",
+          "Ellevio 2027: i snitt +4,8 procent, 49 kr mer i månaden för en villa med elvärme (20 A, 20 000 kWh).",
+          "Egen solel som du använder själv minskar de kWh du köper – och därmed överföringsavgiften.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Hur mycket höjs elnätsavgiften 2027?",
+        a: "Det beror på elnätsbolag, huvudsäkring och elanvändning. Vattenfall höjer med i snitt 5 procent och Ellevio med i snitt 4,8 procent den 1 januari 2027. Vattenfall räknar med ungefär 68 kronor mer i månaden för en villakund, och Ellevio med 49 kronor för en villa med elvärme.",
+      },
+      {
+        q: "Höjer Vattenfall elnätsavgiften 2027?",
+        a: "Ja. Vattenfall Eldistribution höjer med i snitt 5 procent den 1 januari 2027. Den fasta avgiften för 20 A går från 8 085 till 8 495 kronor om året och överföringsavgiften från 44,5 till 46,5 öre per kWh, inklusive moms.",
+      },
+      {
+        q: "Varför höjs elnätsavgiften?",
+        a: "Elnätsbolagen hänvisar till investeringar i elnätet och dyrare material, underhåll och entreprenörer, och Ellevio även till högre avgifter till Svenska kraftnät och myndigheter. Energimarknadsinspektionen har samtidigt sagt att regleringen överkompenserar bolagen, och från 2027 gäller en ny lag om att intäktsramarna inte ska vara större än vad bolagen behöver.",
+      },
+      {
+        q: "Kan man byta elnätsbolag?",
+        a: "Nej. Elnätsbolagen har monopol i sina områden, så du måste ha avtal med bolaget som äger elnätet där du bor. Själva elen köper du från ett elhandelsföretag, som är ett separat avtal.",
+      },
+      {
+        q: "Vad kostar elnätsavgiften för en villa?",
+        a: "Det skiljer sig mellan elnätsbolagen. Hos Vattenfall kostar en villa med 20 A säkring 8 495 kronor om året i fast avgift 2027, plus 46,5 öre per kWh i överföringsavgift, inklusive moms. Med 20 000 kWh blir det 17 795 kronor om året, knappt 1 500 kronor i månaden, före energiskatt.",
+      },
+    ],
+  },
   "ny-elbilspremie-2027-36-000-kronor-oavsett-inkomst": {
     tldr: [
       "Förslaget gäller nya bilar som köps eller leasas 2027–2028 och är inte beslutat. C har i en egen motion föreslagit att en bilbonus på 50 000 kr utreds, även för begagnade bilar.",
