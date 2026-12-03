@@ -81,6 +81,80 @@ export type NewsArticle = {
 
 export const NEWS: NewsArticle[] = [
   {
+    slug: "hur-mycket-hojs-elnatsavgiften-2027-vattenfall-ellevio",
+    status: "published",
+    title:
+      "Hur mycket höjs elnätsavgiften 2027? Vattenfall och Ellevio höjer runt 5 procent – så mycket blir det för villan",
+    excerpt:
+      "Hur mycket höjs elnätsavgiften 2027? Vattenfall höjer med i snitt 5 procent och Ellevio med 4,8 procent den 1 januari. För en villa med elvärme blir det omkring 50–70 kronor mer i månaden, enligt bolagens egna exempel. Här är prislistorna, varför elnätsavgiften höjs trots att Svenska kraftnät sänker sina avgifter med flaskhalsintäkter, och vad du själv kan påverka.",
+    category: "Elpriser",
+    publishedAt: "2026-12-03",
+    updatedAt: "2026-12-03",
+    readTimeMin: 6,
+    image: {
+      src: "/news/hur-mycket-hojs-elnatsavgiften-2027-vattenfall-ellevio-grafik.jpg",
+      alt: "Grafik med en tecknad vinterkväll, elstolpar och upplysta villor, med nyckeltal: Vattenfall höjer elnätsavgiften med i snitt 5 procent och Ellevio med 4,8 procent den 1 januari 2027. En villa med 20 A och 20 000 kWh får betala 810 kronor mer per år hos Vattenfall, och elnätsbolagens intäktsramar för 2024–2027 höjdes från 168 till 270 miljarder kronor",
+      credit: "Grafik: Optimera Energi · Källa: Vattenfall Eldistribution, Ellevio, Konkurrensverket",
+    },
+    searchPhrases: [
+      "hur mycket höjs elnätsavgiften",
+      "ellevio höjer elnätsavgiften",
+      "vattenfall elnätsavgift 2027",
+      "vattenfall höjer elnätsavgift",
+      "höjd elnätsavgift",
+      "varför höjs elnätsavgiften",
+      "kan man byta elnätsbolag",
+      "elnätsavgift villa",
+    ],
+    sources: [
+      {
+        title: "Din elnätsavgift höjs 2027 – här är förklaringen (30 november 2026)",
+        publisher: "Ellevio",
+        url: "https://www.ellevio.se/nyheter/nyheter/din-elnatsavgift-hojs-2027--har-ar-forklaringen/",
+      },
+      {
+        title: "Säkringsabonnemang 16–63 A: prislistor för 2026 och 2027",
+        publisher: "Vattenfall Eldistribution",
+        url: "https://www.vattenfalleldistribution.se/abonnemang-och-avgifter/avtal-och-avgifter/elnatsavgifter/sakringsabonnemang-16-63a/",
+      },
+      {
+        title: "Egen elproduktion 2027, privat: ersättning för inmatning (pdf)",
+        publisher: "Vattenfall Eldistribution",
+        url: "https://www.vattenfalleldistribution.se/globalassets/1.-privat/abonnemang-och-avgifter/om-avtal-och-avgifter/ersattning-och-avgifter-elproduktion/ersattning-egen-elproduktion-privat-2027-01-01.pdf",
+      },
+      {
+        title: "Elpriset stiger – Vattenfall höjer elnätsavgiften (26 november 2026)",
+        publisher: "Aftonbladet",
+        url: "https://www.aftonbladet.se/nyheter/a/8Pmrwr/vattenfall-hojer-elnatsavgiften",
+      },
+      {
+        title: "E.ON kommenterar: Rätt att flaskhalsintäkterna kommer elnätskunderna till del (1 oktober 2026)",
+        publisher: "E.ON Sverige via TT",
+        url: "https://via.tt.se/pressmeddelande/4575218/eon-kommenterar-ratt-att-flaskhalsintakterna-kommer-elnatskunderna-till-del",
+      },
+      {
+        title: "Frågor och svar om elnätsreglering och elnätsavgifter",
+        publisher: "Energimarknadsinspektionen",
+        url: "https://ei.se/konsument/el/elnatsavgiften-och-elnatsreglering/fragor-och-svar-om-elnatsreglering-och-elnatsavgifter",
+      },
+      {
+        title: "Prisbildningen på elnätsmarknaden (Analys i korthet 2026:3)",
+        publisher: "Konkurrensverket",
+        url: "https://www.konkurrensverket.se/globalassets/dokument/informationsmaterial/rapporter-och-broschyrer/analys-i-korthet/analys-i-korthet_2026-3.pdf",
+      },
+      {
+        title: "Så ska elnätsavgifterna bromsas (TT, 2 november 2026)",
+        publisher: "TV4 Nyheterna",
+        url: "https://www.tv4.se/artikel/tt-261102-elnatsavgift1-6ffc0cdc/sa-ska-elnatsavgifterna-bromsas",
+      },
+      {
+        title: "Så mycket höjs din elräkning 2027 – bolag för bolag (2 december 2026)",
+        publisher: "Nu.se",
+        url: "https://nu.se/sa-mycket-hojs-din-elrakning-2027-bolag-for-bolag/",
+      },
+    ],
+  },
+  {
     slug: "ny-elbilspremie-2027-36-000-kronor-oavsett-inkomst",
     status: "published",
     title:
