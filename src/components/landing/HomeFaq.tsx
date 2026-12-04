@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import Link from "next/link";
 import { delay, SectionHead } from "./shared";
 
@@ -6,7 +7,14 @@ import { delay, SectionHead } from "./shared";
  * svaren finns alltid i HTML:en (för sökmotorer och AI-sök). Frågorna är
  * desamma som i FAQ-schemat på sidan.
  */
-export function HomeFaq({ items }: { items: { q: string; a: string }[] }) {
+export function HomeFaq({
+  items,
+  footer,
+}: {
+  items: { q: string; a: string }[];
+  /** Raden under frågorna. Utan värde visas startsidans hänvisningar. */
+  footer?: ReactNode;
+}) {
   return (
     <section className="bg-sand py-14 sm:py-20 md:py-28">
       <div className="container-edge">
@@ -39,6 +47,8 @@ export function HomeFaq({ items }: { items: { q: string; a: string }[] }) {
           ))}
         </div>
         <p className="mt-8 text-[15px] leading-relaxed text-ink/60" data-reveal>
+          {footer ?? (
+          <>
           Fler frågor? Läs våra{" "}
           <Link href="/fragor-och-svar" className="font-medium text-indigo underline-offset-2 hover:underline">
             samlade frågor och svar
@@ -48,6 +58,8 @@ export function HomeFaq({ items }: { items: { q: string; a: string }[] }) {
             solcellsbatteri till villa – pris, storlek och grönt avdrag
           </Link>
           .
+          </>
+          )}
         </p>
       </div>
     </section>

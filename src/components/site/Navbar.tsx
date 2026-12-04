@@ -61,6 +61,10 @@ const MENU_ICONS: Record<string, React.ReactNode> = {
   "/om-oss": <Users size={16} />,
   "/kontakt": <Mail size={16} />,
 };
+/* Sidor med mörk helbildshjälte som går upp bakom menyn (data-hero). Där
+   ligger menyn med ljus text över hjälten tills den lämnats. */
+const DARK_HERO_PATHS = new Set(["/", "/tjanster/vaermepumpar"]);
+
 const MENU_ACCENTS = [
   "bg-sun text-ink",
   "bg-indigo text-bone",
@@ -82,13 +86,14 @@ export function Navbar() {
   // högst upp, mörkt frostad när man börjat skrolla. Först när hjälten
   // lämnats byter menyn till ljus bakgrund och mörk text, som på övriga sidor.
   const pathname = usePathname();
+  const darkHero = DARK_HERO_PATHS.has(pathname);
   const [pastHero, setPastHero] = useState(false);
   // Sant när komponenten körts i webbläsaren. Fram till dess (och helt utan
   // JavaScript) ligger startsidans meny inte fast: den är ljus text utan
   // bakgrund, gjord för att stå över hjältebilden, och ska då följa med
   // hjälten upp ur bild i stället för att bli oläslig över ljust innehåll.
   const [mounted, setMounted] = useState(false);
-  const onHero = pathname === "/" && !pastHero && !open;
+  const onHero = darkHero && !pastHero && !open;
 
   useEffect(() => {
     const hero = document.querySelector("[data-hero]");
@@ -135,7 +140,7 @@ export function Navbar() {
   return (
     <header
       className={[
-        pathname === "/" && !mounted ? "absolute" : "fixed",
+        darkHero && !mounted ? "absolute" : "fixed",
         "inset-x-0 top-0 z-50 transition-all duration-300",
         onHero
           ? scrolled
@@ -167,7 +172,7 @@ export function Navbar() {
             {/* Ljus logga för den mörka hjältebilden på startsidan. */}
             {/* Den vita loggan används bara över startsidans hjälte. På övriga
                 sidor renderas den inte alls, så att den inte hämtas i onödan. */}
-            {pathname === "/" && (
+            {darkHero && (
               <Image
                 src="/logo-dark.svg"
                 alt=""

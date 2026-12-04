@@ -34,7 +34,7 @@ const PARTS = [
   {
     tag: "Värmer",
     title: "Värmepumpar",
-    body: "Berg, luft-vatten och frånluft. Rätt flöde och rätt styrning betyder mer än märket på pumpen.",
+    body: "Luft-luft, luft-vatten och frånluft. Rätt flöde och rätt styrning betyder mer än märket på pumpen.",
     cta: "Om värmepumpar",
     href: "/tjanster/vaermepumpar",
     slot: "kort-varmepump" as StartImageKey,
