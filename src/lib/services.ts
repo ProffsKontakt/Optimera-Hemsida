@@ -153,17 +153,17 @@ export const SERVICES: Service[] = [
     oneLiner:
       "Tre kilowatt värme för varje kilowatt el – fysik, inte marknadsföring.",
     lede:
-      "Vi installerar luft-vatten, bergvärme och frånluftsvärmepumpar. Det viktiga är inte vilket märke vi sätter – utan att flödet, dimensioneringen och styrningen är rätt för ditt hus.",
+      "Vi installerar luft-luft-, luft-vatten- och frånluftsvärmepumpar. Det viktiga är inte vilket märke vi sätter – utan att flödet, dimensioneringen och styrningen är rätt för ditt hus.",
     // Highlights/chips: bara sådant som går att stå för oavsett märke.
     // Borttaget okt 2026 i väntan på bekräftelse från teamet: "under 35
     // dB(A)" (luft-vattens utedelar ligger normalt högre, beror på avstånd)
     // och "12 års kompressorgaranti" (varierar per tillverkare).
     highlights: [
-      "Årsvärmefaktor (SCOP) upp till 5,2 i nordiskt klimat",
+      "Hög årsvärmefaktor (SCOP) även i nordiskt klimat",
       "Varvtalsstyrd kompressor – jämn värme utan av/på-cykler",
       // (Spotprisstyrning och sol/batteri har egen sektion högre upp på
       // sidan – upprepas inte här.)
-      "Värme och varmvatten från samma system",
+      "Värme och varmvatten från samma system med luft-vatten och frånluft",
     ],
     bullets: ["Märkesoberoende", "ROT dras direkt på fakturan"],
     workflow: [
@@ -197,11 +197,11 @@ export const SERVICES: Service[] = [
     faq: [
       {
         q: "Vad kostar en värmepump?",
-        a: "Det beror främst på typ och hus. Bergvärme kostar mest eftersom borrningen ingår, luft-vatten mindre och luft-luft minst. Det exakta priset räknar vi fram efter ett hembesök – och ROT-avdraget på arbetet drar vi direkt på fakturan. Har du redan en offert kan du räkna på avdrag och bidrag i kalkylatorn på den här sidan.",
+        a: "Det beror främst på typ och hus. Luft-luft kostar minst. Luft-vatten och frånluft kostar mer eftersom de värmer både radiatorerna och varmvattnet. Det exakta priset räknar vi fram efter ett hembesök – och ROT-avdraget på arbetet drar vi direkt på fakturan. Har du redan en offert kan du räkna på avdrag och bidrag i kalkylatorn på den här sidan.",
       },
       {
-        q: "Luft-vatten eller bergvärme – vad ska jag välja?",
-        a: "Har du vattenburen värme och plats att borra ger bergvärme högst och jämnast verkningsgrad, men kostar mer att installera. Luft-vatten kräver ingen borrning och är billigare, men verkningsgraden sjunker när det är riktigt kallt. Vi räknar på båda för ditt hus innan du bestämmer dig.",
+        q: "Luft-luft eller luft-vatten – vad ska jag välja?",
+        a: "Har huset vattenburen värme, alltså radiatorer eller golvvärme med vatten, är luft-vatten oftast rätt val: den värmer hela huset och dessutom varmvattnet. Har du direktverkande el är luft-luft det enklaste sättet att sänka elräkningen, men den värmer inte varmvattnet och sprider värmen sämst i hus med många rum. Vi räknar på ditt hus innan du bestämmer dig.",
       },
       {
         q: "Hur mycket sparar man med en värmepump?",
@@ -209,15 +209,15 @@ export const SERVICES: Service[] = [
       },
       {
         q: "Får man ROT-avdrag för värmepump?",
-        a: "Ja. ROT-avdraget är 30 procent av arbetskostnaden, max 50 000 kr per person och år. Vid fast pris räknar Skatteverket arbetet som 35 procent av totalkostnaden för bergvärme och 30 procent för luft-vatten, luft-luft och frånluft – avdraget blir alltså ungefär 9–10,5 procent av totalpriset. Vi drar av det direkt på fakturan.",
+        a: "Ja. ROT-avdraget är 30 procent av arbetskostnaden, max 50 000 kr per person och år. Vid fast pris räknar Skatteverket arbetet som 30 procent av totalkostnaden för luft-luft, luft-vatten och frånluft – avdraget blir alltså ungefär 9 procent av totalpriset. Vi drar av det direkt på fakturan.",
       },
       {
         q: "Finns det bidrag för värmepump 2026?",
-        a: "Ja. Villaeffekten – bidraget för energieffektivisering i småhus – ger 30 procent av materialkostnaden, max 60 000 kr per hus. Det gäller hus med värdeår före 1990 som inte är anslutna till fjärrvärme, där ägaren bor stadigvarande. Bergvärme, luft-vatten och frånluft omfattas, men inte luft-luft. Bidraget söks via Boverkets e-tjänst och kan kombineras med ROT-avdraget på arbetet.",
+        a: "Ja. Villaeffekten – bidraget för energieffektivisering i småhus – ger 30 procent av materialkostnaden, max 60 000 kr per hus. Det gäller hus med värdeår före 1990 som inte är anslutna till fjärrvärme, där ägaren bor stadigvarande. Luft-vatten och frånluft omfattas, men inte luft-luft. Bidraget söks via Boverkets e-tjänst och kan kombineras med ROT-avdraget på arbetet.",
       },
       {
-        q: "Behövs tillstånd för bergvärme?",
-        a: "Borrning för bergvärme ska anmälas till kommunen innan den påbörjas, och i vissa områden – till exempel nära vattentäkter – krävs tillstånd. Vi går igenom vad som gäller för din tomt vid hembesöket.",
+        q: "Vad är en frånluftsvärmepump?",
+        a: "En frånluftsvärmepump återvinner värmen i ventilationsluften som ändå lämnar huset och använder den till radiatorerna och varmvattnet. Den passar hus med mekanisk frånluftsventilation och vattenburen värme, ofta byggda från 70-talet och framåt. I större eller äldre hus räcker den sällan ensam.",
       },
       {
         q: "Fungerar en luft-vattenvärmepump när det är riktigt kallt?",
@@ -229,7 +229,7 @@ export const SERVICES: Service[] = [
       },
       {
         q: "Hur länge tar installationen?",
-        a: "Luft-vatten 1-2 dagar. Bergvärme 3-5 dagar plus borrning som vi koordinerar.",
+        a: "Luft-vatten tar 1–2 dagar. Luft-luft är ett mindre ingrepp och går fortare. Exakt tidsplan står i offerten.",
       },
       {
         q: "Vilka märken jobbar ni med?",
