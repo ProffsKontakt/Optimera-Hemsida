@@ -81,6 +81,85 @@ export type NewsArticle = {
 
 export const NEWS: NewsArticle[] = [
   {
+    slug: "nytt-elstod-2027-budgeten-2-miljarder-riksdagen-9-december",
+    status: "published",
+    title:
+      "Nytt elstöd 2027: 2 miljarder i budgetuppgörelsen – hur mycket blir det, och när röstar riksdagen?",
+    excerpt:
+      "Blir det ett nytt elstöd 2027? Pengarna finns i budgetuppgörelsen: cirka 2 miljarder kronor till elstöd, som tillägg till övergångsbudgeten. Riksdagen röstar om budgeten onsdagen den 9 december. Hur stödet ska räknas och hur mycket varje hushåll får är däremot inte bestämt. Här är vad partierna föreslår, vad som gäller för november och december och vad EU:s besked om flaskhalspengarna betyder.",
+    category: "Stöd & avdrag",
+    publishedAt: "2026-12-06",
+    updatedAt: "2026-12-06",
+    readTimeMin: 6,
+    image: {
+      src: "/news/nytt-elstod-2027-budgeten-2-miljarder-riksdagen-9-december-grafik.jpg",
+      alt: "Grafik med stapeldiagram över spotpriset i elområde 3 och 4 mot gränsen 1,50 kronor per kWh: 0,82 och 1,57 kronor i oktober, 1,85 och 2,64 i november och 1,93 och 3,04 under 1–6 december 2026. Nyckeltal: 2 miljarder kronor till elstöd 2027 i budgetuppgörelsen, riksdagen röstar om budgetens ramar 9 december och stödet för november blir 35 öre per kWh i elområde 3 och 1,14 kronor i elområde 4",
+      credit: "Grafik: Optimera Energi · Källa: Nord Pool, Regeringen, Sveriges riksdag",
+    },
+    searchPhrases: [
+      "nytt elstöd 2027",
+      "nya elstödet hur mycket",
+      "övergångsbudget elstöd",
+      "elstöd budget",
+      "när röstar riksdagen om budgeten",
+      "elstöd december 2026",
+      "elstöd januari februari",
+      "när betalas elstödet ut 2027",
+    ],
+    sources: [
+      {
+        title: "Tidöpartierna överens om budgeten – elstöd på två miljarder kronor (TT, 4 december 2026)",
+        publisher: "Ny Teknik",
+        url: "https://www.nyteknik.se/samhaelle/tidoepartierna-oeverens-om-budgeten-elstoed-pa-tva-miljarder-kronor/4519993",
+      },
+      {
+        title: "Elisabeth Svantesson: Regeringen överens om budgeten (5 december 2026)",
+        publisher: "TV4 Nyheterna",
+        url: "https://www.tv4.se/artikel/5UbeA7YdliEsAG0ZDUPwM6/svantessons-besked-om-budgeten-regeringen-oeverens",
+      },
+      {
+        title: "Klart med nytt stöd – miljarder på väg till hushållen (4 december 2026)",
+        publisher: "Nu.se",
+        url: "https://nu.se/klart-med-nytt-stod-miljarder-pa-vag-till-hushallen/",
+      },
+      {
+        title: "Budgetmotion 2027 (motion 2026/27:2981 av Mattias Karlsson m.fl., M, KD, L)",
+        publisher: "Sveriges riksdag",
+        url: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/budgetmotion-2027_he022981/",
+      },
+      {
+        title: "Utgiftsområde 21 Energi (motion 2026/27:2799 av Martin Kinnunen m.fl., SD)",
+        publisher: "Sveriges riksdag",
+        url: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/utgiftsomrade-21-energi_he022799/",
+      },
+      {
+        title: "Statens budget 2027 – Rambeslutet (betänkande 2026/27:FiU1, planerad behandling i kammaren 9 december)",
+        publisher: "Sveriges riksdag",
+        url: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/statens-budget-2027-rambeslutet_he01fiu1/",
+      },
+      {
+        title: "Förordning (2026:502) om elstöd till konsumenter för januari–februari 2026",
+        publisher: "Sveriges riksdag",
+        url: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-2026502-om-elstod-till-konsumenter_sfs-2026-502/",
+      },
+      {
+        title: "Frågor och svar om högkostnadsskyddet för el (med stödet för oktober och november)",
+        publisher: "Regeringen",
+        url: "https://www.regeringen.se/regeringens-politik/energi/fragor-och-svar-om-hogkostnadsskyddet-for-el/",
+      },
+      {
+        title: "Day-ahead-priser per elområde, oktober och november samt 1–6 december 2026",
+        publisher: "Nord Pool",
+        url: "https://data.nordpoolgroup.com/auction/day-ahead/prices?deliveryDate=2026-12-06&currency=SEK&aggregation=Monthly&deliveryAreas=SE1,SE2,SE3,SE4",
+      },
+      {
+        title: "Sverige får behålla elmiljarderna – men EU säger nej till elstöd (december 2026)",
+        publisher: "Företagarna",
+        url: "https://www.foretagarna.se/nyheter/riks/2026/december/sverige-far-behalla-elmiljarderna--men-eu-sager-nej-till-elstod/",
+      },
+    ],
+  },
+  {
     slug: "hur-mycket-hojs-elnatsavgiften-2027-vattenfall-ellevio",
     status: "published",
     title:

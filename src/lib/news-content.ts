@@ -38,6 +38,96 @@ export type NewsContent = {
 };
 
 const CONTENT: Record<string, NewsContent> = {
+  "nytt-elstod-2027-budgeten-2-miljarder-riksdagen-9-december": {
+    tldr: [
+      "M, KD och L vill förlänga elstödet under första halvåret 2027. SD vill ha modellen från januari–februari 2026, ett fast belopp per kWh som då var 14–29 öre beroende på elområde.",
+      "För november blir stödet 35 öre per kWh i elområde 3 och 1,14 kr i elområde 4. December ligger hittills över gränsen på 1,50 kr i båda områdena.",
+      "Försäkringskassan betalar oktober–december samlat under vårvintern 2027, utan ansökan. Ett stöd för 2027 har ännu varken regler eller utbetalningsdag.",
+    ],
+    sections: [
+      {
+        h2: "Nytt elstöd 2027: det här står i budgetuppgörelsen",
+        body: [
+          "Fredagen den 4 december enades M, KD, L och SD om att ställa sig bakom övergångsbudgeten, med tillägg på omkring tre miljarder kronor. Cirka två miljarder av dem är ett elstöd till hushållen och 700 miljoner kronor går till billigare jordbruksdiesel. Enligt SD:s ekonomisk-politiska talesperson Henrik Vinge ingår också några mindre poster av mer teknisk karaktär. Centerpartiet var inte med när uppgörelsen togs fram.",
+          "Dagen efter, lördagen den 5 december, meddelade finansminister Elisabeth Svantesson (M) att regeringspartierna är överens om en budget. ”De fyra samarbetspartiernas budget innehåller bland annat ett elstöd till hushåll som är pressade av höga elpriser, och vi stöttar det svenska jordbruket med sänkt skatt på jordbruksdiesel”, skrev hon i ett uttalande till TV4 Nyheterna. Regeringen med M, KD, L och C hade tillträtt dagen innan.",
+          "Om regeringens budget är exakt densamma som uppgörelsen med SD är inte helt klarlagt. SD:s presschef Oskar Cavalli-Björkman sa till DN att elstöd och jordbruksdiesel fanns med i det SD kom överens om med M, KD och L på fredagen, ”så att det är möjligt att det är samma. Men jag vet inte”.",
+          "När vi skrev om elstödet den 21 november fanns inga pengar för 2027. Övergångsbudgeten förlängde inte högkostnadsskyddet, och på regeringens sida om skyddet står det fortfarande att ett beslut för 2027 saknas. Det är tillägget i uppgörelsen som öppnar för ett nytt stöd.",
+        ],
+      },
+      {
+        h2: "När röstar riksdagen om budgeten?",
+        body: [
+          "Onsdagen den 9 december. Då är finansutskottets betänkande om budgetens ramar för 2027 planerat att behandlas i kammaren, enligt riksdagens planering. Elstödet ligger i utgiftsområde 21 Energi, på anslaget för energistöd, som M, KD och L i sin budgetmotion vill öka med 2 000 miljoner kronor för 2027.",
+          "Uppgörelsen är inte antagen förrän riksdagen har röstat. S, MP och V har tillsammans fler mandat än regeringen, enligt TT. Om SD varken hade röstat på M, KD och L:s budget eller på övergångsbudgeten hade de rödgröna därför kunnat få igenom sitt eget budgetförslag.",
+          "Ett ja i riksdagen betyder att pengarna finns, inte att stödet är klart. Tidigare elstöd har regeringen reglerat i förordningar, till exempel förordningen (2026:502) om elstöd för januari–februari 2026, och några regler för ett stöd 2027 finns inte ännu. SD vill dessutom förhandla om en större budget i början av nästa år, enligt Henrik Vinge.",
+        ],
+      },
+      {
+        h2: "Hur mycket blir nya elstödet? Två modeller på bordet",
+        body: [
+          "Det är inte bestämt. Uppgörelsen anger en summa, cirka två miljarder kronor, men inte hur stödet ska räknas eller hur mycket varje hushåll får. Enligt Nu.se krävs ytterligare beslut innan hushållen kan räkna ut sin ersättning.",
+          "M, KD och L skriver i sin budgetmotion att anslaget ska ökas ”för att möjliggöra finansieringen av ett förlängt elstöd under det första halvåret 2027”. Pengarna ska kunna användas om Svenska kraftnäts arbete med att återföra kapacitetsavgifter till nätkunderna dröjer. Någon modell för stödet beskrivs inte.",
+          "SD vill i sin motion om utgiftsområde 21 Energi att stödet utformas enligt förordningen (2026:502) om elstöd till konsumenter för januari och februari 2026. Den gav ett fast belopp för varje kilowattimme som användes under de två månaderna: 14 öre i elområde 1 och 2, 26 öre i elområde 3 och 29 öre i elområde 4. Stöd gavs för högst 10 000 kilowattimmar per uttagspunkt, och pengarna gick till den som stod på elnätsavtalet den 28 februari.",
+          "Källorna beskriver SD:s modell olika. Nu.se skriver att den innebär stöd när månadssnittet i ett elområde går över 1,50 kronor per kilowattimme, för 90 procent av förbrukningen. Det är högkostnadsskyddets modell, som gäller i höst. Förordningen som SD hänvisar till gav i stället ett fast belopp per kilowattimme, oavsett månadens snittpris.",
+          "Räkneexempel med 2026 års belopp: ett hushåll i elområde 3 som använde 4 000 kilowattimmar i januari och februari fick 1 040 kronor, och i elområde 4 blev det 1 160 kronor. Vilka belopp som skulle gälla 2027 är inte bestämt.",
+        ],
+      },
+      {
+        h2: "Elstöd december 2026: högkostnadsskyddet gäller året ut",
+        body: [
+          "Högkostnadsskyddet gäller till och med december. Stöd ges för den del av månadens snittpris som ligger över 1,50 kronor per kilowattimme, för 90 procent av de kilowattimmar hushållet har använt, och moms ingår inte.",
+          "I november blev snittpriset cirka 1,85 kronor i elområde 3 och 2,64 kronor i elområde 4. Stödet blir därför 35 öre per kilowattimme i elområde 3 och 1,14 kronor i elområde 4. Ett hushåll som använde 2 000 kilowattimmar i november får stöd för 1 800 av dem: cirka 630 kronor i elområde 3 och cirka 2 050 kronor i elområde 4. I elområde 1 och 2 blev snittet 0,54 kronor, och där blir det inget stöd.",
+          "December har börjat dyrt. Under 1–6 december är snittet 1,93 kronor i elområde 3 och 3,04 kronor i elområde 4, enligt Nord Pools dygnspriser. Den 4 december var dygnssnittet 5,44 kronor i elområde 4. Det är snittet för hela månaden som avgör, så det går inte att säga säkert ännu om december ger stöd.",
+          "Försäkringskassan betalar ut stödet för oktober, november och december samlat under vårvintern 2027. Har du anmält kontouppgifter till Försäkringskassan vid tidigare stöd behöver du inte göra något.",
+        ],
+      },
+      {
+        h2: "Kan elstödet betalas med flaskhalspengar?",
+        body: [
+          "Det blir svårt efter EU:s besked. Onsdagen den 2 december enades Europaparlamentet och rådet om den sista delen av EU:s nätpaket. Flaskhalsinkomster som uppstår mellan elområden inom ett land undantas från kravet att användas till gränsöverskridande elnätsprojekt, så Sverige får behålla dem. Men förslaget om att få använda flaskhalsinkomster till att kompensera elkunder för höga elpriser kom inte med.",
+          "Därför finns EU:s begränsningar kvar, och det är svårt att betala elstöd direkt med flaskhalspengarna. Svenska kraftnät bedömer enligt Företagarna att det finns en öppning i dagens regelverk för återbetalningar till elanvändare som drabbas hårt av höga elpriser, men hur en sådan återföring skulle gå till är inte klarlagt. Det var den frågan vi skrev om den 18 november.",
+          "M, KD och L:s två miljarder är tänkta att användas om återföringen av kapacitetsavgifter dröjer. SD vill att regeringen ber EU-kommissionen om att få använda flaskhalsintäkter till elstödet, och lyckas det ska de två miljarderna i stället gå till att sänka elskatten 2027.",
+          "M, KD och L föreslog i sin budgetmotion också att den årliga indexeringen av elskatten slopas, så att dagens 36,0 öre per kilowattimme fortsätter gälla. Det finns inte med bland de tillägg som har redovisats i uppgörelsen.",
+        ],
+      },
+      {
+        h2: "Vad betyder det för din kalkyl?",
+        body: [
+          "Räkna inte med elstödet när du räknar på din elkostnad. Pengarna kommer i efterhand, och hur ett stöd för 2027 ska räknas är inte bestämt. Med högkostnadsskyddets modell betalar du dessutom själv hela elpriset upp till 1,50 kronor per kilowattimme, och stödet täcker inte momsen.",
+          "När priset är högt skiljer det mycket mellan dygnets timmar. Den 4 december kostade elen på elbörsen i elområde 4 mellan 2,88 och 8,38 kronor per kilowattimme utan moms, beroende på kvart, enligt Nord Pool. Med ett elavtal där priset följer timmen eller kvarten lönar det sig att flytta förbrukning, som varmvatten och elbilsladdning, till de billigare timmarna. Ett batteri kan göra samma sak automatiskt.",
+        ],
+        bullets: [
+          "Elstöd 2027: cirka 2 miljarder kronor i budgetuppgörelsen. Regler och belopp är inte beslutade.",
+          "Riksdagen röstar om budgetens ramar onsdagen den 9 december.",
+          "November 2026: 35 öre per kWh i stöd i elområde 3 och 1,14 kr i elområde 4, för 90 procent av förbrukningen.",
+          "December 2026: stöd om månadens snittpris går över 1,50 kr per kWh. Hittills 1,93 kr i elområde 3 och 3,04 kr i elområde 4.",
+          "Utbetalning: oktober–december samlat under vårvintern 2027, via Försäkringskassan.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "När betalas elstödet ut 2027?",
+        a: "Stödet för oktober, november och december 2026 betalar Försäkringskassan ut samlat under vårvintern 2027, och man behöver inte söka. För ett nytt elstöd 2027 finns ingen utbetalningsdag ännu, eftersom reglerna inte är beslutade.",
+      },
+      {
+        q: "Hur mycket blir nya elstödet?",
+        a: "Det är inte bestämt. Budgetuppgörelsen avsätter cirka 2 miljarder kronor till elstöd 2027 men säger inte hur mycket varje hushåll får. SD vill använda modellen från januari–februari 2026, som gav 14–29 öre per kilowattimme beroende på elområde.",
+      },
+      {
+        q: "Blir det elstöd för december 2026?",
+        a: "Det avgörs av december månads snittpris. Går det över 1,50 kronor per kilowattimme i ett elområde får hushållen där stöd för december. Under 1–6 december var snittet 1,93 kronor i elområde 3 och 3,04 kronor i elområde 4.",
+      },
+      {
+        q: "När röstar riksdagen om budgeten?",
+        a: "Onsdagen den 9 december är riksdagens beslut om budgetens ramar för 2027 planerat. Elstödet i budgetuppgörelsen är inte antaget förrän riksdagen har röstat.",
+      },
+      {
+        q: "Finns det elstöd i övergångsbudget för 2027?",
+        a: "Nej. Övergångsbudgeten förlängde inte högkostnadsskyddet efter 2026. Elstödet på cirka 2 miljarder kronor är ett tillägg som M, KD, L och SD enades om den 4 december. Dagen efter sa finansministern att även regeringens budget innehåller ett elstöd.",
+      },
+    ],
+  },
   "hur-mycket-hojs-elnatsavgiften-2027-vattenfall-ellevio": {
     tldr: [
       "Hos Vattenfall går den fasta avgiften för 20 A från 8 085 till 8 495 kr om året och överföringen från 44,5 till 46,5 öre per kWh. Med 20 000 kWh blir det 810 kr mer per år.",
