@@ -973,17 +973,17 @@ export const QUESTIONS: SolarQuestion[] = [
       {
         h2: "Var du bor och hur taket ligger avgör",
         paragraphs: [
-          "Energimyndighetens intervall gäller paneler mot söder med 30–50 graders lutning och utan skugga. EU:s beräkningsverktyg PVGIS ger för ett tak mot söder med 30 graders lutning cirka 1 040 kWh per kWp i Malmö, 940 i Stockholm och Luleå, 910 i Göteborg och 780 i Kiruna. PVGIS räknar inte med snö, så i norr kan utfallet bli lägre.",
-          "Optimera Energis kalkyler utgår från cirka 1 050 kWh per kWp för ett välplacerat tak i Stockholm. Det ligger i den övre delen av intervallet, i nivå med Energimyndighetens rapport från 2018 som anger 1 061 kWh per kW för Stockholms kustområde vid optimal lutning. En svensk utvärdering från 2017 fann dessutom att dåvarande PVGIS med standardinställningar i snitt gav 9–12 procent lägre produktion än verkliga anläggningar uppmätte. Mellan ett sämre och ett bättre solår skiljer det omkring 10 procent."
+          "Energimyndighetens intervall gäller paneler mot söder med 30–50 graders lutning och utan skugga. EU:s beräkningsverktyg PVGIS ger för paneler monterade på ett tak mot söder med 30 graders lutning cirka 1 015 kWh per kWp i Malmö, 940 i Stockholm och Luleå, 910 i Göteborg och 785 i Kiruna (PVGIS 5.3, väderdata 2005–2023). PVGIS räknar inte med snö, så i norr kan utfallet bli lägre.",
+          "Optimera Energis kalkyler utgår från cirka 1 050 kWh per kWp för ett välplacerat tak i Stockholm. Det ligger i den övre delen av intervallet, i nivå med Energimyndighetens rapport från 2018 som anger 1 061 kWh per kW för Stockholms kustområde vid optimal lutning. En svensk utvärdering från 2017 fann dessutom att dåvarande PVGIS med standardinställningar i snitt gav 9–12 procent lägre produktion än verkliga anläggningar uppmätte. Enligt PVGIS varierar årsproduktionen i Stockholm med i snitt cirka 4 procent från år till år."
         ]
       },
       {
         h2: "Per månad och per dag",
         paragraphs: [
-          "Exempel: 10 kWp i Stockholm, takmonterat mot söder med 30 graders lutning, utan skugga och med PVGIS standardförluster på 14 procent:"
+          "Exempel: 10 kWp i Stockholm, monterat på taket mot söder med 30 graders lutning, utan skugga och med PVGIS rekommenderade systemförluster på 14 procent:"
         ],
         bullets: [
-          "Juni: cirka 1 400 kWh, i snitt runt 47 kWh per dag och 60–70 kWh en klar dag.",
+          "Juni: cirka 1 400 kWh, i snitt runt 46 kWh per dag. Klara dagar ger mer och mulna mindre.",
           "Mars och september: cirka 830–840 kWh per månad.",
           "December: cirka 100 kWh, i snitt drygt 3 kWh per dag.",
           "Hela året: cirka 9 400 kWh."
@@ -1040,7 +1040,7 @@ export const QUESTIONS: SolarQuestion[] = [
         label: "Räkna på ditt hus i kalkylatorn"
       }
     ],
-    updatedAt: "2026-10-03"
+    updatedAt: "2026-12-07"
   },
   {
     slug: "vaderstreck-och-lutning",
@@ -1052,7 +1052,7 @@ export const QUESTIONS: SolarQuestion[] = [
       {
         h2: "Så mycket ger olika lägen",
         paragraphs: [
-          "Exempel: beräknat med PVGIS för takmonterade paneler i Stockholm, som andel av bästa läge (söder, cirka 45 graders lutning):"
+          "Exempel: beräknat med PVGIS 5.3 (väderdata 2005–2023) för takmonterade paneler i Stockholm, som andel av bästa läge (söder, cirka 45 graders lutning):"
         ],
         bullets: [
           "Söder, 27–50 grader: 97–100 procent",
@@ -1117,7 +1117,7 @@ export const QUESTIONS: SolarQuestion[] = [
         label: "Räkna på ditt tak i kalkylatorn"
       }
     ],
-    updatedAt: "2026-10-03"
+    updatedAt: "2026-12-07"
   },
   {
     slug: "solceller-pa-vintern",
@@ -1287,7 +1287,7 @@ export const QUESTIONS: SolarQuestion[] = [
         label: "Tjänst: solpaneler"
       }
     ],
-    updatedAt: "2026-10-03"
+    updatedAt: "2026-12-07"
   },
   {
     slug: "hur-mycket-producerar-en-solpanel",
