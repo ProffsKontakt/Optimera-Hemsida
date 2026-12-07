@@ -1845,7 +1845,7 @@ export const CONCEPTS: BatteryConcept[] = [
       {
         h2: "Kan man ha hembatteri utan solceller?",
         paragraphs: [
-          "Ja. Ett batteri kan installeras utan solceller och laddas från elnätet. Installationen ska göras av ett elinstallationsföretag som är registrerat hos Elsäkerhetsverket, precis som för solceller.",
+          "Ja. Du måste inte ha solceller för att ha ett batteri – det kan installeras utan solceller och laddas från elnätet. Installationen ska göras av ett elinstallationsföretag som är registrerat hos Elsäkerhetsverket, precis som för solceller.",
           "Skillnaden är ekonomin. Skatteverket godkänner inte grönt avdrag för ”installation av system för lagring av el utan egen elproduktion”. Batteriet ska vara kopplat till en nätansluten anläggning för egen förnybar el, till exempel solceller, och lagra egenproducerad el."
         ]
       },
@@ -1890,6 +1890,7 @@ export const CONCEPTS: BatteryConcept[] = [
       }
     ],
     searchPhrases: [
+      "måste man ha solceller för att ha batteri",
       "batteri utan solceller lönsamt",
       "kan man ha hembatteri utan solceller",
       "batterilager villa utan solceller",
@@ -1964,7 +1965,7 @@ export const CONCEPTS: BatteryConcept[] = [
         label: "Räkna på batteriet i kalkylatorn"
       }
     ],
-    updatedAt: "2026-10-27"
+    updatedAt: "2026-12-07"
   },
   {
     slug: "batteriets-intaktskallor",
