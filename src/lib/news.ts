@@ -81,6 +81,86 @@ export type NewsArticle = {
 
 export const NEWS: NewsArticle[] = [
   {
+    slug: "vem-ar-energiminister-carl-oskar-bohlin-svar-vinter-elpriser",
+    status: "published",
+    title:
+      "Vem är energiminister? Carl-Oskar Bohlin tar över – och varnar för en ”mycket, mycket svår vinter”",
+    excerpt:
+      "Vem är energiminister i Sverige? Sedan den 4 december är det Carl-Oskar Bohlin (M), som tog över efter Ebba Busch (KD) när den nya regeringen tillträdde. Hans första besked är att vintern blir svår och att elkonsumenterna behöver stöd på kort sikt. Här är vad regeringens energipolitik innebär enligt regeringsförklaringen, vad som redan är beslutat om elstöd och vad som fortfarande är öppet.",
+    category: "Energipolitik",
+    publishedAt: "2026-12-09",
+    updatedAt: "2026-12-09",
+    readTimeMin: 5,
+    image: {
+      src: "/news/vem-ar-energiminister-carl-oskar-bohlin-svar-vinter-elpriser-grafik.jpg",
+      alt: "Grafik med en tecknad vinterkväll där ett kärnkraftverk och havsbaserade vindkraftverk syns vid horisonten, med nyckeltal: Carl-Oskar Bohlin tillträdde som energiminister den 4 december, budgetuppgörelsen har 2 miljarder kronor till elstöd 2027, och snittpriset den 1–9 december var 2,90 kronor per kWh i elområde 4 och 1,87 kronor i elområde 3",
+      credit: "Grafik: Optimera Energi · Källa: Regeringen, TT, Nord Pool",
+    },
+    searchPhrases: [
+      "vem är energiminister",
+      "vem är energiminister i sverige",
+      "vem är sveriges energiminister",
+      "energiminister 2026",
+      "energiminister bohlin",
+      "förra energiministern",
+      "regeringens energipolitik",
+      "regeringsförklaringen 2026",
+      "regeringen om elpriserna",
+    ],
+    sources: [
+      {
+        title: "Regeringsförklaringen den 4 december 2026",
+        publisher: "Regeringen",
+        url: "https://www.regeringen.se/tal/2026/12/regeringsforklaringen-den-4-december-2026/",
+      },
+      {
+        title: "Energi – ansvariga statsråd (Carl-Oskar Bohlin, energiminister)",
+        publisher: "Regeringen",
+        url: "https://www.regeringen.se/regeringens-politik/energi/",
+      },
+      {
+        title: "Carl-Oskar Bohlin blir ny energiminister (4 december 2026)",
+        publisher: "Energiföretagen Sverige (tidningen Energi)",
+        url: "https://www.energi.se/artiklar/2026/december-2026/carl-oskar-bohlin-blir-ny-energiminister/",
+      },
+      {
+        title: "Nya regeringen: här är alla ministrar (december 2026)",
+        publisher: "Företagarna",
+        url: "https://www.foretagarna.se/nyheter/riks/2026/december/nya-regeringen-har-ar-alla-ministrar/",
+      },
+      {
+        title: "Bohlin om elpriserna: ”Mycket, mycket svår vinter” (8 december 2026)",
+        publisher: "TV4 Nyheterna",
+        url: "https://www.tv4.se/just-nu/Nava8TM3pYFFnLoR791eu/bohlin-om-elpriserna-mycket-mycket-svar-vinter",
+      },
+      {
+        title: "Besked om kärnkraft och elbilspremie – men inget konkret om AI eller ingenjörer (4 december 2026)",
+        publisher: "Ny Teknik",
+        url: "https://www.nyteknik.se/samhaelle/besked-om-kaernkraft-och-elbilspremie-men-inget-konkret-om-ai-eller-ingenjoerer/4520043",
+      },
+      {
+        title: "S kräver ytterligare miljarder i elstöd: ”Bör ske utan dröjsmål” (TT, 8 december 2026)",
+        publisher: "Ny Teknik",
+        url: "https://www.nyteknik.se/energi/s-kraever-ytterligare-miljarder-i-elstoed-boer-ske-utan-droejsmal/4520782",
+      },
+      {
+        title: "Statens budget 2027 – Rambeslutet (betänkande 2026/27:FiU1, planerad behandling i kammaren 9 december)",
+        publisher: "Sveriges riksdag",
+        url: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/statens-budget-2027-rambeslutet_he01fiu1/",
+      },
+      {
+        title: "Frågor och svar om högkostnadsskyddet för el",
+        publisher: "Regeringen",
+        url: "https://www.regeringen.se/regeringens-politik/energi/fragor-och-svar-om-hogkostnadsskyddet-for-el/",
+      },
+      {
+        title: "Day-ahead-priser per elområde, 1–9 december 2026",
+        publisher: "Nord Pool",
+        url: "https://data.nordpoolgroup.com/auction/day-ahead/prices?deliveryDate=2026-12-09&currency=SEK&aggregation=Daily&deliveryAreas=SE1,SE2,SE3,SE4",
+      },
+    ],
+  },
+  {
     slug: "nytt-elstod-2027-budgeten-2-miljarder-riksdagen-9-december",
     status: "published",
     title:

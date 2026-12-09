@@ -38,6 +38,84 @@ export type NewsContent = {
 };
 
 const CONTENT: Record<string, NewsContent> = {
+  "vem-ar-energiminister-carl-oskar-bohlin-svar-vinter-elpriser": {
+    tldr: [
+      "Bohlin är jurist och var minister för civilt försvar från 2022. I samma departement blev Emma Ytterell (C) miljö- och klimatminister och Elisabeth Thand Ringqvist (C) näringsminister.",
+      "Regeringsförklaringen: kärnkraftsutbyggnaden fortsätter, havsbaserad vindkraft ses som ett viktigt kraftslag och alla fossilfria kraftslag ska få bättre förutsättningar.",
+      "Budgeten för 2027, med cirka 2 miljarder kronor till elstöd, har majoritet och röstas i riksdagen den 9 december. Hur stödet ska se ut, och om det blir mer, är inte beslutat.",
+    ],
+    sections: [
+      {
+        h2: "Vem är Sveriges energiminister?",
+        body: [
+          "Carl-Oskar Bohlin (M). Fredagen den 4 december lämnade statsminister Ulf Kristersson regeringsförklaringen till riksdagen och berättade vilka statsråd som ingår i den nya regeringen. Bohlin blev energiminister och tog över energipolitiken efter Ebba Busch (KD), som var energi- och näringsminister och nu blir utrikesminister.",
+          "Bohlin är jurist och har varit minister för civilt försvar sedan 2022, enligt Energiföretagens tidning Energi. Han har också varit ordförande i riksdagens näringsutskott och var en kort tid Moderaternas talesperson i energifrågor före valet 2022. Som minister för civilt försvar hade han bland annat beredskapen i elförsörjningen på sitt bord.",
+          "Energifrågorna hör till Klimat- och näringslivsdepartementet. Där blev Emma Ytterell (C) ny miljö- och klimatminister och Centerpartiets partiledare Elisabeth Thand Ringqvist ny näringsminister och vice statsminister.",
+        ],
+      },
+      {
+        h2: "Vad säger regeringen om elpriserna?",
+        body: [
+          "”I Sverige står vi inför en vinter som kan ge rekordhöga elpriser”, sa Ulf Kristersson i regeringsförklaringen. Samma dag skrev Bohlin på X att den stora uppgiften är att komma bort från det som den dagen syntes i ”absurda elpriser i södra delen av landet”. Han skrev också att ”ledtiderna är långa”, enligt tidningen Energi.",
+          "I SVT:s Aktuellt den 8 december sa han: ”Allting talar för att vi står inför en mycket, mycket svår vinter i Sverige och på de europeiska energimarknaderna.” Han sa också att ”på kort sikt så kommer vi behöva stötta svenska elkonsumenter så att vi tar oss igenom den här vintern”, enligt TV4. Vänsterpartiets partiledare Nooshi Dadgostar, som debatterade mot honom, kallade läget en elpriskris och inte en elkris.",
+          "Elpriset i södra Sverige har varit högt i december. Under 1–9 december var snittpriset 2,90 kronor per kilowattimme i elområde 4 och 1,87 kronor i elområde 3, utan moms, enligt Nord Pool. I elområde 1 och 2 var snittet 0,25 respektive 0,23 kronor.",
+        ],
+      },
+      {
+        h2: "Vad är regeringens energipolitik? Det här står i regeringsförklaringen 2026",
+        body: [
+          "Regeringsförklaringen ger riktningen men få detaljer. Enligt Ny Teknik säger den inte vad målet för fordonen ska vara eller om havsvinden ska få statligt stöd, och en skrivning om breda energipolitiska samtal, som fanns i en tidigare överenskommelse mellan de fyra partierna, har tagits bort.",
+          "Det här står om energi och klimat:",
+        ],
+        bullets: [
+          "Den planerade utbyggnaden av ny kärnkraft fortsätter.",
+          "Havsbaserad vindkraft ses framöver som ett viktigt kraftslag för att nå energi- och klimatmålen.",
+          "Alla fossilfria kraftslag ska ges bättre förutsättningar, och den småskaliga vattenkraften ska värnas.",
+          "Möjligheterna till energieffektivisering och omställning ska stärkas.",
+          "Ett elektrifieringsmål för nyförsäljning av fordon införs, liksom en breddad elbilspremie.",
+        ],
+      },
+      {
+        h2: "Vad är beslutat om elstöd – och vad är öppet?",
+        body: [
+          "Cirka två miljarder kronor till elstöd ingår i budgeten för 2027, som regeringen har säkrat majoritet för, enligt TT. Pengarna ska täcka upp för höga elpriser i vinter. Riksdagen röstar om budgetens ramar onsdagen den 9 december. Hur stödet ska räknas och vem som får det är inte beslutat. Det gick vi igenom den 6 december.",
+          "Det nuvarande högkostnadsskyddet gäller till och med december. Hushållen får stöd för den del av månadens snittpris som ligger över 1,50 kronor per kilowattimme, för 90 procent av förbrukningen. Med snittet hittills i december skulle det bli stöd i elområde 3 och 4, men det är hela månadens snitt som avgör.",
+          "Oppositionen vill gå längre. Socialdemokraterna vill att Svenska kraftnät ”utan dröjsmål” ska återföra flaskhalsintäkter till hushåll och företag och att riksdagen beslutar om det i december. Vid årsskiftet 2025/2026 hade Svenska kraftnät drygt 85 miljarder kronor i flaskhalsintäkter, enligt Energiföretagen.",
+        ],
+      },
+      {
+        h2: "Vad betyder det för din kalkyl?",
+        body: [
+          "Regeringsbytet ändrar inte din elräkning i vinter. Det som påverkar den är elpriset, ditt elavtal och högkostnadsskyddet, som betalas ut i efterhand: stödet för oktober–december kommer under vårvintern 2027, enligt regeringen.",
+          "Regeringens långsiktiga linje, mer kärnkraft och havsbaserad vindkraft, tar lång tid att bygga. Fram till dess beskriver Bohlin själv elpriset som ”beroende av vädrets nycker och kontinentens prissättning”. Det du kan påverka är när du använder el: med ett elavtal som följer timmen eller kvarten lönar det sig att lägga till exempel varmvatten och elbilsladdning på de billigare timmarna.",
+        ],
+        bullets: [
+          "Energiminister: Carl-Oskar Bohlin (M) sedan 4 december 2026.",
+          "Elstödet i budgeten för 2027: cirka 2 miljarder kronor, regler inte beslutade.",
+          "Högkostnadsskyddet: gäller till och med december, stöd över 1,50 kr/kWh.",
+          "December hittills: 2,90 kr/kWh i elområde 4 och 1,87 kr/kWh i elområde 3 (1–9 december).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Vem är energiminister i Sverige?",
+        a: "Carl-Oskar Bohlin (M) är energiminister sedan den 4 december 2026. Han hör till Klimat- och näringslivsdepartementet och var tidigare minister för civilt försvar.",
+      },
+      {
+        q: "Vem var förra energiministern?",
+        a: "Ebba Busch (KD), som var energi- och näringsminister i den förra regeringen. I den nya regeringen är hon utrikesminister.",
+      },
+      {
+        q: "Vad står det om energi i regeringsförklaringen 2026?",
+        a: "Att den planerade utbyggnaden av ny kärnkraft fortsätter, att havsbaserad vindkraft ses som ett viktigt kraftslag, att alla fossilfria kraftslag ska ges bättre förutsättningar och att den småskaliga vattenkraften ska värnas. Regeringsförklaringen inleds med att Sverige står inför en vinter som kan ge rekordhöga elpriser.",
+      },
+      {
+        q: "Vad gör regeringen åt elpriserna?",
+        a: "På kort sikt finns cirka 2 miljarder kronor till elstöd i budgeten för 2027, och Bohlin säger att elkonsumenterna behöver stöd för att ta sig igenom vintern. På längre sikt vill regeringen bygga ut kärnkraften och ser havsbaserad vindkraft som viktig. Några ytterligare åtgärder har inte presenterats.",
+      },
+    ],
+  },
   "nytt-elstod-2027-budgeten-2-miljarder-riksdagen-9-december": {
     tldr: [
       "M, KD och L vill förlänga elstödet under första halvåret 2027. SD vill ha modellen från januari–februari 2026, ett fast belopp per kWh som då var 14–29 öre beroende på elområde.",
