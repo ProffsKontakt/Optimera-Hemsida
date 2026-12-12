@@ -81,6 +81,86 @@ export type NewsArticle = {
 
 export const NEWS: NewsArticle[] = [
   {
+    slug: "sankt-elskatt-2027-elskatten-hojs-36-2-ore",
+    status: "published",
+    title:
+      "Blir det sänkt elskatt 2027? Elskatten höjs till 36,2 öre – här är vad partierna vill",
+    excerpt:
+      "Elskatten höjs 2027 med 0,2 öre till 36,2 öre per kilowattimme, eller 45,25 öre inklusive moms. Samtidigt kräver Socialdemokraterna sänkt elskatt mitt i elpriskrisen, och energiminister Carl-Oskar Bohlin säger att han inte har några nya skattebesked. Här är hur mycket elskatten är, varför den räknas upp varje år och vad som krävs för en sänkning.",
+    category: "Energipolitik",
+    publishedAt: "2026-12-12",
+    updatedAt: "2026-12-12",
+    readTimeMin: 6,
+    image: {
+      src: "/news/sankt-elskatt-2027-elskatten-hojs-36-2-ore-grafik.jpg",
+      alt: "Grafik med en tecknad vinterkväll där ett rött hus med tända fönster och elstolpar syns i snön, ett stapeldiagram över elskatten 2022–2027 och nyckeltal: elskatten blir 36,2 öre per kWh 2027, 45,25 öre med moms, cirka 50 kronor mer om året för en villa som använder 20 000 kWh, och Danmarks elafgift är 0,8 danska öre per kWh 2026–2027",
+      credit: "Grafik: Optimera Energi · Källa: Skatteverket, Skattestyrelsen (Danmark)",
+    },
+    searchPhrases: [
+      "sänkt elskatt 2027",
+      "elskatten höjs 2027",
+      "hur mycket är elskatten",
+      "elskatt per kwh",
+      "elskatt inkl moms",
+      "hur mycket har elskatten höjts sedan 2022",
+      "vad är indexering av elskatten",
+      "elskatt eu miniminivå",
+      "elskatten i danmark",
+    ],
+    sources: [
+      {
+        title: "Skatt på el – skattesats för 2027 och tidigare år",
+        publisher: "Skatteverket",
+        url: "https://www.skatteverket.se/foretag/skatterochavdrag/punktskatter/energiskatter/skattpael",
+      },
+      {
+        title: "Mikroproduktion av förnybar el privat – bostad (ingen energiskatt på solel under 500 kW)",
+        publisher: "Skatteverket",
+        url: "https://www.skatteverket.se/privat/fastigheterochbostad/inkomsterfranbostad/mikroproduktionavfornybarelprivatbostad.4.12815e4f14a62bc048f41a7.html",
+      },
+      {
+        title: "Promemoria: Slopad indexering av energiskatten på el (mars 2026)",
+        publisher: "Regeringen",
+        url: "https://regeringen.se/rattsliga-dokument/departementsserien-och-promemorior/2026/03/slopad-indexering-av-energiskatten-pa-el/",
+      },
+      {
+        title: "Statens budget 2027 – Rambeslutet (betänkande 2026/27:FiU1, motioner och reservation om elskatten)",
+        publisher: "Sveriges riksdag",
+        url: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/statens-budget-2027-rambeslutet_he01fiu1/",
+      },
+      {
+        title: "Votering om budgetens ramar, FiU1 punkt 2, 9 december 2026 (resultat per parti)",
+        publisher: "Sveriges riksdag",
+        url: "https://data.riksdagen.se/voteringlista/?rm=2026%2F27&bet=FiU1&punkt=2&gruppering=parti&utformat=html",
+      },
+      {
+        title: "Elskatten höjs vid årsskiftet – ny nivå fastställd",
+        publisher: "Nyheter24",
+        url: "https://nyheter24.se/nyheter/ekonomi/privatekonomi/1529764-elskatten-hojs-vid-arsskiftet-ny-niva-faststalld",
+      },
+      {
+        title: "Andersson kräver sänkt elskatt (TT, 11 december 2026)",
+        publisher: "Upsala Nya Tidning",
+        url: "https://www.unt.se/ekonomi/politik/artikel/andersson-kraver-sankt-elskatt/r0ene7dj",
+      },
+      {
+        title: "Bohlin: Inga nya besked om sänkt elskatt (TT, 10 december 2026)",
+        publisher: "Fokus",
+        url: "https://www.fokus.se/nyheter/bohlin-inga-nya-besked-om-sankt-elskatt/",
+      },
+      {
+        title: "Midlertidig nedsættelse af elafgiften i 2026 og 2027",
+        publisher: "Skattestyrelsen (Danmark)",
+        url: "https://skat.dk/erhverv/afgifter-paa-varer-og-ydelser-punktafgifter/nyhedsbrev-afgifter/midlertidig-nedsaettelse-af-elafgiften-i-2026-og-2027",
+      },
+      {
+        title: "Rådets direktiv 2003/96/EG om beskattning av energiprodukter och elektricitet (minimiskattenivåer, tabell C)",
+        publisher: "EUR-Lex",
+        url: "https://eur-lex.europa.eu/legal-content/SV/TXT/HTML/?uri=CELEX:32003L0096",
+      },
+    ],
+  },
+  {
     slug: "vem-ar-energiminister-carl-oskar-bohlin-svar-vinter-elpriser",
     status: "published",
     title:

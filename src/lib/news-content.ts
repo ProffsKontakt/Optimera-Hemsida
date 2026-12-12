@@ -38,6 +38,101 @@ export type NewsContent = {
 };
 
 const CONTENT: Record<string, NewsContent> = {
+  "sankt-elskatt-2027-elskatten-hojs-36-2-ore": {
+    tldr: [
+      "En villa som använder 20 000 kWh om året betalar cirka 50 kronor mer 2027. Hela elskatten blir då 9 050 kronor om året, med moms.",
+      "M, KD, L och SD föreslog i sina budgetmotioner att uppräkningen skulle stoppas, och S, V och MP ställde sig bakom det. Ändå kom det inte med i budgeten som klubbades den 9 december.",
+      "Solel som du producerar själv är fri från energiskatt. Varje egen kilowattimme du använder sparar 45,25 öre i skatt och moms 2027, utöver elpriset.",
+    ],
+    sections: [
+      {
+        h2: "Elskatten höjs 2027: så mycket blir det",
+        body: [
+          "Från den 1 januari 2027 är energiskatten på el 36,2 öre per kilowattimme, enligt Skatteverket. I år är den 36,0 öre. Med 25 procent moms blir det 45,25 öre per kilowattimme, mot 45 öre i dag. Regeringen har fastställt den nya nivån i en förordning, enligt Nyheter24.",
+          "I kronor är höjningen liten. Ett hushåll som använder 20 000 kilowattimmar om året betalar cirka 50 kronor mer, och med 10 000 kilowattimmar blir det cirka 25 kronor. I vissa kommuner i norra Sverige är skatten 9,6 öre lägre per kilowattimme. Där blir den 26,6 öre 2027, eller 33,25 öre med moms.",
+          "När vi skrev om budgetläget i oktober var nivån för 2027 inte fastställd, men utan nya beslut skulle skatten räknas upp till omkring 36,2 öre. Så blev det.",
+        ],
+      },
+      {
+        h2: "Hur mycket är elskatten – och hur mycket har den höjts sedan 2022?",
+        body: [
+          "Elskatten heter formellt energiskatt på el och tas ut för varje kilowattimme du köper. Momsen läggs på ovanpå. En villa som använder 20 000 kilowattimmar om året betalar 9 050 kronor i elskatt med moms 2027.",
+          "Sedan 2022 har skatten först stigit och sedan sänkts. Från 2022 till 2025 steg den med sammanlagt 7,9 öre, till 43,9 öre. Den 1 januari 2026 sänktes den med nästan 20 procent, till 36,0 öre, enligt regeringen. Jämfört med 2022 är elskatten 2027 alltså 0,2 öre högre. Så här har skattesatsen sett ut utan moms, enligt Skatteverket:",
+        ],
+        bullets: [
+          "2022: 36,0 öre per kWh",
+          "2023: 39,2 öre per kWh",
+          "2024: 42,8 öre per kWh",
+          "2025: 43,9 öre per kWh",
+          "2026: 36,0 öre per kWh",
+          "2027: 36,2 öre per kWh, 45,25 öre med moms",
+        ],
+      },
+      {
+        h2: "Vad är indexering av elskatten – och varför stoppades den inte i budgeten?",
+        body: [
+          "Indexeringen betyder att skatten räknas om varje år efter hur priserna i samhället har ändrats. Enligt lagen om skatt på energi jämförs prisläget i juni med juni året innan, och regeringen ska före utgången av november fastställa nästa års skatt i en förordning. Det är den regeln som ger 36,2 öre 2027.",
+          "I mars 2026 föreslog den dåvarande regeringen att indexeringen skulle slopas för gott, så att 36,0 öre skulle gälla även efter årsskiftet. Enligt promemorian leder indexeringen annars till fortsatt ökade elkostnader. Förslaget skickades på remiss, men övergångsbudgeten som regeringen lade fram efter valet innehöll det inte.",
+          "Flera partier ville stoppa uppräkningen. M, KD och L föreslog i sin budgetmotion att indexeringen skulle slopas från den 1 januari 2027, och Sverigedemokraterna föreslog samma sak i sin motion. S, V och MP ställde sig bakom förslaget i sin gemensamma reservation i finansutskottet och räknade med att det skulle minska skatteintäkterna med 200 miljoner kronor 2027.",
+          "Men förslaget fanns inte med i finansutskottets förslag, och riksdagen avslog motionernas förslag om skatteändringar. Den 9 december röstade riksdagen för utskottets förslag om budgetens ramar med 176 röster mot 136. M, KD, L, C och SD röstade ja, och S, V och MP röstade nej. Uppräkningen gäller därför som vanligt.",
+        ],
+      },
+      {
+        h2: "Blir det sänkt elskatt 2027? Det här säger partierna",
+        body: [
+          "Det finns inget beslut om sänkt elskatt för 2027. Skattesatsen står i lagen om skatt på energi, och för att ändra den krävs att riksdagen beslutar om en lagändring.",
+          "Socialdemokraternas partiledare Magdalena Andersson kräver att regeringen backar från uppräkningen och sänker elskatten. ”Svenska hushåll ska inte betala mer i skatt mitt i en elpriskris. Sänk elskatten”, sa hon i en intervju med Expressen, enligt TT. Hon vill också att flaskhalsintäkterna betalas tillbaka till familjer och företag och att regeringen lägger fram ett krispaket mot de höga elpriserna inom en vecka.",
+          "Energiminister Carl-Oskar Bohlin (M) har inte lovat någon sänkning. ”Jag har inga nya skattebesked att ge här i dag. Mitt fokus just nu är att se till att vi kan använda flaskhalsintäkter på ett rimligt sätt”, sa han den 10 december på väg in till sitt första EU-möte som energiminister, enligt TT. Han påpekade att den förra regeringen sänkte elskatten med ungefär 20 procent. På X har han skrivit att hans fulla fokus är ”att mildra situationen på kort sikt genom att försöka ta kontroll över flaskhalsintäkter”.",
+          "Det finns också röster för en sänkning i hans eget parti. Carl Johan Sonesson (M), regionstyrelsens ordförande i Skåne, vill se akuta åtgärder i vinter och tycker att en sänkt elskatt vore ett enkelt och snabbt sätt att få ner kostnaderna, enligt TT.",
+        ],
+      },
+      {
+        h2: "Elskatt i Europa: EU:s miniminivå och elskatten i Danmark",
+        body: [
+          "EU:s energiskattedirektiv sätter en lägsta skatt på el: 1 euro per megawattimme för el som inte används yrkesmässigt, som hushållens, och 0,5 euro för yrkesmässig användning. För hushållen motsvarar det 0,1 eurocent per kilowattimme, runt ett öre, enligt TT. Den svenska elskatten på 36,2 öre ligger alltså långt över miniminivån.",
+          "Danmark har sänkt sin elafgift till 0,8 danska öre per kilowattimme från den 1 januari 2026 till den 31 december 2027, enligt danska Skattestyrelsen. Sänkningen är tillfällig.",
+          "Energiföretagen Sverige kritiserar att skatten fortsätter att räknas upp. ”De successiva uppräkningarna av energiskatten på el gör att Sverige fortsätter ligga bland de länder i Europa med högst energiskatt på el”, säger Erik Thornström, ansvarig för skatter och styrmedel, enligt Nyheter24.",
+        ],
+      },
+      {
+        h2: "Vad betyder det för din kalkyl?",
+        body: [
+          "Höjningen 2027 märks knappt: cirka 50 kronor om året för en villa som använder 20 000 kilowattimmar. Elpriset betyder mycket mer. Är elpriset 10 öre högre per kilowattimme kostar det samma villa 2 500 kronor mer om året, med moms.",
+          "Elskatten tas bara ut på el du köper. Har du en solcellsanläggning under 500 kilowatt behöver du inte betala energiskatt på elen du producerar, enligt Skatteverket, och en anläggning på ett villatak blir inte så stor. Varje kilowattimme egen solel som du använder i stället för att köpa sparar därför 45,25 öre i skatt och moms 2027, utöver det du sparar på själva elpriset.",
+          "Ett batteri ändrar inte skatten per kilowattimme, den är densamma alla timmar. Men lagrar batteriet din egen solel till kvällen slipper du köpa den kilowattimmen, och då slipper du också skatten på den.",
+        ],
+        bullets: [
+          "Elskatt per kWh 2027: 36,2 öre utan moms.",
+          "Elskatt inkl. moms 2027: 45,25 öre per kWh.",
+          "Höjning: cirka 50 kronor om året vid 20 000 kWh.",
+          "Sänkt elskatt 2027: inget beslut. S kräver en sänkning, regeringen har inga nya besked.",
+          "Egen solel som du använder själv: ingen energiskatt.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Blir det sänkt elskatt 2027?",
+        a: "Det finns inget beslut om det. Elskatten höjs till 36,2 öre per kilowattimme den 1 januari 2027. Socialdemokraterna kräver en sänkning, och energiminister Carl-Oskar Bohlin säger att han inte har några nya skattebesked. En sänkning kräver att riksdagen ändrar lagen om skatt på energi.",
+      },
+      {
+        q: "Hur mycket är elskatten 2027?",
+        a: "36,2 öre per kilowattimme utan moms och 45,25 öre med moms. I vissa kommuner i norra Sverige är den 26,6 öre, eller 33,25 öre med moms.",
+      },
+      {
+        q: "Hur mycket har elskatten höjts sedan 2022?",
+        a: "Med 0,2 öre per kilowattimme, räknat från 2022 till 2027. Skatten var 36,0 öre 2022 och räknades upp till 43,9 öre 2025. Den 1 januari 2026 sänktes den till 36,0 öre, och 2027 blir den 36,2 öre.",
+      },
+      {
+        q: "Vad är indexering av elskatten?",
+        a: "Att skatten räknas om varje år efter hur konsumentprisindex har ändrats från juni till juni. Regeringen fastställer nästa års nivå före utgången av november. Flera partier har föreslagit att indexeringen ska slopas, men något beslut om det finns inte.",
+      },
+      {
+        q: "Vad är EU:s miniminivå för elskatt?",
+        a: "1 euro per megawattimme för el som hushåll använder och 0,5 euro för yrkesmässig användning, enligt EU:s energiskattedirektiv. För hushållen är det runt ett öre per kilowattimme. I Danmark är elafgiften 0,8 danska öre per kilowattimme under 2026 och 2027.",
+      },
+    ],
+  },
   "vem-ar-energiminister-carl-oskar-bohlin-svar-vinter-elpriser": {
     tldr: [
       "Bohlin är jurist och var minister för civilt försvar från 2022. I samma departement blev Emma Ytterell (C) miljö- och klimatminister och Elisabeth Thand Ringqvist (C) näringsminister.",
