@@ -1080,6 +1080,8 @@ export const QUESTIONS: SolarQuestion[] = [
     ],
     searchPhrases: [
       "hur mycket el producerar solceller i sverige per år",
+      "hur mycket producerar solceller",
+      "hur mycket producerar solceller på ett år",
       "hur mycket producerar solceller per dag",
       "hur mycket producerar solceller per månad",
       "hur mycket producerar 10 kw solceller",
@@ -1128,7 +1130,7 @@ export const QUESTIONS: SolarQuestion[] = [
         label: "Räkna på ditt hus i kalkylatorn"
       }
     ],
-    updatedAt: "2026-12-07"
+    updatedAt: "2026-12-14"
   },
   {
     slug: "vaderstreck-och-lutning",
@@ -1393,7 +1395,7 @@ export const QUESTIONS: SolarQuestion[] = [
         ]
       },
       {
-        h2: "Per år, per dag och per kvadratmeter",
+        h2: "Hur mycket producerar solpaneler per år, dag och kvadratmeter?",
         paragraphs: [
           "Varje kWp, alltså 1 000 W panel, ger 800–1 100 kWh per år i ett bra läge i Sverige, enligt Energimyndigheten. För solceller med dagens verkningsgrad motsvarar det ungefär 180–250 kWh per kvadratmeter panel och år.",
           "Exempel: en panel på 450 W i Stockholm, takmonterad mot söder med 30 graders lutning och utan skugga, ger enligt PVGIS cirka 420 kWh per år. En genomsnittlig junidag blir det runt 2 kWh och en decemberdag cirka 0,15 kWh."
@@ -1464,7 +1466,7 @@ export const QUESTIONS: SolarQuestion[] = [
     shortAnswer: "Nästan alla solpaneler i dag har solceller av kisel, inkapslade bakom glas med en plastfilm och oftast en aluminiumram. Räknat i vikt är en panel mest glas; kislet utgör bara omkring 5 procent.",
     body: [
       {
-        h2: "Det här finns i en panel",
+        h2: "Vad är solceller uppbyggda av?",
         paragraphs: [
           "Enligt IRENA och IEA:s solcellsprogram (2016) består en typisk kiselpanel räknat i vikt av ungefär:"
         ],
@@ -1490,13 +1492,14 @@ export const QUESTIONS: SolarQuestion[] = [
       "vad består solceller av",
       "vad innehåller solceller",
       "vad väger solceller",
-      "vad är solpaneler gjorda av"
+      "vad är solpaneler gjorda av",
+      "vad är solceller uppbyggda av"
     ],
     sources: [
       {
         title: "End-of-Life Management: Solar Photovoltaic Panels (2016)",
         publisher: "IRENA och IEA-PVPS",
-        url: "https://iea-pvps.org/wp-content/uploads/2020/01/IRENA_IEAPVPS_End-of-Life_Solar_PV_Panels_2016.pdf"
+        url: "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2016/IRENA_IEAPVPS_End-of-Life_Solar_PV_Panels_2016.pdf"
       },
       {
         title: "Photovoltaics Report (1 december 2026)",
@@ -1520,6 +1523,7 @@ export const QUESTIONS: SolarQuestion[] = [
       }
     ],
     related: [
+      "typer-av-solceller",
       "atervinning-av-solceller",
       "solceller-och-miljon",
       "solpanel-matt-och-vikt",
@@ -1733,6 +1737,7 @@ export const QUESTIONS: SolarQuestion[] = [
       }
     ],
     related: [
+      "typer-av-solceller",
       "hur-mycket-producerar-en-solpanel",
       "vad-ar-solceller-gjorda-av",
       "hur-lange-haller-solceller",
@@ -1983,6 +1988,63 @@ export const QUESTIONS: SolarQuestion[] = [
       "solceller-nar-det-ar-molnigt"
     ],
     updatedAt: "2026-11-30"
+  },
+  {
+    slug: "typer-av-solceller",
+    category: "produktion-och-teknik",
+    question: "Vilka typer av solceller finns det?",
+    description: "Nästan alla nya solpaneler har monokristallina kiselceller. Polykristallina har i praktiken försvunnit, och tunnfilm står för 2–3 % av marknaden.",
+    shortAnswer: "Det finns tre olika typer: monokristallina och polykristallina solceller av kisel och tunnfilmssolceller av till exempel CdTe eller CIGS. I dag är nästan alla nya solpaneler monokristallina. Polykristallina har i praktiken försvunnit från marknaden, och tunnfilm står för 2–3 procent.",
+    body: [
+      {
+        h2: "Vad är monokristallina solceller?",
+        paragraphs: [
+          "Monokristallina solceller är gjorda av kisel, har rundade hörn och är oftast svarta, enligt Energimyndigheten. Kiselbaserade paneler stod för omkring 98 procent av världsproduktionen 2025, och den monokristallina tekniken TOPCon har blivit dominerande, enligt Fraunhofer ISE.",
+          "Energimyndigheten anger en verkningsgrad på 15–22 procent, ett spann som även omfattar äldre modeller. Enligt Fraunhofer ISE har verkningsgraden hos kommersiella monokristallina paneler stigit från cirka 17 till strax under 25 procent på tio år."
+        ]
+      },
+      {
+        h2: "Monokristallina eller polykristallina solceller?",
+        paragraphs: [
+          "Polykristallina solceller är också av kisel men har rektangulära celler och en oftast blåaktig färg. Verkningsgraden är 15–17 procent, enligt Energimyndigheten, som också skriver att monokristallina paneler kostar mer per modul.",
+          "Valet är i praktiken redan gjort. Polykristallint kisel har i praktiken försvunnit från marknaden, enligt Fraunhofer ISE, så Energimyndighetens jämförelse beskriver delvis äldre teknik."
+        ]
+      },
+      {
+        h2: "Vad är tunnfilmssolceller?",
+        paragraphs: [
+          "Tunnfilmssolceller är tunna och använder lite material. De vanligaste typerna är CdTe, med kadmium och tellur, och CIGS, med koppar, indium, gallium och selen. CdTe innehåller mer av det miljöfarliga ämnet kadmium än CIGS, enligt Energimyndigheten.",
+          "Tunnfilm har jämn färg och kan göras böjbar, men verkningsgraden är 10–16 procent, och en anläggning blir generellt dyrare än med kisel för samma mängd el, skriver Energimyndigheten. Tunnfilm står i dag för 2–3 procent av marknaden, enligt Fraunhofer ISE."
+        ]
+      }
+    ],
+    searchPhrases: [
+      "vilka typer av solceller finns det",
+      "olika typer av solceller",
+      "olika typer av solpaneler",
+      "vad är monokristallina solceller",
+      "monokristallina eller polykristallina solceller",
+      "tunnfilmssolceller"
+    ],
+    sources: [
+      {
+        title: "Det här ingår i en solcellsanläggning (olika typer av solceller)",
+        publisher: "Energimyndigheten",
+        url: "https://www.energimyndigheten.se/effektiv-energianvandning/guider/solelportalen/har-mitt-hus-ratt-forutsattningar/det-har-ingar-i-en-solcellsanlaggning/"
+      },
+      {
+        title: "Photovoltaics Report (1 december 2026)",
+        publisher: "Fraunhofer ISE",
+        url: "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/Photovoltaics-Report.pdf"
+      }
+    ],
+    related: [
+      "vilka-solpaneler-ar-bast",
+      "vad-ar-solceller-gjorda-av",
+      "hur-fungerar-solceller",
+      "integrerade-solceller"
+    ],
+    updatedAt: "2026-12-14"
   },
   {
     slug: "solceller-pa-platt-tak",

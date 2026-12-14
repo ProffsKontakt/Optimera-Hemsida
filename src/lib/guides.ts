@@ -46,6 +46,48 @@ export type Guide = {
 
 export const GUIDES: Guide[] = [
   {
+    slug: "luft-vattenvarmepump-vinter",
+    status: "published",
+    title: "Hur kallt klarar en luft-vattenvärmepump – och fungerar den på vintern?",
+    excerpt: "En luft-vattenvärmepump värmer även vid minusgrader, men effekten sjunker när det blir riktigt kallt. Så klarar den vintern, och därför behövs elpatronen ibland.",
+    category: "Värmepump",
+    publishedAt: "2026-12-14",
+    updatedAt: "2026-12-14",
+    readTimeMin: 5,
+    searchPhrases: [
+      "luft vatten värmepump vinter",
+      "luft vatten värmepump vintertid",
+      "hur kallt klarar en luftvärmepump",
+      "luftvärmepump minusgrader",
+      "luft vattenvärmepump kallt klimat",
+    ],
+    services: [
+      "vaermepumpar",
+    ],
+    sources: [
+      {
+        title: "Välj rätt värmepump (Husguiden, uppdaterad 19 oktober 2026)",
+        publisher: "Energimyndigheten",
+        url: "https://www.energimyndigheten.se/effektiv-energianvandning/guider/husguiden-for-dig-som-vill-energieffektivisera-ditt-hus/se-over-husets-uppvarmningssystem/valj-ratt-varmepump/",
+      },
+      {
+        title: "Värmepumpar – en guide från energi- och klimatrådgivningen (ET 2025:05)",
+        publisher: "Energi- och klimatrådgivningen",
+        url: "https://energiochklimatradgivningen.se/download/18.5e9a579b195c021e865e6618/1742900645694/V%C3%A4rmepumpar_en%20guide%20fr%C3%A5n%20energi-%20och%20klimatr%C3%A5dgivningen%202025.pdf.pdf",
+      },
+      {
+        title: "Installation av luft-vattenvärmepump eller luft-luftvärmepump (Energiguiden)",
+        publisher: "Boverket",
+        url: "https://www.boverket.se/sv/energiguiden/energirenovera-smahus/5.valja_atgarder/luftvarmepump/",
+      },
+      {
+        title: "Faktablad – olika typer av värmepumpar (2022, för kommunernas energi- och klimatrådgivare)",
+        publisher: "Kramfors kommun",
+        url: "https://kramfors.se/download/18.14dbdabf188ba20c9756dcba/1688986585472/Infoblad%20typer%20av%20v%C3%A4rmepumpar.pdf",
+      },
+    ],
+  },
+  {
     slug: "varmepump-vattenburen-varme",
     status: "published",
     title: "Vilken värmepump passar vattenburen värme – och fungerar den med golvvärme?",
