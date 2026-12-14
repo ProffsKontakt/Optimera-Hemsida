@@ -38,6 +38,268 @@ export type NewsContent = {
 };
 
 const CONTENT: Record<string, NewsContent> = {
+  "sankt-elskatt-2027-elskatten-hojs-36-2-ore": {
+    tldr: [
+      "En villa som använder 20 000 kWh om året betalar cirka 50 kronor mer 2027. Hela elskatten blir då 9 050 kronor om året, med moms.",
+      "M, KD, L och SD föreslog i sina budgetmotioner att uppräkningen skulle stoppas, och S, V och MP ställde sig bakom det. Ändå kom det inte med i budgeten som klubbades den 9 december.",
+      "Solel som du producerar själv är fri från energiskatt. Varje egen kilowattimme du använder sparar 45,25 öre i skatt och moms 2027, utöver elpriset.",
+    ],
+    sections: [
+      {
+        h2: "Elskatten höjs 2027: så mycket blir det",
+        body: [
+          "Från den 1 januari 2027 är energiskatten på el 36,2 öre per kilowattimme, enligt Skatteverket. I år är den 36,0 öre. Med 25 procent moms blir det 45,25 öre per kilowattimme, mot 45 öre i dag. Regeringen har fastställt den nya nivån i en förordning, enligt Nyheter24.",
+          "I kronor är höjningen liten. Ett hushåll som använder 20 000 kilowattimmar om året betalar cirka 50 kronor mer, och med 10 000 kilowattimmar blir det cirka 25 kronor. I vissa kommuner i norra Sverige är skatten 9,6 öre lägre per kilowattimme. Där blir den 26,6 öre 2027, eller 33,25 öre med moms.",
+          "När vi skrev om budgetläget i oktober var nivån för 2027 inte fastställd, men utan nya beslut skulle skatten räknas upp till omkring 36,2 öre. Så blev det.",
+        ],
+      },
+      {
+        h2: "Hur mycket är elskatten – och hur mycket har den höjts sedan 2022?",
+        body: [
+          "Elskatten heter formellt energiskatt på el och tas ut för varje kilowattimme du köper. Momsen läggs på ovanpå. En villa som använder 20 000 kilowattimmar om året betalar 9 050 kronor i elskatt med moms 2027.",
+          "Sedan 2022 har skatten först stigit och sedan sänkts. Från 2022 till 2025 steg den med sammanlagt 7,9 öre, till 43,9 öre. Den 1 januari 2026 sänktes den med nästan 20 procent, till 36,0 öre, enligt regeringen. Jämfört med 2022 är elskatten 2027 alltså 0,2 öre högre. Så här har skattesatsen sett ut utan moms, enligt Skatteverket:",
+        ],
+        bullets: [
+          "2022: 36,0 öre per kWh",
+          "2023: 39,2 öre per kWh",
+          "2024: 42,8 öre per kWh",
+          "2025: 43,9 öre per kWh",
+          "2026: 36,0 öre per kWh",
+          "2027: 36,2 öre per kWh, 45,25 öre med moms",
+        ],
+      },
+      {
+        h2: "Vad är indexering av elskatten – och varför stoppades den inte i budgeten?",
+        body: [
+          "Indexeringen betyder att skatten räknas om varje år efter hur priserna i samhället har ändrats. Enligt lagen om skatt på energi jämförs prisläget i juni med juni året innan, och regeringen ska före utgången av november fastställa nästa års skatt i en förordning. Det är den regeln som ger 36,2 öre 2027.",
+          "I mars 2026 föreslog den dåvarande regeringen att indexeringen skulle slopas för gott, så att 36,0 öre skulle gälla även efter årsskiftet. Enligt promemorian leder indexeringen annars till fortsatt ökade elkostnader. Förslaget skickades på remiss, men övergångsbudgeten som regeringen lade fram efter valet innehöll det inte.",
+          "Flera partier ville stoppa uppräkningen. M, KD och L föreslog i sin budgetmotion att indexeringen skulle slopas från den 1 januari 2027, och Sverigedemokraterna föreslog samma sak i sin motion. S, V och MP ställde sig bakom förslaget i sin gemensamma reservation i finansutskottet och räknade med att det skulle minska skatteintäkterna med 200 miljoner kronor 2027.",
+          "Men förslaget fanns inte med i finansutskottets förslag, och riksdagen avslog motionernas förslag om skatteändringar. Den 9 december röstade riksdagen för utskottets förslag om budgetens ramar med 176 röster mot 136. M, KD, L, C och SD röstade ja, och S, V och MP röstade nej. Uppräkningen gäller därför som vanligt.",
+        ],
+      },
+      {
+        h2: "Blir det sänkt elskatt 2027? Det här säger partierna",
+        body: [
+          "Det finns inget beslut om sänkt elskatt för 2027. Skattesatsen står i lagen om skatt på energi, och för att ändra den krävs att riksdagen beslutar om en lagändring.",
+          "Socialdemokraternas partiledare Magdalena Andersson kräver att regeringen backar från uppräkningen och sänker elskatten. ”Svenska hushåll ska inte betala mer i skatt mitt i en elpriskris. Sänk elskatten”, sa hon i en intervju med Expressen, enligt TT. Hon vill också att flaskhalsintäkterna betalas tillbaka till familjer och företag och att regeringen lägger fram ett krispaket mot de höga elpriserna inom en vecka.",
+          "Energiminister Carl-Oskar Bohlin (M) har inte lovat någon sänkning. ”Jag har inga nya skattebesked att ge här i dag. Mitt fokus just nu är att se till att vi kan använda flaskhalsintäkter på ett rimligt sätt”, sa han den 10 december på väg in till sitt första EU-möte som energiminister, enligt TT. Han påpekade att den förra regeringen sänkte elskatten med ungefär 20 procent. På X har han skrivit att hans fulla fokus är ”att mildra situationen på kort sikt genom att försöka ta kontroll över flaskhalsintäkter”.",
+          "Det finns också röster för en sänkning i hans eget parti. Carl Johan Sonesson (M), regionstyrelsens ordförande i Skåne, vill se akuta åtgärder i vinter och tycker att en sänkt elskatt vore ett enkelt och snabbt sätt att få ner kostnaderna, enligt TT.",
+        ],
+      },
+      {
+        h2: "Elskatt i Europa: EU:s miniminivå och elskatten i Danmark",
+        body: [
+          "EU:s energiskattedirektiv sätter en lägsta skatt på el: 1 euro per megawattimme för el som inte används yrkesmässigt, som hushållens, och 0,5 euro för yrkesmässig användning. För hushållen motsvarar det 0,1 eurocent per kilowattimme, runt ett öre, enligt TT. Den svenska elskatten på 36,2 öre ligger alltså långt över miniminivån.",
+          "Danmark har sänkt sin elafgift till 0,8 danska öre per kilowattimme från den 1 januari 2026 till den 31 december 2027, enligt danska Skattestyrelsen. Sänkningen är tillfällig.",
+          "Energiföretagen Sverige kritiserar att skatten fortsätter att räknas upp. ”De successiva uppräkningarna av energiskatten på el gör att Sverige fortsätter ligga bland de länder i Europa med högst energiskatt på el”, säger Erik Thornström, ansvarig för skatter och styrmedel, enligt Nyheter24.",
+        ],
+      },
+      {
+        h2: "Vad betyder det för din kalkyl?",
+        body: [
+          "Höjningen 2027 märks knappt: cirka 50 kronor om året för en villa som använder 20 000 kilowattimmar. Elpriset betyder mycket mer. Är elpriset 10 öre högre per kilowattimme kostar det samma villa 2 500 kronor mer om året, med moms.",
+          "Elskatten tas bara ut på el du köper. Har du en solcellsanläggning under 500 kilowatt behöver du inte betala energiskatt på elen du producerar, enligt Skatteverket, och en anläggning på ett villatak blir inte så stor. Varje kilowattimme egen solel som du använder i stället för att köpa sparar därför 45,25 öre i skatt och moms 2027, utöver det du sparar på själva elpriset.",
+          "Ett batteri ändrar inte skatten per kilowattimme, den är densamma alla timmar. Men lagrar batteriet din egen solel till kvällen slipper du köpa den kilowattimmen, och då slipper du också skatten på den.",
+        ],
+        bullets: [
+          "Elskatt per kWh 2027: 36,2 öre utan moms.",
+          "Elskatt inkl. moms 2027: 45,25 öre per kWh.",
+          "Höjning: cirka 50 kronor om året vid 20 000 kWh.",
+          "Sänkt elskatt 2027: inget beslut. S kräver en sänkning, regeringen har inga nya besked.",
+          "Egen solel som du använder själv: ingen energiskatt.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Blir det sänkt elskatt 2027?",
+        a: "Det finns inget beslut om det. Elskatten höjs till 36,2 öre per kilowattimme den 1 januari 2027. Socialdemokraterna kräver en sänkning, och energiminister Carl-Oskar Bohlin säger att han inte har några nya skattebesked. En sänkning kräver att riksdagen ändrar lagen om skatt på energi.",
+      },
+      {
+        q: "Hur mycket är elskatten 2027?",
+        a: "36,2 öre per kilowattimme utan moms och 45,25 öre med moms. I vissa kommuner i norra Sverige är den 26,6 öre, eller 33,25 öre med moms.",
+      },
+      {
+        q: "Hur mycket har elskatten höjts sedan 2022?",
+        a: "Med 0,2 öre per kilowattimme, räknat från 2022 till 2027. Skatten var 36,0 öre 2022 och räknades upp till 43,9 öre 2025. Den 1 januari 2026 sänktes den till 36,0 öre, och 2027 blir den 36,2 öre.",
+      },
+      {
+        q: "Vad är indexering av elskatten?",
+        a: "Att skatten räknas om varje år efter hur konsumentprisindex har ändrats från juni till juni. Regeringen fastställer nästa års nivå före utgången av november. Flera partier har föreslagit att indexeringen ska slopas, men något beslut om det finns inte.",
+      },
+      {
+        q: "Vad är EU:s miniminivå för elskatt?",
+        a: "1 euro per megawattimme för el som hushåll använder och 0,5 euro för yrkesmässig användning, enligt EU:s energiskattedirektiv. För hushållen är det runt ett öre per kilowattimme. I Danmark är elafgiften 0,8 danska öre per kilowattimme under 2026 och 2027.",
+      },
+    ],
+  },
+  "vem-ar-energiminister-carl-oskar-bohlin-svar-vinter-elpriser": {
+    tldr: [
+      "Bohlin är jurist och var minister för civilt försvar från 2022. I samma departement blev Emma Ytterell (C) miljö- och klimatminister och Elisabeth Thand Ringqvist (C) näringsminister.",
+      "Regeringsförklaringen: kärnkraftsutbyggnaden fortsätter, havsbaserad vindkraft ses som ett viktigt kraftslag och alla fossilfria kraftslag ska få bättre förutsättningar.",
+      "Riksdagen sa ja till budgeten för 2027, med cirka 2 miljarder kronor till elstöd, den 9 december. Hur stödet ska se ut, och om det blir mer, är inte beslutat.",
+    ],
+    sections: [
+      {
+        h2: "Vem är Sveriges energiminister?",
+        body: [
+          "Carl-Oskar Bohlin (M). Fredagen den 4 december lämnade statsminister Ulf Kristersson regeringsförklaringen till riksdagen och berättade vilka statsråd som ingår i den nya regeringen. Bohlin blev energiminister och tog över energipolitiken efter Ebba Busch (KD), som var energi- och näringsminister och nu blir utrikesminister.",
+          "Bohlin är jurist och har varit minister för civilt försvar sedan 2022, enligt Energiföretagens tidning Energi. Han har också varit ordförande i riksdagens näringsutskott och var en kort tid Moderaternas talesperson i energifrågor före valet 2022. Som minister för civilt försvar hade han bland annat beredskapen i elförsörjningen på sitt bord.",
+          "Energifrågorna hör till Klimat- och näringslivsdepartementet. Där blev Emma Ytterell (C) ny miljö- och klimatminister och Centerpartiets partiledare Elisabeth Thand Ringqvist ny näringsminister och vice statsminister.",
+        ],
+      },
+      {
+        h2: "Vad säger regeringen om elpriserna?",
+        body: [
+          "”I Sverige står vi inför en vinter som kan ge rekordhöga elpriser”, sa Ulf Kristersson i regeringsförklaringen. Samma dag skrev Bohlin på X att den stora uppgiften är att komma bort från det som den dagen syntes i ”absurda elpriser i södra delen av landet”. Han skrev också att ”ledtiderna är långa”, enligt tidningen Energi.",
+          "I SVT:s Aktuellt den 8 december sa han: ”Allting talar för att vi står inför en mycket, mycket svår vinter i Sverige och på de europeiska energimarknaderna.” Han sa också att ”på kort sikt så kommer vi behöva stötta svenska elkonsumenter så att vi tar oss igenom den här vintern”, enligt TV4. Vänsterpartiets partiledare Nooshi Dadgostar, som debatterade mot honom, kallade läget en elpriskris och inte en elkris.",
+          "Elpriset i södra Sverige har varit högt i december. Under 1–9 december var snittpriset 2,90 kronor per kilowattimme i elområde 4 och 1,87 kronor i elområde 3, utan moms, enligt Nord Pool. I elområde 1 och 2 var snittet 0,25 respektive 0,23 kronor.",
+        ],
+      },
+      {
+        h2: "Vad är regeringens energipolitik? Det här står i regeringsförklaringen 2026",
+        body: [
+          "Regeringsförklaringen ger riktningen men få detaljer. Enligt Ny Teknik säger den inte vad målet för fordonen ska vara eller om havsvinden ska få statligt stöd, och en skrivning om breda energipolitiska samtal, som fanns i en tidigare överenskommelse mellan de fyra partierna, har tagits bort.",
+          "Det här står om energi och klimat:",
+        ],
+        bullets: [
+          "Den planerade utbyggnaden av ny kärnkraft fortsätter.",
+          "Havsbaserad vindkraft ses framöver som ett viktigt kraftslag för att nå energi- och klimatmålen.",
+          "Alla fossilfria kraftslag ska ges bättre förutsättningar, och den småskaliga vattenkraften ska värnas.",
+          "Möjligheterna till energieffektivisering och omställning ska stärkas.",
+          "Ett elektrifieringsmål för nyförsäljning av fordon införs, liksom en breddad elbilspremie.",
+        ],
+      },
+      {
+        h2: "Vad är beslutat om elstöd – och vad är öppet?",
+        body: [
+          "Cirka två miljarder kronor till elstöd ingår i budgeten för 2027, enligt TT, och pengarna ska täcka upp för höga elpriser i vinter. Riksdagen sa ja till budgetens ramar onsdagen den 9 december. Hur stödet ska räknas och vem som får det är inte beslutat. Det gick vi igenom den 6 december.",
+          "Det nuvarande högkostnadsskyddet gäller till och med december. Hushållen får stöd för den del av månadens snittpris som ligger över 1,50 kronor per kilowattimme, för 90 procent av förbrukningen. Med snittet hittills i december skulle det bli stöd i elområde 3 och 4, men det är hela månadens snitt som avgör.",
+          "Oppositionen vill gå längre. Socialdemokraterna vill att Svenska kraftnät ”utan dröjsmål” ska återföra flaskhalsintäkter till hushåll och företag och att riksdagen beslutar om det i december. Vid årsskiftet 2025/2026 hade Svenska kraftnät drygt 85 miljarder kronor i flaskhalsintäkter, enligt Energiföretagen.",
+        ],
+      },
+      {
+        h2: "Vad betyder det för din kalkyl?",
+        body: [
+          "Regeringsbytet ändrar inte din elräkning i vinter. Det som påverkar den är elpriset, ditt elavtal och högkostnadsskyddet, som betalas ut i efterhand: stödet för oktober–december kommer under vårvintern 2027, enligt regeringen.",
+          "Regeringens långsiktiga linje, mer kärnkraft och havsbaserad vindkraft, tar lång tid att bygga. Fram till dess beskriver Bohlin själv elpriset som ”beroende av vädrets nycker och kontinentens prissättning”. Det du kan påverka är när du använder el: med ett elavtal som följer timmen eller kvarten lönar det sig att lägga till exempel varmvatten och elbilsladdning på de billigare timmarna.",
+        ],
+        bullets: [
+          "Energiminister: Carl-Oskar Bohlin (M) sedan 4 december 2026.",
+          "Elstödet i budgeten för 2027: cirka 2 miljarder kronor, regler inte beslutade.",
+          "Högkostnadsskyddet: gäller till och med december, stöd över 1,50 kr/kWh.",
+          "December hittills: 2,90 kr/kWh i elområde 4 och 1,87 kr/kWh i elområde 3 (1–9 december).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Vem är energiminister i Sverige?",
+        a: "Carl-Oskar Bohlin (M) är energiminister sedan den 4 december 2026. Han hör till Klimat- och näringslivsdepartementet och var tidigare minister för civilt försvar.",
+      },
+      {
+        q: "Vem var förra energiministern?",
+        a: "Ebba Busch (KD), som var energi- och näringsminister i den förra regeringen. I den nya regeringen är hon utrikesminister.",
+      },
+      {
+        q: "Vad står det om energi i regeringsförklaringen 2026?",
+        a: "Att den planerade utbyggnaden av ny kärnkraft fortsätter, att havsbaserad vindkraft ses som ett viktigt kraftslag, att alla fossilfria kraftslag ska ges bättre förutsättningar och att den småskaliga vattenkraften ska värnas. Regeringsförklaringen inleds med att Sverige står inför en vinter som kan ge rekordhöga elpriser.",
+      },
+      {
+        q: "Vad gör regeringen åt elpriserna?",
+        a: "På kort sikt finns cirka 2 miljarder kronor till elstöd i budgeten för 2027, och Bohlin säger att elkonsumenterna behöver stöd för att ta sig igenom vintern. På längre sikt vill regeringen bygga ut kärnkraften och ser havsbaserad vindkraft som viktig. Några ytterligare åtgärder har inte presenterats.",
+      },
+    ],
+  },
+  "nytt-elstod-2027-budgeten-2-miljarder-riksdagen-9-december": {
+    tldr: [
+      "M, KD och L vill förlänga elstödet under första halvåret 2027. SD vill ha modellen från januari–februari 2026, ett fast belopp per kWh som då var 14–29 öre beroende på elområde.",
+      "För november blir stödet 35 öre per kWh i elområde 3 och 1,14 kr i elområde 4. December ligger hittills över gränsen på 1,50 kr i båda områdena.",
+      "Försäkringskassan betalar oktober–december samlat under vårvintern 2027, utan ansökan. Ett stöd för 2027 har ännu varken regler eller utbetalningsdag.",
+    ],
+    sections: [
+      {
+        h2: "Nytt elstöd 2027: det här står i budgetuppgörelsen",
+        body: [
+          "Fredagen den 4 december enades M, KD, L och SD om att ställa sig bakom övergångsbudgeten, med tillägg på omkring tre miljarder kronor. Cirka två miljarder av dem är ett elstöd till hushållen och 700 miljoner kronor går till billigare jordbruksdiesel. Enligt SD:s ekonomisk-politiska talesperson Henrik Vinge ingår också några mindre poster av mer teknisk karaktär. Centerpartiet var inte med när uppgörelsen togs fram.",
+          "Dagen efter, lördagen den 5 december, meddelade finansminister Elisabeth Svantesson (M) att regeringspartierna är överens om en budget. ”De fyra samarbetspartiernas budget innehåller bland annat ett elstöd till hushåll som är pressade av höga elpriser, och vi stöttar det svenska jordbruket med sänkt skatt på jordbruksdiesel”, skrev hon i ett uttalande till TV4 Nyheterna. Regeringen med M, KD, L och C hade tillträtt dagen innan.",
+          "Riksdagens beslut den 9 december visar att båda tilläggen kom med. Ramen för utgiftsområde 21 Energi blev 2 000 miljoner kronor högre än i övergångsbudgeten, och nedsättningen av skatten på jordbruksdiesel förlängs och utökas under 2027.",
+          "När vi skrev om elstödet den 21 november fanns inga pengar för 2027. Övergångsbudgeten förlängde inte högkostnadsskyddet, och på regeringens sida om skyddet står det fortfarande att ett beslut för 2027 saknas. Det är tillägget i uppgörelsen som öppnar för ett nytt stöd.",
+        ],
+      },
+      {
+        h2: "När röstar riksdagen om budgeten? Beslutet kom den 9 december",
+        body: [
+          "Riksdagen röstade onsdagen den 9 december och sa ja till finansutskottets förslag om budgetens ramar för 2027. Elstödet ligger i utgiftsområde 21 Energi, på anslaget för energistöd, och ramen för området blev 2 000 miljoner kronor högre än i regeringens övergångsbudget. M, KD och L motiverade ökningen i sin budgetmotion med ett förlängt elstöd under första halvåret 2027.",
+          "S, MP och V har tillsammans fler mandat än regeringen, enligt TT, så budgeten behövde SD:s stöd för att gå igenom. Det stödet kom med uppgörelsen den 4 december.",
+          "Riksdagens ja betyder att pengarna finns i budgeten, inte att stödet är klart. I nästa steg beslutar riksdagen om anslagen inom varje utgiftsområde. Tidigare elstöd har regeringen reglerat i förordningar, till exempel förordningen (2026:502) om elstöd för januari–februari 2026, och några regler för ett stöd 2027 finns inte ännu. SD vill dessutom förhandla om en större budget i början av nästa år, enligt Henrik Vinge.",
+        ],
+      },
+      {
+        h2: "Hur mycket blir nya elstödet? Två modeller på bordet",
+        body: [
+          "Det är inte bestämt. Uppgörelsen anger en summa, cirka två miljarder kronor, men inte hur stödet ska räknas eller hur mycket varje hushåll får. Enligt Nu.se krävs ytterligare beslut innan hushållen kan räkna ut sin ersättning.",
+          "M, KD och L skriver i sin budgetmotion att anslaget ska ökas ”för att möjliggöra finansieringen av ett förlängt elstöd under det första halvåret 2027”. Pengarna ska kunna användas om Svenska kraftnäts arbete med att återföra kapacitetsavgifter till nätkunderna dröjer. Någon modell för stödet beskrivs inte.",
+          "SD vill i sin motion om utgiftsområde 21 Energi att stödet utformas enligt förordningen (2026:502) om elstöd till konsumenter för januari och februari 2026. Den gav ett fast belopp för varje kilowattimme som användes under de två månaderna: 14 öre i elområde 1 och 2, 26 öre i elområde 3 och 29 öre i elområde 4. Stöd gavs för högst 10 000 kilowattimmar per uttagspunkt, och pengarna gick till den som stod på elnätsavtalet den 28 februari.",
+          "Källorna beskriver SD:s modell olika. Nu.se skriver att den innebär stöd när månadssnittet i ett elområde går över 1,50 kronor per kilowattimme, för 90 procent av förbrukningen. Det är högkostnadsskyddets modell, som gäller i höst. Förordningen som SD hänvisar till gav i stället ett fast belopp per kilowattimme, oavsett månadens snittpris.",
+          "Räkneexempel med 2026 års belopp: ett hushåll i elområde 3 som använde 4 000 kilowattimmar i januari och februari fick 1 040 kronor, och i elområde 4 blev det 1 160 kronor. Vilka belopp som skulle gälla 2027 är inte bestämt.",
+        ],
+      },
+      {
+        h2: "Elstöd december 2026: högkostnadsskyddet gäller året ut",
+        body: [
+          "Högkostnadsskyddet gäller till och med december. Stöd ges för den del av månadens snittpris som ligger över 1,50 kronor per kilowattimme, för 90 procent av de kilowattimmar hushållet har använt, och moms ingår inte.",
+          "I november blev snittpriset cirka 1,85 kronor i elområde 3 och 2,64 kronor i elområde 4. Stödet blir därför 35 öre per kilowattimme i elområde 3 och 1,14 kronor i elområde 4. Ett hushåll som använde 2 000 kilowattimmar i november får stöd för 1 800 av dem: cirka 630 kronor i elområde 3 och cirka 2 050 kronor i elområde 4. I elområde 1 och 2 blev snittet 0,54 kronor, och där blir det inget stöd.",
+          "December har börjat dyrt. Under 1–6 december är snittet 1,93 kronor i elområde 3 och 3,04 kronor i elområde 4, enligt Nord Pools dygnspriser. Den 4 december var dygnssnittet 5,44 kronor i elområde 4. Det är snittet för hela månaden som avgör, så det går inte att säga säkert ännu om december ger stöd.",
+          "Försäkringskassan betalar ut stödet för oktober, november och december samlat under vårvintern 2027. Har du anmält kontouppgifter till Försäkringskassan vid tidigare stöd behöver du inte göra något.",
+        ],
+      },
+      {
+        h2: "Kan elstödet betalas med flaskhalspengar?",
+        body: [
+          "Det blir svårt efter EU:s besked. Onsdagen den 2 december enades Europaparlamentet och rådet om den sista delen av EU:s nätpaket. Flaskhalsinkomster som uppstår mellan elområden inom ett land undantas från kravet att användas till gränsöverskridande elnätsprojekt, så Sverige får behålla dem. Men förslaget om att få använda flaskhalsinkomster till att kompensera elkunder för höga elpriser kom inte med.",
+          "Därför finns EU:s begränsningar kvar, och det är svårt att betala elstöd direkt med flaskhalspengarna. Svenska kraftnät bedömer enligt Företagarna att det finns en öppning i dagens regelverk för återbetalningar till elanvändare som drabbas hårt av höga elpriser, men hur en sådan återföring skulle gå till är inte klarlagt. Det var den frågan vi skrev om den 18 november.",
+          "M, KD och L:s två miljarder är tänkta att användas om återföringen av kapacitetsavgifter dröjer. SD vill att regeringen ber EU-kommissionen om att få använda flaskhalsintäkter till elstödet, och lyckas det ska de två miljarderna i stället gå till att sänka elskatten 2027.",
+          "M, KD och L föreslog i sin budgetmotion också att den årliga indexeringen av elskatten slopas, så att dagens 36,0 öre per kilowattimme fortsätter gälla. Det kom inte med i budgeten som riksdagen sa ja till, så elskatten räknas upp som vanligt vid årsskiftet. Det skrev vi om den 12 december.",
+        ],
+      },
+      {
+        h2: "Vad betyder det för din kalkyl?",
+        body: [
+          "Räkna inte med elstödet när du räknar på din elkostnad. Pengarna kommer i efterhand, och hur ett stöd för 2027 ska räknas är inte bestämt. Med högkostnadsskyddets modell betalar du dessutom själv hela elpriset upp till 1,50 kronor per kilowattimme, och stödet täcker inte momsen.",
+          "När priset är högt skiljer det mycket mellan dygnets timmar. Den 4 december kostade elen på elbörsen i elområde 4 mellan 2,88 och 8,38 kronor per kilowattimme utan moms, beroende på kvart, enligt Nord Pool. Med ett elavtal där priset följer timmen eller kvarten lönar det sig att flytta förbrukning, som varmvatten och elbilsladdning, till de billigare timmarna. Ett batteri kan göra samma sak automatiskt.",
+        ],
+        bullets: [
+          "Elstöd 2027: cirka 2 miljarder kronor i budgeten, som riksdagen sa ja till den 9 december. Regler och belopp är inte beslutade.",
+          "November 2026: 35 öre per kWh i stöd i elområde 3 och 1,14 kr i elområde 4, för 90 procent av förbrukningen.",
+          "December 2026: stöd om månadens snittpris går över 1,50 kr per kWh. Hittills 1,93 kr i elområde 3 och 3,04 kr i elområde 4.",
+          "Utbetalning: oktober–december samlat under vårvintern 2027, via Försäkringskassan.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "När betalas elstödet ut 2027?",
+        a: "Stödet för oktober, november och december 2026 betalar Försäkringskassan ut samlat under vårvintern 2027, och man behöver inte söka. För ett nytt elstöd 2027 finns ingen utbetalningsdag ännu, eftersom reglerna inte är beslutade.",
+      },
+      {
+        q: "Hur mycket blir nya elstödet?",
+        a: "Det är inte bestämt. Budgetuppgörelsen avsätter cirka 2 miljarder kronor till elstöd 2027 men säger inte hur mycket varje hushåll får. SD vill använda modellen från januari–februari 2026, som gav 14–29 öre per kilowattimme beroende på elområde.",
+      },
+      {
+        q: "Blir det elstöd för december 2026?",
+        a: "Det avgörs av december månads snittpris. Går det över 1,50 kronor per kilowattimme i ett elområde får hushållen där stöd för december. Under 1–6 december var snittet 1,93 kronor i elområde 3 och 3,04 kronor i elområde 4.",
+      },
+      {
+        q: "När röstar riksdagen om budgeten?",
+        a: "Riksdagen röstade onsdagen den 9 december och sa ja till budgetens ramar för 2027. Ramen för energiområdet blev 2 000 miljoner kronor högre än i övergångsbudgeten, men reglerna för ett elstöd 2027 är ännu inte beslutade.",
+      },
+      {
+        q: "Finns det elstöd i övergångsbudget för 2027?",
+        a: "Nej. Övergångsbudgeten förlängde inte högkostnadsskyddet efter 2026. Elstödet på cirka 2 miljarder kronor är ett tillägg som M, KD, L och SD enades om den 4 december, och det kom med när riksdagen sa ja till budgetens ramar den 9 december.",
+      },
+    ],
+  },
   "hur-mycket-hojs-elnatsavgiften-2027-vattenfall-ellevio": {
     tldr: [
       "Hos Vattenfall går den fasta avgiften för 20 A från 8 085 till 8 495 kr om året och överföringen från 44,5 till 46,5 öre per kWh. Med 20 000 kWh blir det 810 kr mer per år.",

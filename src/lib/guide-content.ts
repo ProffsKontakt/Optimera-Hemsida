@@ -34,6 +34,91 @@ export type GuideContent = {
 };
 
 export const GUIDE_CONTENT: Record<string, GuideContent> = {
+  "luft-vattenvarmepump-vinter": {
+    answer: "En luft-vattenvärmepump värmer huset även vid minusgrader, men effekten och verkningsgraden sjunker när det blir riktigt kallt. I södra och mellersta Sverige fungerar den bra året om, eftersom det sällan blir kallare än −20 °C. Under −25 °C kan pumpen stanna, enligt ett faktablad för kommunernas energi- och klimatrådgivare (2022). De kallaste dagarna hjälper elpatronen till. Luft-vatten har ett SCOP på 3,0–4,5, enligt energi- och klimatrådgivningen 2025.",
+    keyFacts: [
+      {
+        label: "Fungerar året om",
+        value: "I södra och mellersta Sverige, där det sällan blir kallare än −20 °C (faktablad för energi- och klimatrådgivare 2022)",
+      },
+      {
+        label: "Kan stanna",
+        value: "Vid under −25 °C – därför behövs en kompletterande värmekälla",
+      },
+      {
+        label: "De kallaste dagarna",
+        value: "Elpatronen eller en annan värmekälla tillför extra värme, i villor oftast el",
+      },
+      {
+        label: "SCOP enligt energi- och klimatrådgivningen 2025",
+        value: "Luft-vatten 3,0–4,5, bergvärme 4,0–5,5",
+      },
+      {
+        label: "Vinterråd från Energimyndigheten",
+        value: "Led bort avfrostningsvattnet från utedelen så att det inte bildas is",
+      },
+    ],
+    sections: [
+      {
+        h2: "Fungerar en luft-vattenvärmepump på vintern?",
+        body: [
+          "Ja, den hämtar värme ur uteluften även när det är minusgrader, men ju kallare det blir, desto mindre värme finns att hämta. Därför fungerar den inte lika effektivt i norra Sverige med långa, kalla vintrar, enligt Energimyndigheten, som skriver att den passar bra för både mindre och större hus i södra Sverige.",
+          "Energi- och klimatrådgivningen skriver att värmepumpar som tar värmen ur uteluften lämpar sig bäst i södra och mellersta Sverige, eftersom de inte är lika effektiva när det är riktigt kallt ute. Boverket påpekar att de ger mindre effekt i norra Sverige, där det inte finns så mycket värme i uteluften när det är riktigt kallt.",
+        ],
+      },
+      {
+        h2: "Hur kallt klarar en luft-vattenvärmepump?",
+        body: [
+          "En luft-vattenvärmepump fungerar bra året om i södra och mellersta Sverige, eftersom temperaturen där sällan går under −20 °C. Vid temperaturer under −25 °C kan pumpen stanna, och därför behöver den kompletteras med en annan värmekälla. Det står i ett faktablad som togs fram 2022 för kommunernas energi- och klimatrådgivare.",
+          "Hur stor effekt pumpen ska ha beror bland annat på var i landet du bor och på husets effektbehov, skriver Boverket. Energi- och klimatrådgivningen råder dig också att se till att pumpen är gjord för uppvärmning och kalla klimat, eftersom samma typ av maskin i andra delar av världen främst används för kylning.",
+        ],
+      },
+      {
+        h2: "Varför behövs en elpatron de kallaste dagarna?",
+        body: [
+          "Därför att värmepumpar sällan dimensioneras för att klara hela husets värmebehov. Det blir för dyrt, och i stället tillförs extra värme när det är som kallast, i villor oftast med el, enligt energi- och klimatrådgivningen. I en luft-vattenvärmepump kan det till exempel vara pumpens egen elpatron.",
+          "Rätt dimensionerad behöver pumpen inte mycket sådan spetsenergi, men en för liten värmepump kräver mycket spetsenergi och ger hög driftkostnad. Elpatronen värmer också huset om värmepumpen slutar fungera, så ett fel kan märkas först på elräkningen. Läs därför av pumpens kontrollpanel regelbundet, eftersom larmet ofta bara syns där, råder energi- och klimatrådgivningen.",
+        ],
+      },
+      {
+        h2: "Hur effektiv är en luft-vattenvärmepump när det är kallt?",
+        body: [
+          "Mindre effektiv än en bergvärmepump. Energi- och klimatrådgivningen anger ett SCOP, ett säsongsmedelvärde för hur mycket värme pumpen ger per kWh el, på 3,0–4,5 för luft-vatten mot 4,0–5,5 för bergvärme. SCOP mäts för tre klimatzoner i Europa, och Sverige hör till zonen för kalla klimat, så jämför värdet för just den zonen på energimärkningen.",
+          "Du kan själv hjälpa pumpen. Håll framledningstemperaturen, alltså temperaturen på vattnet ut till radiatorerna, så låg som möjligt. Då behöver pumpen inte värma vattnet lika mycket och kräver mindre spetsenergi, enligt energi- och klimatrådgivningen.",
+        ],
+      },
+      {
+        h2: "Vad ska man tänka på med en luft-vattenvärmepump vintertid?",
+        body: [
+          "Myndigheterna och energi- och klimatrådgivningen ger de här råden:",
+        ],
+        bullets: [
+          "Led bort avfrostningsvattnet från utedelen, så att det inte bildas ett isberg under pumpen eller en isgata vid entrén (Energimyndigheten).",
+          "Placera utedelen där den inte stör grannarna eller din egen nattsömn (Energimyndigheten).",
+          "Håll koll på larm på kontrollpanelen, eftersom elpatronen kan dölja att värmepumpen har slutat fungera (energi- och klimatrådgivningen).",
+          "Välj rätt effekt för var i landet du bor och för husets effektbehov (Boverket).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Hur kallt klarar en luftvärmepump?",
+        a: "En luft-vattenvärmepump fungerar bra året om i södra och mellersta Sverige, där det sällan blir kallare än −20 °C, och under −25 °C kan den stanna, enligt ett faktablad för kommunernas energi- och klimatrådgivare. Ju kallare det är, desto lägre blir effekten och verkningsgraden, och de kallaste dagarna behövs extra värme från elpatronen eller en annan värmekälla.",
+      },
+      {
+        q: "Behöver en luft-vattenvärmepump elpatron?",
+        a: "I praktiken ja. Värmepumpar dimensioneras sällan för hela husets värmebehov, så de kallaste dagarna tillförs extra värme, i villor oftast med el, enligt energi- och klimatrådgivningen. I en luft-vattenvärmepump kan det till exempel vara pumpens egen elpatron.",
+      },
+      {
+        q: "Fungerar en luft-vattenvärmepump i norra Sverige?",
+        a: "Den fungerar, men inte lika effektivt som i söder, eftersom vintrarna är långa och kalla och det finns mindre värme att hämta i uteluften, enligt Energimyndigheten och Boverket. Där behövs mer extra värme från elpatronen eller en annan värmekälla.",
+      },
+      {
+        q: "Vilket SCOP har en luft-vattenvärmepump?",
+        a: "3,0–4,5 enligt energi- och klimatrådgivningen 2025, mot 4,0–5,5 för bergvärme. SCOP är ett säsongsmedelvärde för hur mycket värme pumpen ger per kWh el. Jämför värdet för kallt klimat på energimärkningen, eftersom Sverige hör till den klimatzonen.",
+      },
+    ],
+  },
   "varmepump-vattenburen-varme": {
     answer: "Vattenburen värme, alltså radiatorer eller golvvärme där varmt vatten cirkulerar, fungerar med bergvärme-, jordvärme-, sjövärme-, luft-vatten- och frånluftsvärmepumpar. De kan också värma tappvarmvattnet. En luft-luftvärmepump blåser ut varm luft och kopplas inte till radiatorerna. Med golvvärme blir värmepumpen effektivare, eftersom golvvärmen klarar sig med lägre vattentemperatur än radiatorer, enligt Energimyndigheten. Saknar huset vattenburen värme ger Villaeffekten 2026 bidrag för att installera det.",
     keyFacts: [

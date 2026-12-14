@@ -1,8 +1,8 @@
 /**
- * Startsidans foton. Varje bild har en plats i admin → Media (gruppen
- * "Startsida", bildplats start:<namn>), så att den kan bytas mot ett eget
- * foto utan kodändring. Finns ingen uppladdad bild används standardbilden
- * i public/start.
+ * Startsidans foton, plus värmepumpssidans hjälte (gruppen "Värmesidan").
+ * Varje bild har en plats i admin → Media (bildplats start:<namn>), så att
+ * den kan bytas mot ett eget foto utan kodändring. Finns ingen uppladdad
+ * bild används standardbilden i public/start.
  *
  * Bildregler (ägarens): verkliga motiv, solpaneler i raka rader med lika
  * stora moduler i rätt storlek, och batteribilder som visar Fox ESS.
@@ -21,7 +21,8 @@ export type StartImageKey =
   | "kort-varmepump"
   | "kort-laddbox"
   | "borjan"
-  | "boka";
+  | "boka"
+  | "varme-hero";
 
 export type StartImage = {
   src: string;
@@ -40,6 +41,10 @@ type StartImageDef = {
   hint: string;
   /** Största bredd som sparas vid uppladdning. */
   maxWidth: number;
+  /** Grupp i admin → Media. Standard: "Startsida". */
+  group?: string;
+  /** Standardbildens filnamn i public/start (utan .jpg), om det inte är nyckeln. */
+  file?: string;
 };
 
 export const START_IMAGES: Record<StartImageKey, StartImageDef> = {
@@ -127,11 +132,22 @@ export const START_IMAGES: Record<StartImageKey, StartImageDef> = {
     hint: "Liggande foto, gärna vinter. Huset till höger i bilden, eftersom texten ligger till vänster.",
     maxWidth: 3200,
   },
+  // Värmepumpssidans hjälte (/tjanster/vaermepumpar). Tills ett eget foto
+  // laddats upp används tjänstekortets värmepumpsbild.
+  "varme-hero": {
+    label: "Värmesidans hjälte",
+    alt: "",
+    aspect: "4 / 5",
+    hint: "Foto av en installerad värmepump (utedelen) vid ett hus. Visas till höger i hjälten på dator och som helbild bakom texten på mobil, så lägg motivet mitt i bilden. Stående eller kvadratiskt foto, gärna minst 2000 px högt.",
+    maxWidth: 2400,
+    group: "Värmesidan",
+    file: "kort-varmepump",
+  },
 };
 
 export const START_IMAGE_KEYS = Object.keys(START_IMAGES) as StartImageKey[];
 
 /** Standardbilden i public/start. */
 export function defaultStartImage(key: StartImageKey): StartImage {
-  return { src: `/start/${key}.jpg`, alt: START_IMAGES[key].alt };
+  return { src: `/start/${START_IMAGES[key].file ?? key}.jpg`, alt: START_IMAGES[key].alt };
 }

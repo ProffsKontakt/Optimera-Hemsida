@@ -85,7 +85,7 @@ export function listMediaSlots(): MediaSlot[] {
     // Startsidans foton (lib/start-images.ts). Tom plats = standardbilden.
     ...START_IMAGE_KEYS.map((key) => ({
       id: `start:${key}`,
-      group: "Startsida",
+      group: START_IMAGES[key].group ?? "Startsida",
       label: START_IMAGES[key].label,
       aspect: START_IMAGES[key].aspect,
       hint: START_IMAGES[key].hint,

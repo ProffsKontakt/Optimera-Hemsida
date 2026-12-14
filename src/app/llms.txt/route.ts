@@ -28,7 +28,7 @@ const BASE = "https://optimeraenergi.se";
 const SERVICE_LINES: Record<ServiceSlug, string> = {
   solpaneler: "solcellsanläggningar på villatak, dimensionerade efter takets läge och hushållets förbrukning",
   batterier: "batterilager för egen solel, flytt av förbrukning till billiga timmar och lägre effekttoppar",
-  vaermepumpar: "bergvärme, luft-vattenvärmepumpar och frånluftsvärmepumpar",
+  vaermepumpar: "luft-luft-, luft-vatten- och frånluftsvärmepumpar",
   laddboxar: "laddboxar för elbil med lastbalansering mot husets säkringar",
 };
 

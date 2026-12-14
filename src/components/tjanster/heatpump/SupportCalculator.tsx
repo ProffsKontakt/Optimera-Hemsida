@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { Check } from "lucide-react";
 import {
-  HEAT_PUMP_TYPES,
+  OFFERED_HEAT_PUMP_TYPES,
   HEATPUMP_SOURCES,
   ROT,
   VILLAEFFEKTEN,
@@ -18,6 +18,7 @@ import {
  *
  * Besökaren fyller i totalpriset från sin egen offert; vi visar aldrig
  * egna priser här. Reglerna ligger i lib/heatpump.ts (källkontrollerade).
+ * Bara de typer vi installerar (luft-luft, luft-vatten och frånluft).
  */
 const CONDITIONS = [
   { id: "age", label: `Huset har värdeår före ${VILLAEFFEKTEN.builtBefore}` },
@@ -51,10 +52,10 @@ export function SupportCalculator({ initialType = "luft-vatten" }: { initialType
   return (
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 md:gap-6">
       {/* Inmatning */}
-      <div className="lg:col-span-7 rounded-[28px] border border-ink/10 bg-bone p-6 md:p-8">
+      <div className="lg:col-span-7 rounded-[30px] bg-[#FFFDF8] p-6 ring-1 ring-ink/[0.06] md:p-8">
         <Label>Typ av värmepump</Label>
-        <div className="mt-2 grid grid-cols-2 sm:grid-cols-4 gap-2">
-          {HEAT_PUMP_TYPES.map((x) => (
+        <div className="mt-2 grid grid-cols-1 gap-2 sm:grid-cols-3">
+          {OFFERED_HEAT_PUMP_TYPES.map((x) => (
             <Chip key={x.id} on={type === x.id} onClick={() => setType(x.id)}>
               {x.name}
             </Chip>
@@ -63,7 +64,7 @@ export function SupportCalculator({ initialType = "luft-vatten" }: { initialType
 
         <label className="mt-6 block">
           <Label>Totalpris enligt offert (inkl. moms)</Label>
-          <div className="mt-2 flex items-center rounded-2xl border border-ink/15 bg-cream/40 focus-within:border-indigo transition">
+          <div className="mt-2 flex items-center rounded-2xl border border-ink/15 bg-bone focus-within:border-indigo transition">
             <input
               inputMode="numeric"
               value={totalText}
@@ -116,10 +117,8 @@ export function SupportCalculator({ initialType = "luft-vatten" }: { initialType
       </div>
 
       {/* Resultat */}
-      <div className="lg:col-span-5 rounded-[28px] bg-ink text-bone p-6 md:p-8 flex flex-col">
-        <div className="font-mono text-[10.5px] uppercase tracking-[0.2em] text-bone/55">
-          Uppskattning · {t.name}
-        </div>
+      <div className="lp-night lg:col-span-5 rounded-[30px] bg-night text-bone p-6 md:p-8 flex flex-col">
+        <div className="lp-eyebrow text-white/65">Uppskattning · {t.name}</div>
         <dl className="mt-5 space-y-4 text-[14.5px]">
           <Row k="Totalpris" v={kr(total)} />
           <Row
@@ -187,7 +186,7 @@ function Chip({
       type="button"
       aria-pressed={on}
       onClick={onClick}
-      className={`rounded-full border px-4 py-2.5 text-[14px] transition ${
+      className={`rounded-full border px-4 py-2.5 text-[14.5px] transition duration-300 active:scale-[0.97] ${
         on
           ? "border-indigo bg-indigo text-bone"
           : "border-ink/15 bg-bone text-ink/75 hover:border-ink/40 hover:text-ink"

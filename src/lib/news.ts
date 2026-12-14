@@ -81,6 +81,245 @@ export type NewsArticle = {
 
 export const NEWS: NewsArticle[] = [
   {
+    slug: "sankt-elskatt-2027-elskatten-hojs-36-2-ore",
+    status: "published",
+    title:
+      "Blir det sänkt elskatt 2027? Elskatten höjs till 36,2 öre – här är vad partierna vill",
+    excerpt:
+      "Elskatten höjs 2027 med 0,2 öre till 36,2 öre per kilowattimme, eller 45,25 öre inklusive moms. Samtidigt kräver Socialdemokraterna sänkt elskatt mitt i elpriskrisen, och energiminister Carl-Oskar Bohlin säger att han inte har några nya skattebesked. Här är hur mycket elskatten är, varför den räknas upp varje år och vad som krävs för en sänkning.",
+    category: "Energipolitik",
+    publishedAt: "2026-12-12",
+    updatedAt: "2026-12-12",
+    readTimeMin: 6,
+    image: {
+      src: "/news/sankt-elskatt-2027-elskatten-hojs-36-2-ore-grafik.jpg",
+      alt: "Grafik med en tecknad vinterkväll där ett rött hus med tända fönster och elstolpar syns i snön, ett stapeldiagram över elskatten 2022–2027 och nyckeltal: elskatten blir 36,2 öre per kWh 2027, 45,25 öre med moms, cirka 50 kronor mer om året för en villa som använder 20 000 kWh, och Danmarks elafgift är 0,8 danska öre per kWh 2026–2027",
+      credit: "Grafik: Optimera Energi · Källa: Skatteverket, Skattestyrelsen (Danmark)",
+    },
+    searchPhrases: [
+      "sänkt elskatt 2027",
+      "elskatten höjs 2027",
+      "hur mycket är elskatten",
+      "elskatt per kwh",
+      "elskatt inkl moms",
+      "hur mycket har elskatten höjts sedan 2022",
+      "vad är indexering av elskatten",
+      "elskatt eu miniminivå",
+      "elskatten i danmark",
+    ],
+    sources: [
+      {
+        title: "Skatt på el – skattesats för 2027 och tidigare år",
+        publisher: "Skatteverket",
+        url: "https://www.skatteverket.se/foretag/skatterochavdrag/punktskatter/energiskatter/skattpael",
+      },
+      {
+        title: "Mikroproduktion av förnybar el privat – bostad (ingen energiskatt på solel under 500 kW)",
+        publisher: "Skatteverket",
+        url: "https://www.skatteverket.se/privat/fastigheterochbostad/inkomsterfranbostad/mikroproduktionavfornybarelprivatbostad.4.12815e4f14a62bc048f41a7.html",
+      },
+      {
+        title: "Promemoria: Slopad indexering av energiskatten på el (mars 2026)",
+        publisher: "Regeringen",
+        url: "https://regeringen.se/rattsliga-dokument/departementsserien-och-promemorior/2026/03/slopad-indexering-av-energiskatten-pa-el/",
+      },
+      {
+        title: "Statens budget 2027 – Rambeslutet (betänkande 2026/27:FiU1, motioner och reservation om elskatten)",
+        publisher: "Sveriges riksdag",
+        url: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/statens-budget-2027-rambeslutet_he01fiu1/",
+      },
+      {
+        title: "Votering om budgetens ramar, FiU1 punkt 2, 9 december 2026 (resultat per parti)",
+        publisher: "Sveriges riksdag",
+        url: "https://data.riksdagen.se/voteringlista/?rm=2026%2F27&bet=FiU1&punkt=2&gruppering=parti&utformat=html",
+      },
+      {
+        title: "Elskatten höjs vid årsskiftet – ny nivå fastställd",
+        publisher: "Nyheter24",
+        url: "https://nyheter24.se/nyheter/ekonomi/privatekonomi/1529764-elskatten-hojs-vid-arsskiftet-ny-niva-faststalld",
+      },
+      {
+        title: "Andersson kräver sänkt elskatt (TT, 11 december 2026)",
+        publisher: "Upsala Nya Tidning",
+        url: "https://www.unt.se/ekonomi/politik/artikel/andersson-kraver-sankt-elskatt/r0ene7dj",
+      },
+      {
+        title: "Bohlin: Inga nya besked om sänkt elskatt (TT, 10 december 2026)",
+        publisher: "Fokus",
+        url: "https://www.fokus.se/nyheter/bohlin-inga-nya-besked-om-sankt-elskatt/",
+      },
+      {
+        title: "Midlertidig nedsættelse af elafgiften i 2026 og 2027",
+        publisher: "Skattestyrelsen (Danmark)",
+        url: "https://skat.dk/erhverv/afgifter-paa-varer-og-ydelser-punktafgifter/nyhedsbrev-afgifter/midlertidig-nedsaettelse-af-elafgiften-i-2026-og-2027",
+      },
+      {
+        title: "Rådets direktiv 2003/96/EG om beskattning av energiprodukter och elektricitet (minimiskattenivåer, tabell C)",
+        publisher: "EUR-Lex",
+        url: "https://eur-lex.europa.eu/legal-content/SV/TXT/HTML/?uri=CELEX:32003L0096",
+      },
+    ],
+  },
+  {
+    slug: "vem-ar-energiminister-carl-oskar-bohlin-svar-vinter-elpriser",
+    status: "published",
+    title:
+      "Vem är energiminister? Carl-Oskar Bohlin tar över – och varnar för en ”mycket, mycket svår vinter”",
+    excerpt:
+      "Vem är energiminister i Sverige? Sedan den 4 december är det Carl-Oskar Bohlin (M), som tog över efter Ebba Busch (KD) när den nya regeringen tillträdde. Hans första besked är att vintern blir svår och att elkonsumenterna behöver stöd på kort sikt. Här är vad regeringens energipolitik innebär enligt regeringsförklaringen, vad som redan är beslutat om elstöd och vad som fortfarande är öppet.",
+    category: "Energipolitik",
+    publishedAt: "2026-12-09",
+    updatedAt: "2026-12-14",
+    readTimeMin: 5,
+    image: {
+      src: "/news/vem-ar-energiminister-carl-oskar-bohlin-svar-vinter-elpriser-grafik.jpg",
+      alt: "Grafik med en tecknad vinterkväll där ett kärnkraftverk och havsbaserade vindkraftverk syns vid horisonten, med nyckeltal: Carl-Oskar Bohlin tillträdde som energiminister den 4 december, budgetuppgörelsen har 2 miljarder kronor till elstöd 2027, och snittpriset den 1–9 december var 2,90 kronor per kWh i elområde 4 och 1,87 kronor i elområde 3",
+      credit: "Grafik: Optimera Energi · Källa: Regeringen, TT, Nord Pool",
+    },
+    searchPhrases: [
+      "vem är energiminister",
+      "vem är energiminister i sverige",
+      "vem är sveriges energiminister",
+      "energiminister 2026",
+      "energiminister bohlin",
+      "förra energiministern",
+      "regeringens energipolitik",
+      "regeringsförklaringen 2026",
+      "regeringen om elpriserna",
+    ],
+    sources: [
+      {
+        title: "Regeringsförklaringen den 4 december 2026",
+        publisher: "Regeringen",
+        url: "https://www.regeringen.se/tal/2026/12/regeringsforklaringen-den-4-december-2026/",
+      },
+      {
+        title: "Energi – ansvariga statsråd (Carl-Oskar Bohlin, energiminister)",
+        publisher: "Regeringen",
+        url: "https://www.regeringen.se/regeringens-politik/energi/",
+      },
+      {
+        title: "Carl-Oskar Bohlin blir ny energiminister (4 december 2026)",
+        publisher: "Energiföretagen Sverige (tidningen Energi)",
+        url: "https://www.energi.se/artiklar/2026/december-2026/carl-oskar-bohlin-blir-ny-energiminister/",
+      },
+      {
+        title: "Nya regeringen: här är alla ministrar (december 2026)",
+        publisher: "Företagarna",
+        url: "https://www.foretagarna.se/nyheter/riks/2026/december/nya-regeringen-har-ar-alla-ministrar/",
+      },
+      {
+        title: "Bohlin om elpriserna: ”Mycket, mycket svår vinter” (8 december 2026)",
+        publisher: "TV4 Nyheterna",
+        url: "https://www.tv4.se/just-nu/Nava8TM3pYFFnLoR791eu/bohlin-om-elpriserna-mycket-mycket-svar-vinter",
+      },
+      {
+        title: "Besked om kärnkraft och elbilspremie – men inget konkret om AI eller ingenjörer (4 december 2026)",
+        publisher: "Ny Teknik",
+        url: "https://www.nyteknik.se/samhaelle/besked-om-kaernkraft-och-elbilspremie-men-inget-konkret-om-ai-eller-ingenjoerer/4520043",
+      },
+      {
+        title: "S kräver ytterligare miljarder i elstöd: ”Bör ske utan dröjsmål” (TT, 8 december 2026)",
+        publisher: "Ny Teknik",
+        url: "https://www.nyteknik.se/energi/s-kraever-ytterligare-miljarder-i-elstoed-boer-ske-utan-droejsmal/4520782",
+      },
+      {
+        title: "Statens budget 2027 – Rambeslutet (betänkande 2026/27:FiU1, beslut 9 december 2026)",
+        publisher: "Sveriges riksdag",
+        url: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/statens-budget-2027-rambeslutet_he01fiu1/",
+      },
+      {
+        title: "Frågor och svar om högkostnadsskyddet för el",
+        publisher: "Regeringen",
+        url: "https://www.regeringen.se/regeringens-politik/energi/fragor-och-svar-om-hogkostnadsskyddet-for-el/",
+      },
+      {
+        title: "Day-ahead-priser per elområde, 1–9 december 2026",
+        publisher: "Nord Pool",
+        url: "https://data.nordpoolgroup.com/auction/day-ahead/prices?deliveryDate=2026-12-09&currency=SEK&aggregation=Daily&deliveryAreas=SE1,SE2,SE3,SE4",
+      },
+    ],
+  },
+  {
+    slug: "nytt-elstod-2027-budgeten-2-miljarder-riksdagen-9-december",
+    status: "published",
+    title:
+      "Nytt elstöd 2027: riksdagen sa ja till budgeten med 2 miljarder – men hur mycket blir det?",
+    excerpt:
+      "Blir det ett nytt elstöd 2027? Pengarna finns i budgeten: cirka 2 miljarder kronor till elstöd, som tillägg till övergångsbudgeten, och riksdagen sa ja till budgetens ramar onsdagen den 9 december. Hur stödet ska räknas och hur mycket varje hushåll får är däremot inte bestämt. Här är vad partierna föreslår, vad som gäller för november och december och vad EU:s besked om flaskhalspengarna betyder.",
+    category: "Stöd & avdrag",
+    publishedAt: "2026-12-06",
+    updatedAt: "2026-12-14",
+    readTimeMin: 6,
+    image: {
+      src: "/news/nytt-elstod-2027-budgeten-2-miljarder-riksdagen-9-december-grafik.jpg",
+      alt: "Grafik med stapeldiagram över spotpriset i elområde 3 och 4 mot gränsen 1,50 kronor per kWh: 0,82 och 1,57 kronor i oktober, 1,85 och 2,64 i november och 1,93 och 3,04 under 1–6 december 2026. Nyckeltal: 2 miljarder kronor till elstöd 2027 i budgetuppgörelsen, riksdagen sa ja till budgetens ramar 9 december och stödet för november blir 35 öre per kWh i elområde 3 och 1,14 kronor i elområde 4",
+      credit: "Grafik: Optimera Energi · Källa: Nord Pool, Regeringen, Sveriges riksdag",
+    },
+    searchPhrases: [
+      "nytt elstöd 2027",
+      "nya elstödet hur mycket",
+      "övergångsbudget elstöd",
+      "elstöd budget",
+      "när röstar riksdagen om budgeten",
+      "elstöd december 2026",
+      "elstöd januari februari",
+      "när betalas elstödet ut 2027",
+    ],
+    sources: [
+      {
+        title: "Tidöpartierna överens om budgeten – elstöd på två miljarder kronor (TT, 4 december 2026)",
+        publisher: "Ny Teknik",
+        url: "https://www.nyteknik.se/samhaelle/tidoepartierna-oeverens-om-budgeten-elstoed-pa-tva-miljarder-kronor/4519993",
+      },
+      {
+        title: "Elisabeth Svantesson: Regeringen överens om budgeten (5 december 2026)",
+        publisher: "TV4 Nyheterna",
+        url: "https://www.tv4.se/artikel/5UbeA7YdliEsAG0ZDUPwM6/svantessons-besked-om-budgeten-regeringen-oeverens",
+      },
+      {
+        title: "Klart med nytt stöd – miljarder på väg till hushållen (4 december 2026)",
+        publisher: "Nu.se",
+        url: "https://nu.se/klart-med-nytt-stod-miljarder-pa-vag-till-hushallen/",
+      },
+      {
+        title: "Budgetmotion 2027 (motion 2026/27:2981 av Mattias Karlsson m.fl., M, KD, L)",
+        publisher: "Sveriges riksdag",
+        url: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/budgetmotion-2027_he022981/",
+      },
+      {
+        title: "Utgiftsområde 21 Energi (motion 2026/27:2799 av Martin Kinnunen m.fl., SD)",
+        publisher: "Sveriges riksdag",
+        url: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/utgiftsomrade-21-energi_he022799/",
+      },
+      {
+        title: "Statens budget 2027 – Rambeslutet (betänkande 2026/27:FiU1, beslut 9 december 2026)",
+        publisher: "Sveriges riksdag",
+        url: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/statens-budget-2027-rambeslutet_he01fiu1/",
+      },
+      {
+        title: "Förordning (2026:502) om elstöd till konsumenter för januari–februari 2026",
+        publisher: "Sveriges riksdag",
+        url: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-2026502-om-elstod-till-konsumenter_sfs-2026-502/",
+      },
+      {
+        title: "Frågor och svar om högkostnadsskyddet för el (med stödet för oktober och november)",
+        publisher: "Regeringen",
+        url: "https://www.regeringen.se/regeringens-politik/energi/fragor-och-svar-om-hogkostnadsskyddet-for-el/",
+      },
+      {
+        title: "Day-ahead-priser per elområde, oktober och november samt 1–6 december 2026",
+        publisher: "Nord Pool",
+        url: "https://data.nordpoolgroup.com/auction/day-ahead/prices?deliveryDate=2026-12-06&currency=SEK&aggregation=Monthly&deliveryAreas=SE1,SE2,SE3,SE4",
+      },
+      {
+        title: "Sverige får behålla elmiljarderna – men EU säger nej till elstöd (december 2026)",
+        publisher: "Företagarna",
+        url: "https://www.foretagarna.se/nyheter/riks/2026/december/sverige-far-behalla-elmiljarderna--men-eu-sager-nej-till-elstod/",
+      },
+    ],
+  },
+  {
     slug: "hur-mycket-hojs-elnatsavgiften-2027-vattenfall-ellevio",
     status: "published",
     title:

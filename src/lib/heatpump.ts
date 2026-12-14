@@ -86,15 +86,17 @@ export const HEAT_PUMP_TYPES: HeatPumpType[] = [
     heatsTapWater: true,
     rotLaborShare: 0.35,
     villaeffekten: true,
-    offered: true,
+    // Värmesidan tar sedan dec 2026 bara upp luft-luft, luft-vatten och
+    // frånluft. Typen finns kvar för kalkylatorns katalog (lib/calc.ts).
+    offered: false,
   },
   {
     id: "luft-vatten",
     name: "Luft-vatten",
     short: "Luft-vatten",
     how: "En utedel tar värme ur uteluften och för över den till husets radiatorer eller golvvärme.",
-    fits: "Hus med vattenburen värme där borrning inte går eller inte lönar sig.",
-    note: "Lägre investering än bergvärme och ingen borrning. Verkningsgraden sjunker när det är riktigt kallt – då hjälper en elpatron till de kallaste dagarna.",
+    fits: "Hus med vattenburen värme – radiatorer eller golvvärme med vatten.",
+    note: "Bara en utedel vid husväggen, inga större ingrepp på tomten. Verkningsgraden sjunker när det är riktigt kallt, och då hjälper en elpatron till de kallaste dagarna.",
     needsWaterborne: true,
     heatsTapWater: true,
     rotLaborShare: 0.3,
@@ -125,9 +127,17 @@ export const HEAT_PUMP_TYPES: HeatPumpType[] = [
     heatsTapWater: false,
     rotLaborShare: 0.3,
     villaeffekten: false,
-    offered: false,
+    offered: true,
   },
 ];
+
+/**
+ * Typerna som värmesidan visar, i den ordning de presenteras: luft-luft,
+ * luft-vatten och frånluft.
+ */
+export const OFFERED_HEAT_PUMP_TYPES: HeatPumpType[] = (["luft-luft", "luft-vatten", "franluft"] as const).map(
+  (id) => HEAT_PUMP_TYPES.find((t) => t.id === id)!,
+);
 
 export function heatPumpType(id: HeatPumpTypeId): HeatPumpType {
   return HEAT_PUMP_TYPES.find((t) => t.id === id)!;

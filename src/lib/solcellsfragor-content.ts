@@ -8,6 +8,93 @@ import type { SolarQuestion } from "./kb-types";
  */
 export const QUESTIONS: SolarQuestion[] = [
   {
+    slug: "vad-ar-solceller-bra-for",
+    category: "kostnad-och-lonsamhet",
+    question: "Vad är solceller bra för – och vilka är nackdelarna?",
+    description:
+      "Solceller ger egen el som sänker elköpen och håller oftast 25–30 år. Nackdelar: lite el på vintern, lågt värde på överskottet och en stor investering.",
+    shortAnswer:
+      "Solceller är bra för att göra egen el av solljus, så att du köper mindre el från nätet. Nackdelarna är att de ger lite el på vintern och kvällen, att överskottet har lågt värde och att investeringen är stor.",
+    body: [
+      {
+        h2: "Fördelar med solceller",
+        paragraphs: [
+          "El du använder själv behöver du inte köpa. Då slipper du inte bara elpriset utan också energiskatt, elcertifikatavgift, rörlig överföringsavgift och moms för den elen, enligt Energimyndigheten. Därför är egenanvänd solel värd mest.",
+        ],
+        bullets: [
+          "Lång livslängd: solceller håller oftast minst 25–30 år.",
+          "Grönt avdrag sänker kostnaden för arbete och material med 15 procent.",
+          "Överskottet matas automatiskt ut på elnätet och kan säljas.",
+        ],
+      },
+      {
+        h2: "Nackdelar med solceller",
+        paragraphs: [],
+        bullets: [
+          "Lite el när du använder mest: en villa använder ofta mest el morgon och kväll, medan solcellerna ger mest mitt på dagen. I Stockholm står december för ungefär 1 procent av årsproduktionen, enligt PVGIS.",
+          "Lågt värde på överskottet: skattereduktionen på 60 öre/kWh för såld el försvann den 1 januari 2026. Solkraft pressar också priset när den producerar. I en analys av elområde 4 får solkraften 54–60 procent av årsmedelpriset, enligt Energiforsk.",
+          "Stor investering: Energimyndigheten anger ungefär 92 500 kr inklusive moms för 5 kW, före grönt avdrag.",
+          "Taket avgör: mest el ger söderläge med 30–50 graders lutning utan skugga, runt 800–1 100 kWh per kW och år.",
+        ],
+      },
+      {
+        h2: "Vad används solceller till?",
+        paragraphs: [
+          "Främst till att producera el i hus och företag som är anslutna till elnätet, och de flesta säljer överskottet till sitt elhandelsbolag. Solceller används också där det saknas elnät, till exempel i fritidshus. Då behövs ett batteri med laddningsregulator, enligt Energi- och klimatrådgivningen.",
+        ],
+      },
+    ],
+    searchPhrases: [
+      "vad är solceller bra för",
+      "fördelar och nackdelar med solceller",
+      "fördelar med solceller",
+      "nackdelar med solceller",
+      "solceller för och nackdelar",
+      "vad används solceller till",
+    ],
+    sources: [
+      {
+        title: "Bättre ekonomi med rätt anläggningsstorlek",
+        publisher: "Energimyndigheten (Solelportalen)",
+        url: "https://www.energimyndigheten.se/effektiv-energianvandning/guider/solelportalen/hur-stor-anlaggning-passar-mig/battre-ekonomi-med-ratt-anlaggningsstorlek",
+      },
+      {
+        title: "Välj en anläggning som passar dina behov",
+        publisher: "Energimyndigheten (Solelportalen)",
+        url: "https://www.energimyndigheten.se/effektiv-energianvandning/guider/solelportalen/hur-stor-anlaggning-passar-mig/valj-en-anlaggning-som-passar-dina-behov/",
+      },
+      {
+        title: "Så undersöker du taket",
+        publisher: "Energimyndigheten (Solelportalen)",
+        url: "https://www.energimyndigheten.se/effektiv-energianvandning/guider/solelportalen/har-mitt-hus-ratt-forutsattningar/sa-undersoker-du-taket/",
+      },
+      {
+        title: "Mikroproduktion av förnybar el – privatbostad",
+        publisher: "Skatteverket",
+        url: "https://www.skatteverket.se/privat/fastigheterochbostad/inkomsterfranbostad/mikroproduktionavfornybarelprivatbostad.4.12815e4f14a62bc048f41a7.html",
+      },
+      {
+        title: "PVGIS – Photovoltaic Geographical Information System",
+        publisher: "EU-kommissionens gemensamma forskningscentrum (JRC)",
+        url: "https://re.jrc.ec.europa.eu/pvg_tools/en/",
+      },
+      {
+        title: "Elprispåverkan av ökat utbud av vindkraft i Skåne/SE4 (rapport 2026:1213)",
+        publisher: "Energiforsk",
+        url: "https://energiforsk.se/media/zcsnovul/elprispa-verkan-av-o-kat-utbud-av-vindkraft-i-ska-ne-se4.pdf",
+      },
+      {
+        title: "Så funkar solceller och solfångare",
+        publisher: "Energi- och klimatrådgivningen",
+        url: "https://energiochklimatradgivningen.se/hushall/solenergi/safunkarsolcellerochsolfangare.753.html",
+      },
+    ],
+    related: ["lonar-sig-solceller", "solceller-pa-vintern", "hur-lange-haller-solceller", "solceller-och-miljon"],
+    concepts: ["sjalvforbrukning"],
+    links: [{ href: "/kalkylator", label: "Räkna på ditt hus i kalkylatorn" }],
+    updatedAt: "2026-12-07",
+  },
+  {
     slug: "hur-mycket-sparar-man-pa-solceller",
     category: "kostnad-och-lonsamhet",
     question: "Hur mycket sparar man på solceller?",
@@ -481,6 +568,7 @@ export const QUESTIONS: SolarQuestion[] = [
       }
     ],
     related: [
+      "vad-ar-solceller-bra-for",
       "aterbetalningstid-solceller",
       "hur-mycket-sparar-man-pa-solceller",
       "nar-lonar-sig-solceller-inte",
@@ -973,17 +1061,17 @@ export const QUESTIONS: SolarQuestion[] = [
       {
         h2: "Var du bor och hur taket ligger avgör",
         paragraphs: [
-          "Energimyndighetens intervall gäller paneler mot söder med 30–50 graders lutning och utan skugga. EU:s beräkningsverktyg PVGIS ger för ett tak mot söder med 30 graders lutning cirka 1 040 kWh per kWp i Malmö, 940 i Stockholm och Luleå, 910 i Göteborg och 780 i Kiruna. PVGIS räknar inte med snö, så i norr kan utfallet bli lägre.",
-          "Optimera Energis kalkyler utgår från cirka 1 050 kWh per kWp för ett välplacerat tak i Stockholm. Det ligger i den övre delen av intervallet, i nivå med Energimyndighetens rapport från 2018 som anger 1 061 kWh per kW för Stockholms kustområde vid optimal lutning. En svensk utvärdering från 2017 fann dessutom att dåvarande PVGIS med standardinställningar i snitt gav 9–12 procent lägre produktion än verkliga anläggningar uppmätte. Mellan ett sämre och ett bättre solår skiljer det omkring 10 procent."
+          "Energimyndighetens intervall gäller paneler mot söder med 30–50 graders lutning och utan skugga. EU:s beräkningsverktyg PVGIS ger för paneler monterade på ett tak mot söder med 30 graders lutning cirka 1 015 kWh per kWp i Malmö, 940 i Stockholm och Luleå, 910 i Göteborg och 785 i Kiruna (PVGIS 5.3, väderdata 2005–2023). PVGIS räknar inte med snö, så i norr kan utfallet bli lägre.",
+          "Optimera Energis kalkyler utgår från cirka 1 050 kWh per kWp för ett välplacerat tak i Stockholm. Det ligger i den övre delen av intervallet, i nivå med Energimyndighetens rapport från 2018 som anger 1 061 kWh per kW för Stockholms kustområde vid optimal lutning. En svensk utvärdering från 2017 fann dessutom att dåvarande PVGIS med standardinställningar i snitt gav 9–12 procent lägre produktion än verkliga anläggningar uppmätte. Enligt PVGIS varierar årsproduktionen i Stockholm med i snitt cirka 4 procent från år till år."
         ]
       },
       {
         h2: "Per månad och per dag",
         paragraphs: [
-          "Exempel: 10 kWp i Stockholm, takmonterat mot söder med 30 graders lutning, utan skugga och med PVGIS standardförluster på 14 procent:"
+          "Exempel: 10 kWp i Stockholm, monterat på taket mot söder med 30 graders lutning, utan skugga och med PVGIS rekommenderade systemförluster på 14 procent:"
         ],
         bullets: [
-          "Juni: cirka 1 400 kWh, i snitt runt 47 kWh per dag och 60–70 kWh en klar dag.",
+          "Juni: cirka 1 400 kWh, i snitt runt 46 kWh per dag. Klara dagar ger mer och mulna mindre.",
           "Mars och september: cirka 830–840 kWh per månad.",
           "December: cirka 100 kWh, i snitt drygt 3 kWh per dag.",
           "Hela året: cirka 9 400 kWh."
@@ -992,6 +1080,8 @@ export const QUESTIONS: SolarQuestion[] = [
     ],
     searchPhrases: [
       "hur mycket el producerar solceller i sverige per år",
+      "hur mycket producerar solceller",
+      "hur mycket producerar solceller på ett år",
       "hur mycket producerar solceller per dag",
       "hur mycket producerar solceller per månad",
       "hur mycket producerar 10 kw solceller",
@@ -1040,7 +1130,7 @@ export const QUESTIONS: SolarQuestion[] = [
         label: "Räkna på ditt hus i kalkylatorn"
       }
     ],
-    updatedAt: "2026-10-03"
+    updatedAt: "2026-12-14"
   },
   {
     slug: "vaderstreck-och-lutning",
@@ -1052,7 +1142,7 @@ export const QUESTIONS: SolarQuestion[] = [
       {
         h2: "Så mycket ger olika lägen",
         paragraphs: [
-          "Exempel: beräknat med PVGIS för takmonterade paneler i Stockholm, som andel av bästa läge (söder, cirka 45 graders lutning):"
+          "Exempel: beräknat med PVGIS 5.3 (väderdata 2005–2023) för takmonterade paneler i Stockholm, som andel av bästa läge (söder, cirka 45 graders lutning):"
         ],
         bullets: [
           "Söder, 27–50 grader: 97–100 procent",
@@ -1117,7 +1207,7 @@ export const QUESTIONS: SolarQuestion[] = [
         label: "Räkna på ditt tak i kalkylatorn"
       }
     ],
-    updatedAt: "2026-10-03"
+    updatedAt: "2026-12-07"
   },
   {
     slug: "solceller-pa-vintern",
@@ -1271,6 +1361,7 @@ export const QUESTIONS: SolarQuestion[] = [
       }
     ],
     related: [
+      "vad-ar-solceller-bra-for",
       "vad-gor-en-vaxelriktare",
       "vad-ar-solceller-gjorda-av",
       "hur-mycket-el-producerar-solceller",
@@ -1287,7 +1378,7 @@ export const QUESTIONS: SolarQuestion[] = [
         label: "Tjänst: solpaneler"
       }
     ],
-    updatedAt: "2026-10-03"
+    updatedAt: "2026-12-07"
   },
   {
     slug: "hur-mycket-producerar-en-solpanel",
@@ -1304,10 +1395,10 @@ export const QUESTIONS: SolarQuestion[] = [
         ]
       },
       {
-        h2: "Per år, per dag och per kvadratmeter",
+        h2: "Hur mycket producerar solpaneler per år, dag och kvadratmeter?",
         paragraphs: [
           "Varje kWp, alltså 1 000 W panel, ger 800–1 100 kWh per år i ett bra läge i Sverige, enligt Energimyndigheten. För solceller med dagens verkningsgrad motsvarar det ungefär 180–250 kWh per kvadratmeter panel och år.",
-          "Exempel: en panel på 450 W i Stockholm, takmonterad mot söder med 30 graders lutning och utan skugga, ger enligt PVGIS cirka 420 kWh per år. En genomsnittlig junidag blir det runt 2 kWh och en decemberdag drygt 0,1 kWh."
+          "Exempel: en panel på 450 W i Stockholm, takmonterad mot söder med 30 graders lutning och utan skugga, ger enligt PVGIS cirka 420 kWh per år. En genomsnittlig junidag blir det runt 2 kWh och en decemberdag cirka 0,15 kWh."
         ]
       }
     ],
@@ -1324,12 +1415,12 @@ export const QUESTIONS: SolarQuestion[] = [
     ],
     sources: [
       {
-        title: "Aktuelle Fakten zur Photovoltaik in Deutschland (version 20.8.2026)",
+        title: "Aktuelle Fakten zur Photovoltaik in Deutschland (version 9.12.2026)",
         publisher: "Fraunhofer ISE",
         url: "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/aktuelle-fakten-zur-photovoltaik-in-deutschland.pdf"
       },
       {
-        title: "Photovoltaics Report (14 juli 2026)",
+        title: "Photovoltaics Report (1 december 2026)",
         publisher: "Fraunhofer ISE",
         url: "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/Photovoltaics-Report.pdf"
       },
@@ -1365,7 +1456,7 @@ export const QUESTIONS: SolarQuestion[] = [
         label: "Räkna på ditt hus i kalkylatorn"
       }
     ],
-    updatedAt: "2026-10-03"
+    updatedAt: "2026-12-14"
   },
   {
     slug: "vad-ar-solceller-gjorda-av",
@@ -1375,7 +1466,7 @@ export const QUESTIONS: SolarQuestion[] = [
     shortAnswer: "Nästan alla solpaneler i dag har solceller av kisel, inkapslade bakom glas med en plastfilm och oftast en aluminiumram. Räknat i vikt är en panel mest glas; kislet utgör bara omkring 5 procent.",
     body: [
       {
-        h2: "Det här finns i en panel",
+        h2: "Vad är solceller uppbyggda av?",
         paragraphs: [
           "Enligt IRENA och IEA:s solcellsprogram (2016) består en typisk kiselpanel räknat i vikt av ungefär:"
         ],
@@ -1390,9 +1481,9 @@ export const QUESTIONS: SolarQuestion[] = [
       {
         h2: "Trender, vikt och återvinning",
         paragraphs: [
-          "Andelen glas väntas öka, bland annat för att kiselskivorna blir tunnare; i dag är de cirka 0,14 millimeter. Kiselbaserad teknik stod för omkring 98 procent av världsproduktionen 2025. Tunnfilmspaneler av till exempel kadmiumtellurid eller CIGS finns men är ovanliga.",
+          "Andelen glas väntas öka till omkring 80 procent till 2030, enligt IRENA, bland annat för att kiselskivorna blir tunnare. I dag är de cirka 0,14 millimeter. Kiselbaserad teknik stod för omkring 98 procent av världsproduktionen 2025. Tunnfilmspaneler av till exempel kadmiumtellurid eller CIGS finns men är ovanliga.",
           "Ett solcellssystem monterat längs ett lutande tak väger cirka 12–15 kg per kvadratmeter inklusive montage, enligt Energimyndigheten. För en panel på runt 2 kvadratmeter blir det i storleksordningen 25 kg med montage. Villatak är byggda för 150–350 kg snö per kvadratmeter, så vikten är sällan ett problem.",
-          "Panelerna innehåller små mängder bly, främst i lödningarna, och ska lämnas till återvinning, inte slängas bland hushållssoporna."
+          "Panelerna innehåller små mängder metaller som tenn och bly. Inom EU räknas solpaneler som elavfall och ska lämnas till återvinning, inte slängas bland hushållssoporna."
         ]
       }
     ],
@@ -1401,16 +1492,17 @@ export const QUESTIONS: SolarQuestion[] = [
       "vad består solceller av",
       "vad innehåller solceller",
       "vad väger solceller",
-      "vad är solpaneler gjorda av"
+      "vad är solpaneler gjorda av",
+      "vad är solceller uppbyggda av"
     ],
     sources: [
       {
         title: "End-of-Life Management: Solar Photovoltaic Panels (2016)",
         publisher: "IRENA och IEA-PVPS",
-        url: "https://iea-pvps.org/wp-content/uploads/2020/01/IRENA_IEAPVPS_End-of-Life_Solar_PV_Panels_2016.pdf"
+        url: "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2016/IRENA_IEAPVPS_End-of-Life_Solar_PV_Panels_2016.pdf"
       },
       {
-        title: "Photovoltaics Report (14 juli 2026)",
+        title: "Photovoltaics Report (1 december 2026)",
         publisher: "Fraunhofer ISE",
         url: "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/Photovoltaics-Report.pdf"
       },
@@ -1425,19 +1517,20 @@ export const QUESTIONS: SolarQuestion[] = [
         url: "https://www.energimyndigheten.se/effektiv-energianvandning/guider/solelportalen/har-mitt-hus-ratt-forutsattningar/det-har-ingar-i-en-solcellsanlaggning/"
       },
       {
-        title: "Aktuelle Fakten zur Photovoltaik in Deutschland (version 20.8.2026)",
+        title: "Aktuelle Fakten zur Photovoltaik in Deutschland (version 9.12.2026)",
         publisher: "Fraunhofer ISE",
         url: "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/aktuelle-fakten-zur-photovoltaik-in-deutschland.pdf"
       }
     ],
     related: [
+      "typer-av-solceller",
       "atervinning-av-solceller",
       "solceller-och-miljon",
       "solpanel-matt-och-vikt",
       "vilka-solpaneler-ar-bast",
       "hur-fungerar-solceller"
     ],
-    updatedAt: "2026-10-03"
+    updatedAt: "2026-12-14"
   },
   {
     slug: "vad-ar-kwp",
@@ -1456,8 +1549,8 @@ export const QUESTIONS: SolarQuestion[] = [
       {
         h2: "Därför når anläggningen sällan sin toppeffekt",
         paragraphs: [
-          "Testvillkoren motsvarar ungefär middagssol en klar dag med panelen riktad rakt mot solen. I verkligheten är ljuset oftast svagare och panelerna varmare än 25 grader, så effekten ligger för det mesta under 70 procent av märkeffekten. I PVGIS beräkning för ett tak i Stockholm, mot söder med 30 graders lutning, är den högsta effekten under en hel timme drygt 0,8 kW per kWp.",
-          "Växelriktaren anges i kW och är ofta något mindre än panelernas kWp, eftersom panelerna så sällan når full effekt."
+          "Testvillkoren motsvarar ungefär middagssol en klar dag med panelen riktad rakt mot solen. I verkligheten är ljuset oftast svagare och panelerna varmare än 25 grader. I PVGIS beräkning för ett tak i Stockholm, mot söder med 30 graders lutning, ligger effekten under 70 procent av märkeffekten under 97 procent av de timmar då panelerna producerar. Den högsta effekten under en hel timme åren 2005–2023 är drygt 0,8 kW per kWp.",
+          "Växelriktaren anges i kW och är ofta något mindre än panelernas kWp, eftersom panelerna så sällan når full effekt. I Tyskland är panelernas effekt i snitt knappt 10 procent högre än växelriktarens, enligt Fraunhofer ISE."
         ]
       }
     ],
@@ -1473,7 +1566,7 @@ export const QUESTIONS: SolarQuestion[] = [
         url: "https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/getting-started-pvgis/pvgis-data-sources-calculation-methods_en"
       },
       {
-        title: "Aktuelle Fakten zur Photovoltaik in Deutschland (version 20.8.2026)",
+        title: "Aktuelle Fakten zur Photovoltaik in Deutschland (version 9.12.2026)",
         publisher: "Fraunhofer ISE",
         url: "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/aktuelle-fakten-zur-photovoltaik-in-deutschland.pdf"
       },
@@ -1509,7 +1602,7 @@ export const QUESTIONS: SolarQuestion[] = [
         label: "Guide: solceller – pris 2026 i Stockholm"
       }
     ],
-    updatedAt: "2026-10-03"
+    updatedAt: "2026-12-14"
   },
   {
     slug: "solceller-nar-det-ar-molnigt",
@@ -1644,6 +1737,7 @@ export const QUESTIONS: SolarQuestion[] = [
       }
     ],
     related: [
+      "typer-av-solceller",
       "hur-mycket-producerar-en-solpanel",
       "vad-ar-solceller-gjorda-av",
       "hur-lange-haller-solceller",
@@ -1894,6 +1988,63 @@ export const QUESTIONS: SolarQuestion[] = [
       "solceller-nar-det-ar-molnigt"
     ],
     updatedAt: "2026-11-30"
+  },
+  {
+    slug: "typer-av-solceller",
+    category: "produktion-och-teknik",
+    question: "Vilka typer av solceller finns det?",
+    description: "Nästan alla nya solpaneler har monokristallina kiselceller. Polykristallina har i praktiken försvunnit, och tunnfilm står för 2–3 % av marknaden.",
+    shortAnswer: "Det finns tre olika typer: monokristallina och polykristallina solceller av kisel och tunnfilmssolceller av till exempel CdTe eller CIGS. I dag är nästan alla nya solpaneler monokristallina. Polykristallina har i praktiken försvunnit från marknaden, och tunnfilm står för 2–3 procent.",
+    body: [
+      {
+        h2: "Vad är monokristallina solceller?",
+        paragraphs: [
+          "Monokristallina solceller är gjorda av kisel, har rundade hörn och är oftast svarta, enligt Energimyndigheten. Kiselbaserade paneler stod för omkring 98 procent av världsproduktionen 2025, och den monokristallina tekniken TOPCon har blivit dominerande, enligt Fraunhofer ISE.",
+          "Energimyndigheten anger en verkningsgrad på 15–22 procent, ett spann som även omfattar äldre modeller. Enligt Fraunhofer ISE har verkningsgraden hos kommersiella monokristallina paneler stigit från cirka 17 till strax under 25 procent på tio år."
+        ]
+      },
+      {
+        h2: "Monokristallina eller polykristallina solceller?",
+        paragraphs: [
+          "Polykristallina solceller är också av kisel men har rektangulära celler och en oftast blåaktig färg. Verkningsgraden är 15–17 procent, enligt Energimyndigheten, som också skriver att monokristallina paneler kostar mer per modul.",
+          "Valet är i praktiken redan gjort. Polykristallint kisel har i praktiken försvunnit från marknaden, enligt Fraunhofer ISE, så Energimyndighetens jämförelse beskriver delvis äldre teknik."
+        ]
+      },
+      {
+        h2: "Vad är tunnfilmssolceller?",
+        paragraphs: [
+          "Tunnfilmssolceller är tunna och använder lite material. De vanligaste typerna är CdTe, med kadmium och tellur, och CIGS, med koppar, indium, gallium och selen. CdTe innehåller mer av det miljöfarliga ämnet kadmium än CIGS, enligt Energimyndigheten.",
+          "Tunnfilm har jämn färg och kan göras böjbar, men verkningsgraden är 10–16 procent, och en anläggning blir generellt dyrare än med kisel för samma mängd el, skriver Energimyndigheten. Tunnfilm står i dag för 2–3 procent av marknaden, enligt Fraunhofer ISE."
+        ]
+      }
+    ],
+    searchPhrases: [
+      "vilka typer av solceller finns det",
+      "olika typer av solceller",
+      "olika typer av solpaneler",
+      "vad är monokristallina solceller",
+      "monokristallina eller polykristallina solceller",
+      "tunnfilmssolceller"
+    ],
+    sources: [
+      {
+        title: "Det här ingår i en solcellsanläggning (olika typer av solceller)",
+        publisher: "Energimyndigheten",
+        url: "https://www.energimyndigheten.se/effektiv-energianvandning/guider/solelportalen/har-mitt-hus-ratt-forutsattningar/det-har-ingar-i-en-solcellsanlaggning/"
+      },
+      {
+        title: "Photovoltaics Report (1 december 2026)",
+        publisher: "Fraunhofer ISE",
+        url: "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/Photovoltaics-Report.pdf"
+      }
+    ],
+    related: [
+      "vilka-solpaneler-ar-bast",
+      "vad-ar-solceller-gjorda-av",
+      "hur-fungerar-solceller",
+      "integrerade-solceller"
+    ],
+    updatedAt: "2026-12-14"
   },
   {
     slug: "solceller-pa-platt-tak",
@@ -3174,6 +3325,73 @@ export const QUESTIONS: SolarQuestion[] = [
     updatedAt: "2026-10-05"
   },
   {
+    slug: "hur-paverkar-solenergi-samhallet",
+    category: "elnat-forsaljning-och-skatt",
+    question: "Hur påverkar solenergi samhället?",
+    description:
+      "Solkraft gav 4,4 TWh 2025, knappt 3 % av Sveriges el. Den pressar elpriset mitt på sommardagar men bidrar inte när elbehovet är störst en vintermorgon.",
+    shortAnswer:
+      "Solenergi ger mer fossilfri el och låter hundratusentals hushåll och företag producera egen el, men solkraften stod 2025 för knappt 3 procent av Sveriges elproduktion. Den sänker elpriset mitt på sommardagarna men bidrar inte när elbehovet är störst en mörk vintermorgon.",
+    body: [
+      {
+        h2: "Hur mycket solkraft finns i Sverige?",
+        paragraphs: [
+          "Vid slutet av 2025 fanns cirka 314 600 nätanslutna solcellsanläggningar med en installerad effekt på sammanlagt 5 541 MW, enligt Energimyndigheten. De kan producera ungefär lika mycket el per år som Hallands län använder. Utbyggnaden har bromsat in: 21 600 anläggningar tillkom under 2025, och Energimyndigheten pekar på det ekonomiska läget och ändrat stöd till småskaliga producenter.",
+          "Solkraften gav 4 430 GWh, alltså 4,4 TWh, under 2025 enligt SCB. Det är knappt 3 procent av de 167 TWh el som producerades i Sverige. Cirka 1,4 TWh av solelen beräknas ha använts direkt av dem som producerade den. År 2015 var solkraften 97 GWh.",
+        ],
+      },
+      {
+        h2: "Hur påverkar solkraften elpriset?",
+        paragraphs: [
+          "Solkraft producerar mest mitt på dagen under sommarhalvåret, och just de timmarna pressar den priset. I en analys av elområde 4 räknar Energiforsk med att två gigawatt solkraft sänkte priset mitt på sommardagarna 2024 med 5,1 öre/kWh, drygt en fjärdedel av prisnivån, men årsmedelpriset bara med 0,7–1,0 öre/kWh under 2024 och 2025. Eftersom solkraften sänker priset när den själv producerar får den 54–60 procent av årsmedelpriset.",
+          "Ibland blir elpriset till och med negativt. Under 2025 var det negativt i 345 timmar i elområde 3 och 374 timmar i elområde 4, enligt Energiföretagen.",
+        ],
+      },
+      {
+        h2: "Hjälper solkraften när elen behövs som mest?",
+        paragraphs: [
+          "Inte på vintern. Svenska kraftnät räknar med att solkraften har 0 procent tillgänglighet vid vinterns topplasttimme, eftersom det då i regel är mörkt. Effekten måste komma från andra kraftslag, och Svenska kraftnät pekar på behov av till exempel en strategisk reserv eller mer flexibel elanvändning. Hemma kan ett batteri lagra solel från dagen och använda den på kvällen, enligt Energimyndigheten.",
+        ],
+      },
+    ],
+    searchPhrases: ["hur påverkar solenergi samhället", "solkraft i sverige", "installerad solkraft i sverige"],
+    sources: [
+      {
+        title: "Allt färre installerar solceller – rättelse (2026)",
+        publisher: "Energimyndigheten",
+        url: "https://www.energimyndigheten.se/nyhetsarkiv/2026/allt-farre-installerar-solceller---rattelse/",
+      },
+      {
+        title: "Tillförsel och användning av el 2001–2025 (GWh)",
+        publisher: "SCB",
+        url: "https://www.scb.se/hitta-statistik/statistik-efter-amne/energi/tillforsel-och-anvandning-av-energi/arlig-energistatistik-el-gas-och-fjarrvarme/pong/tabell-och-diagram/tillforsel-och-anvandning-av-el-20012025-gwh",
+      },
+      {
+        title: "Elprispåverkan av ökat utbud av vindkraft i Skåne/SE4 (rapport 2026:1213)",
+        publisher: "Energiforsk",
+        url: "https://energiforsk.se/media/zcsnovul/elprispa-verkan-av-o-kat-utbud-av-vindkraft-i-ska-ne-se4.pdf",
+      },
+      {
+        title: "7 fakta om elåret 2025",
+        publisher: "Energiföretagen Sverige (tidningen Energi)",
+        url: "https://www.energi.se/artiklar/2026/januari-2026/7-fakta-om-elaret-2025/",
+      },
+      {
+        title: "Kraftbalansen på den svenska elmarknaden, rapport 2025",
+        publisher: "Svenska kraftnät",
+        url: "https://www.svk.se/49bb53/siteassets/om-oss/rapporter/2025/kraftbalansen-pa-den-svenska-elmarknaden-rapport-2025.pdf",
+      },
+      {
+        title: "Bättre ekonomi med rätt anläggningsstorlek",
+        publisher: "Energimyndigheten (Solelportalen)",
+        url: "https://www.energimyndigheten.se/effektiv-energianvandning/guider/solelportalen/hur-stor-anlaggning-passar-mig/battre-ekonomi-med-ratt-anlaggningsstorlek",
+      },
+    ],
+    related: ["solceller-vid-minuspris", "solceller-och-miljon", "hur-mycket-el-producerar-solceller", "salja-el-fran-solceller"],
+    concepts: ["sjalvforbrukning"],
+    updatedAt: "2026-12-07",
+  },
+  {
     slug: "salja-el-fran-solceller",
     category: "elnat-forsaljning-och-skatt",
     question: "Kan man sälja el från solceller?",
@@ -3322,6 +3540,7 @@ export const QUESTIONS: SolarQuestion[] = [
       }
     ],
     related: [
+      "hur-paverkar-solenergi-samhallet",
       "ersattning-for-sald-solel",
       "stanga-av-solceller",
       "solceller-utan-batteri",
@@ -4031,7 +4250,7 @@ export const QUESTIONS: SolarQuestion[] = [
     category: "drift-sakerhet-och-livslangd",
     question: "Hur länge håller solceller?",
     description: "Solpaneler håller minst 25–30 år och tappar bara lite effekt per år. Växelriktaren håller kortare tid och kan behöva bytas under panelernas livstid.",
-    shortAnswer: "Den tekniska livslängden för solceller är oftast minst 25–30 år enligt Energimyndigheten, och panelerna tappar bara lite effekt per år. Växelriktaren håller kortare tid, så räkna med att den kan behöva bytas någon gång under panelernas livstid.",
+    shortAnswer: "Solceller håller lång tid: den tekniska livslängden är oftast minst 25–30 år enligt Energimyndigheten, och panelerna tappar bara lite effekt per år. Växelriktaren håller kortare tid, så räkna med att den kan behöva bytas någon gång under panelernas livstid.",
     body: [
       {
         h2: "Garantitid och åldrande",
@@ -4055,6 +4274,7 @@ export const QUESTIONS: SolarQuestion[] = [
       "hur länge håller en solcellsanläggning",
       "vad är livslängden på solpaneler",
       "solceller livslängd",
+      "hur lång tid håller solpaneler",
       "solpaneler livslängd",
       "hur länge håller solceller på tak",
       "solceller teknisk livslängd",
@@ -4103,7 +4323,7 @@ export const QUESTIONS: SolarQuestion[] = [
         label: "Guide: Återbetalningstid för solceller"
       }
     ],
-    updatedAt: "2026-10-03"
+    updatedAt: "2026-12-07"
   },
   {
     slug: "rengora-solpaneler",
@@ -4235,6 +4455,7 @@ export const QUESTIONS: SolarQuestion[] = [
       }
     ],
     related: [
+      "hur-paverkar-solenergi-samhallet",
       "atervinning-av-solceller",
       "hur-lange-haller-solceller",
       "vad-ar-solceller-gjorda-av",
