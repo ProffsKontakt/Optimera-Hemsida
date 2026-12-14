@@ -1396,7 +1396,7 @@ export const QUESTIONS: SolarQuestion[] = [
         h2: "Per år, per dag och per kvadratmeter",
         paragraphs: [
           "Varje kWp, alltså 1 000 W panel, ger 800–1 100 kWh per år i ett bra läge i Sverige, enligt Energimyndigheten. För solceller med dagens verkningsgrad motsvarar det ungefär 180–250 kWh per kvadratmeter panel och år.",
-          "Exempel: en panel på 450 W i Stockholm, takmonterad mot söder med 30 graders lutning och utan skugga, ger enligt PVGIS cirka 420 kWh per år. En genomsnittlig junidag blir det runt 2 kWh och en decemberdag drygt 0,1 kWh."
+          "Exempel: en panel på 450 W i Stockholm, takmonterad mot söder med 30 graders lutning och utan skugga, ger enligt PVGIS cirka 420 kWh per år. En genomsnittlig junidag blir det runt 2 kWh och en decemberdag cirka 0,15 kWh."
         ]
       }
     ],
@@ -1413,12 +1413,12 @@ export const QUESTIONS: SolarQuestion[] = [
     ],
     sources: [
       {
-        title: "Aktuelle Fakten zur Photovoltaik in Deutschland (version 20.8.2026)",
+        title: "Aktuelle Fakten zur Photovoltaik in Deutschland (version 9.12.2026)",
         publisher: "Fraunhofer ISE",
         url: "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/aktuelle-fakten-zur-photovoltaik-in-deutschland.pdf"
       },
       {
-        title: "Photovoltaics Report (14 juli 2026)",
+        title: "Photovoltaics Report (1 december 2026)",
         publisher: "Fraunhofer ISE",
         url: "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/Photovoltaics-Report.pdf"
       },
@@ -1454,7 +1454,7 @@ export const QUESTIONS: SolarQuestion[] = [
         label: "Räkna på ditt hus i kalkylatorn"
       }
     ],
-    updatedAt: "2026-10-03"
+    updatedAt: "2026-12-14"
   },
   {
     slug: "vad-ar-solceller-gjorda-av",
@@ -1479,9 +1479,9 @@ export const QUESTIONS: SolarQuestion[] = [
       {
         h2: "Trender, vikt och återvinning",
         paragraphs: [
-          "Andelen glas väntas öka, bland annat för att kiselskivorna blir tunnare; i dag är de cirka 0,14 millimeter. Kiselbaserad teknik stod för omkring 98 procent av världsproduktionen 2025. Tunnfilmspaneler av till exempel kadmiumtellurid eller CIGS finns men är ovanliga.",
+          "Andelen glas väntas öka till omkring 80 procent till 2030, enligt IRENA, bland annat för att kiselskivorna blir tunnare. I dag är de cirka 0,14 millimeter. Kiselbaserad teknik stod för omkring 98 procent av världsproduktionen 2025. Tunnfilmspaneler av till exempel kadmiumtellurid eller CIGS finns men är ovanliga.",
           "Ett solcellssystem monterat längs ett lutande tak väger cirka 12–15 kg per kvadratmeter inklusive montage, enligt Energimyndigheten. För en panel på runt 2 kvadratmeter blir det i storleksordningen 25 kg med montage. Villatak är byggda för 150–350 kg snö per kvadratmeter, så vikten är sällan ett problem.",
-          "Panelerna innehåller små mängder bly, främst i lödningarna, och ska lämnas till återvinning, inte slängas bland hushållssoporna."
+          "Panelerna innehåller små mängder metaller som tenn och bly. Inom EU räknas solpaneler som elavfall och ska lämnas till återvinning, inte slängas bland hushållssoporna."
         ]
       }
     ],
@@ -1499,7 +1499,7 @@ export const QUESTIONS: SolarQuestion[] = [
         url: "https://iea-pvps.org/wp-content/uploads/2020/01/IRENA_IEAPVPS_End-of-Life_Solar_PV_Panels_2016.pdf"
       },
       {
-        title: "Photovoltaics Report (14 juli 2026)",
+        title: "Photovoltaics Report (1 december 2026)",
         publisher: "Fraunhofer ISE",
         url: "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/Photovoltaics-Report.pdf"
       },
@@ -1514,7 +1514,7 @@ export const QUESTIONS: SolarQuestion[] = [
         url: "https://www.energimyndigheten.se/effektiv-energianvandning/guider/solelportalen/har-mitt-hus-ratt-forutsattningar/det-har-ingar-i-en-solcellsanlaggning/"
       },
       {
-        title: "Aktuelle Fakten zur Photovoltaik in Deutschland (version 20.8.2026)",
+        title: "Aktuelle Fakten zur Photovoltaik in Deutschland (version 9.12.2026)",
         publisher: "Fraunhofer ISE",
         url: "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/aktuelle-fakten-zur-photovoltaik-in-deutschland.pdf"
       }
@@ -1526,7 +1526,7 @@ export const QUESTIONS: SolarQuestion[] = [
       "vilka-solpaneler-ar-bast",
       "hur-fungerar-solceller"
     ],
-    updatedAt: "2026-10-03"
+    updatedAt: "2026-12-14"
   },
   {
     slug: "vad-ar-kwp",
@@ -1545,8 +1545,8 @@ export const QUESTIONS: SolarQuestion[] = [
       {
         h2: "Därför når anläggningen sällan sin toppeffekt",
         paragraphs: [
-          "Testvillkoren motsvarar ungefär middagssol en klar dag med panelen riktad rakt mot solen. I verkligheten är ljuset oftast svagare och panelerna varmare än 25 grader, så effekten ligger för det mesta under 70 procent av märkeffekten. I PVGIS beräkning för ett tak i Stockholm, mot söder med 30 graders lutning, är den högsta effekten under en hel timme drygt 0,8 kW per kWp.",
-          "Växelriktaren anges i kW och är ofta något mindre än panelernas kWp, eftersom panelerna så sällan når full effekt."
+          "Testvillkoren motsvarar ungefär middagssol en klar dag med panelen riktad rakt mot solen. I verkligheten är ljuset oftast svagare och panelerna varmare än 25 grader. I PVGIS beräkning för ett tak i Stockholm, mot söder med 30 graders lutning, ligger effekten under 70 procent av märkeffekten under 97 procent av de timmar då panelerna producerar. Den högsta effekten under en hel timme åren 2005–2023 är drygt 0,8 kW per kWp.",
+          "Växelriktaren anges i kW och är ofta något mindre än panelernas kWp, eftersom panelerna så sällan når full effekt. I Tyskland är panelernas effekt i snitt knappt 10 procent högre än växelriktarens, enligt Fraunhofer ISE."
         ]
       }
     ],
@@ -1562,7 +1562,7 @@ export const QUESTIONS: SolarQuestion[] = [
         url: "https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/getting-started-pvgis/pvgis-data-sources-calculation-methods_en"
       },
       {
-        title: "Aktuelle Fakten zur Photovoltaik in Deutschland (version 20.8.2026)",
+        title: "Aktuelle Fakten zur Photovoltaik in Deutschland (version 9.12.2026)",
         publisher: "Fraunhofer ISE",
         url: "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/aktuelle-fakten-zur-photovoltaik-in-deutschland.pdf"
       },
@@ -1598,7 +1598,7 @@ export const QUESTIONS: SolarQuestion[] = [
         label: "Guide: solceller – pris 2026 i Stockholm"
       }
     ],
-    updatedAt: "2026-10-03"
+    updatedAt: "2026-12-14"
   },
   {
     slug: "solceller-nar-det-ar-molnigt",
