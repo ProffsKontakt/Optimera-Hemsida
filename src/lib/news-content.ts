@@ -137,7 +137,7 @@ const CONTENT: Record<string, NewsContent> = {
     tldr: [
       "Bohlin är jurist och var minister för civilt försvar från 2022. I samma departement blev Emma Ytterell (C) miljö- och klimatminister och Elisabeth Thand Ringqvist (C) näringsminister.",
       "Regeringsförklaringen: kärnkraftsutbyggnaden fortsätter, havsbaserad vindkraft ses som ett viktigt kraftslag och alla fossilfria kraftslag ska få bättre förutsättningar.",
-      "Budgeten för 2027, med cirka 2 miljarder kronor till elstöd, har majoritet och röstas i riksdagen den 9 december. Hur stödet ska se ut, och om det blir mer, är inte beslutat.",
+      "Riksdagen sa ja till budgeten för 2027, med cirka 2 miljarder kronor till elstöd, den 9 december. Hur stödet ska se ut, och om det blir mer, är inte beslutat.",
     ],
     sections: [
       {
@@ -173,7 +173,7 @@ const CONTENT: Record<string, NewsContent> = {
       {
         h2: "Vad är beslutat om elstöd – och vad är öppet?",
         body: [
-          "Cirka två miljarder kronor till elstöd ingår i budgeten för 2027, som regeringen har säkrat majoritet för, enligt TT. Pengarna ska täcka upp för höga elpriser i vinter. Riksdagen röstar om budgetens ramar onsdagen den 9 december. Hur stödet ska räknas och vem som får det är inte beslutat. Det gick vi igenom den 6 december.",
+          "Cirka två miljarder kronor till elstöd ingår i budgeten för 2027, enligt TT, och pengarna ska täcka upp för höga elpriser i vinter. Riksdagen sa ja till budgetens ramar onsdagen den 9 december. Hur stödet ska räknas och vem som får det är inte beslutat. Det gick vi igenom den 6 december.",
           "Det nuvarande högkostnadsskyddet gäller till och med december. Hushållen får stöd för den del av månadens snittpris som ligger över 1,50 kronor per kilowattimme, för 90 procent av förbrukningen. Med snittet hittills i december skulle det bli stöd i elområde 3 och 4, men det är hela månadens snitt som avgör.",
           "Oppositionen vill gå längre. Socialdemokraterna vill att Svenska kraftnät ”utan dröjsmål” ska återföra flaskhalsintäkter till hushåll och företag och att riksdagen beslutar om det i december. Vid årsskiftet 2025/2026 hade Svenska kraftnät drygt 85 miljarder kronor i flaskhalsintäkter, enligt Energiföretagen.",
         ],
@@ -223,16 +223,16 @@ const CONTENT: Record<string, NewsContent> = {
         body: [
           "Fredagen den 4 december enades M, KD, L och SD om att ställa sig bakom övergångsbudgeten, med tillägg på omkring tre miljarder kronor. Cirka två miljarder av dem är ett elstöd till hushållen och 700 miljoner kronor går till billigare jordbruksdiesel. Enligt SD:s ekonomisk-politiska talesperson Henrik Vinge ingår också några mindre poster av mer teknisk karaktär. Centerpartiet var inte med när uppgörelsen togs fram.",
           "Dagen efter, lördagen den 5 december, meddelade finansminister Elisabeth Svantesson (M) att regeringspartierna är överens om en budget. ”De fyra samarbetspartiernas budget innehåller bland annat ett elstöd till hushåll som är pressade av höga elpriser, och vi stöttar det svenska jordbruket med sänkt skatt på jordbruksdiesel”, skrev hon i ett uttalande till TV4 Nyheterna. Regeringen med M, KD, L och C hade tillträtt dagen innan.",
-          "Om regeringens budget är exakt densamma som uppgörelsen med SD är inte helt klarlagt. SD:s presschef Oskar Cavalli-Björkman sa till DN att elstöd och jordbruksdiesel fanns med i det SD kom överens om med M, KD och L på fredagen, ”så att det är möjligt att det är samma. Men jag vet inte”.",
+          "Riksdagens beslut den 9 december visar att båda tilläggen kom med. Ramen för utgiftsområde 21 Energi blev 2 000 miljoner kronor högre än i övergångsbudgeten, och nedsättningen av skatten på jordbruksdiesel förlängs och utökas under 2027.",
           "När vi skrev om elstödet den 21 november fanns inga pengar för 2027. Övergångsbudgeten förlängde inte högkostnadsskyddet, och på regeringens sida om skyddet står det fortfarande att ett beslut för 2027 saknas. Det är tillägget i uppgörelsen som öppnar för ett nytt stöd.",
         ],
       },
       {
-        h2: "När röstar riksdagen om budgeten?",
+        h2: "När röstar riksdagen om budgeten? Beslutet kom den 9 december",
         body: [
-          "Onsdagen den 9 december. Då är finansutskottets betänkande om budgetens ramar för 2027 planerat att behandlas i kammaren, enligt riksdagens planering. Elstödet ligger i utgiftsområde 21 Energi, på anslaget för energistöd, som M, KD och L i sin budgetmotion vill öka med 2 000 miljoner kronor för 2027.",
-          "Uppgörelsen är inte antagen förrän riksdagen har röstat. S, MP och V har tillsammans fler mandat än regeringen, enligt TT. Om SD varken hade röstat på M, KD och L:s budget eller på övergångsbudgeten hade de rödgröna därför kunnat få igenom sitt eget budgetförslag.",
-          "Ett ja i riksdagen betyder att pengarna finns, inte att stödet är klart. Tidigare elstöd har regeringen reglerat i förordningar, till exempel förordningen (2026:502) om elstöd för januari–februari 2026, och några regler för ett stöd 2027 finns inte ännu. SD vill dessutom förhandla om en större budget i början av nästa år, enligt Henrik Vinge.",
+          "Riksdagen röstade onsdagen den 9 december och sa ja till finansutskottets förslag om budgetens ramar för 2027. Elstödet ligger i utgiftsområde 21 Energi, på anslaget för energistöd, och ramen för området blev 2 000 miljoner kronor högre än i regeringens övergångsbudget. M, KD och L motiverade ökningen i sin budgetmotion med ett förlängt elstöd under första halvåret 2027.",
+          "S, MP och V har tillsammans fler mandat än regeringen, enligt TT, så budgeten behövde SD:s stöd för att gå igenom. Det stödet kom med uppgörelsen den 4 december.",
+          "Riksdagens ja betyder att pengarna finns i budgeten, inte att stödet är klart. I nästa steg beslutar riksdagen om anslagen inom varje utgiftsområde. Tidigare elstöd har regeringen reglerat i förordningar, till exempel förordningen (2026:502) om elstöd för januari–februari 2026, och några regler för ett stöd 2027 finns inte ännu. SD vill dessutom förhandla om en större budget i början av nästa år, enligt Henrik Vinge.",
         ],
       },
       {
@@ -260,7 +260,7 @@ const CONTENT: Record<string, NewsContent> = {
           "Det blir svårt efter EU:s besked. Onsdagen den 2 december enades Europaparlamentet och rådet om den sista delen av EU:s nätpaket. Flaskhalsinkomster som uppstår mellan elområden inom ett land undantas från kravet att användas till gränsöverskridande elnätsprojekt, så Sverige får behålla dem. Men förslaget om att få använda flaskhalsinkomster till att kompensera elkunder för höga elpriser kom inte med.",
           "Därför finns EU:s begränsningar kvar, och det är svårt att betala elstöd direkt med flaskhalspengarna. Svenska kraftnät bedömer enligt Företagarna att det finns en öppning i dagens regelverk för återbetalningar till elanvändare som drabbas hårt av höga elpriser, men hur en sådan återföring skulle gå till är inte klarlagt. Det var den frågan vi skrev om den 18 november.",
           "M, KD och L:s två miljarder är tänkta att användas om återföringen av kapacitetsavgifter dröjer. SD vill att regeringen ber EU-kommissionen om att få använda flaskhalsintäkter till elstödet, och lyckas det ska de två miljarderna i stället gå till att sänka elskatten 2027.",
-          "M, KD och L föreslog i sin budgetmotion också att den årliga indexeringen av elskatten slopas, så att dagens 36,0 öre per kilowattimme fortsätter gälla. Det finns inte med bland de tillägg som har redovisats i uppgörelsen.",
+          "M, KD och L föreslog i sin budgetmotion också att den årliga indexeringen av elskatten slopas, så att dagens 36,0 öre per kilowattimme fortsätter gälla. Det kom inte med i budgeten som riksdagen sa ja till, så elskatten räknas upp som vanligt vid årsskiftet. Det skrev vi om den 12 december.",
         ],
       },
       {
@@ -270,8 +270,7 @@ const CONTENT: Record<string, NewsContent> = {
           "När priset är högt skiljer det mycket mellan dygnets timmar. Den 4 december kostade elen på elbörsen i elområde 4 mellan 2,88 och 8,38 kronor per kilowattimme utan moms, beroende på kvart, enligt Nord Pool. Med ett elavtal där priset följer timmen eller kvarten lönar det sig att flytta förbrukning, som varmvatten och elbilsladdning, till de billigare timmarna. Ett batteri kan göra samma sak automatiskt.",
         ],
         bullets: [
-          "Elstöd 2027: cirka 2 miljarder kronor i budgetuppgörelsen. Regler och belopp är inte beslutade.",
-          "Riksdagen röstar om budgetens ramar onsdagen den 9 december.",
+          "Elstöd 2027: cirka 2 miljarder kronor i budgeten, som riksdagen sa ja till den 9 december. Regler och belopp är inte beslutade.",
           "November 2026: 35 öre per kWh i stöd i elområde 3 och 1,14 kr i elområde 4, för 90 procent av förbrukningen.",
           "December 2026: stöd om månadens snittpris går över 1,50 kr per kWh. Hittills 1,93 kr i elområde 3 och 3,04 kr i elområde 4.",
           "Utbetalning: oktober–december samlat under vårvintern 2027, via Försäkringskassan.",
@@ -293,11 +292,11 @@ const CONTENT: Record<string, NewsContent> = {
       },
       {
         q: "När röstar riksdagen om budgeten?",
-        a: "Onsdagen den 9 december är riksdagens beslut om budgetens ramar för 2027 planerat. Elstödet i budgetuppgörelsen är inte antaget förrän riksdagen har röstat.",
+        a: "Riksdagen röstade onsdagen den 9 december och sa ja till budgetens ramar för 2027. Ramen för energiområdet blev 2 000 miljoner kronor högre än i övergångsbudgeten, men reglerna för ett elstöd 2027 är ännu inte beslutade.",
       },
       {
         q: "Finns det elstöd i övergångsbudget för 2027?",
-        a: "Nej. Övergångsbudgeten förlängde inte högkostnadsskyddet efter 2026. Elstödet på cirka 2 miljarder kronor är ett tillägg som M, KD, L och SD enades om den 4 december. Dagen efter sa finansministern att även regeringens budget innehåller ett elstöd.",
+        a: "Nej. Övergångsbudgeten förlängde inte högkostnadsskyddet efter 2026. Elstödet på cirka 2 miljarder kronor är ett tillägg som M, KD, L och SD enades om den 4 december, och det kom med när riksdagen sa ja till budgetens ramar den 9 december.",
       },
     ],
   },

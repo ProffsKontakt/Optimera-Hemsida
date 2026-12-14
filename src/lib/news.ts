@@ -169,7 +169,7 @@ export const NEWS: NewsArticle[] = [
       "Vem är energiminister i Sverige? Sedan den 4 december är det Carl-Oskar Bohlin (M), som tog över efter Ebba Busch (KD) när den nya regeringen tillträdde. Hans första besked är att vintern blir svår och att elkonsumenterna behöver stöd på kort sikt. Här är vad regeringens energipolitik innebär enligt regeringsförklaringen, vad som redan är beslutat om elstöd och vad som fortfarande är öppet.",
     category: "Energipolitik",
     publishedAt: "2026-12-09",
-    updatedAt: "2026-12-09",
+    updatedAt: "2026-12-14",
     readTimeMin: 5,
     image: {
       src: "/news/vem-ar-energiminister-carl-oskar-bohlin-svar-vinter-elpriser-grafik.jpg",
@@ -224,7 +224,7 @@ export const NEWS: NewsArticle[] = [
         url: "https://www.nyteknik.se/energi/s-kraever-ytterligare-miljarder-i-elstoed-boer-ske-utan-droejsmal/4520782",
       },
       {
-        title: "Statens budget 2027 – Rambeslutet (betänkande 2026/27:FiU1, planerad behandling i kammaren 9 december)",
+        title: "Statens budget 2027 – Rambeslutet (betänkande 2026/27:FiU1, beslut 9 december 2026)",
         publisher: "Sveriges riksdag",
         url: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/statens-budget-2027-rambeslutet_he01fiu1/",
       },
@@ -244,16 +244,16 @@ export const NEWS: NewsArticle[] = [
     slug: "nytt-elstod-2027-budgeten-2-miljarder-riksdagen-9-december",
     status: "published",
     title:
-      "Nytt elstöd 2027: 2 miljarder i budgetuppgörelsen – hur mycket blir det, och när röstar riksdagen?",
+      "Nytt elstöd 2027: riksdagen sa ja till budgeten med 2 miljarder – men hur mycket blir det?",
     excerpt:
-      "Blir det ett nytt elstöd 2027? Pengarna finns i budgetuppgörelsen: cirka 2 miljarder kronor till elstöd, som tillägg till övergångsbudgeten. Riksdagen röstar om budgeten onsdagen den 9 december. Hur stödet ska räknas och hur mycket varje hushåll får är däremot inte bestämt. Här är vad partierna föreslår, vad som gäller för november och december och vad EU:s besked om flaskhalspengarna betyder.",
+      "Blir det ett nytt elstöd 2027? Pengarna finns i budgeten: cirka 2 miljarder kronor till elstöd, som tillägg till övergångsbudgeten, och riksdagen sa ja till budgetens ramar onsdagen den 9 december. Hur stödet ska räknas och hur mycket varje hushåll får är däremot inte bestämt. Här är vad partierna föreslår, vad som gäller för november och december och vad EU:s besked om flaskhalspengarna betyder.",
     category: "Stöd & avdrag",
     publishedAt: "2026-12-06",
-    updatedAt: "2026-12-06",
+    updatedAt: "2026-12-14",
     readTimeMin: 6,
     image: {
       src: "/news/nytt-elstod-2027-budgeten-2-miljarder-riksdagen-9-december-grafik.jpg",
-      alt: "Grafik med stapeldiagram över spotpriset i elområde 3 och 4 mot gränsen 1,50 kronor per kWh: 0,82 och 1,57 kronor i oktober, 1,85 och 2,64 i november och 1,93 och 3,04 under 1–6 december 2026. Nyckeltal: 2 miljarder kronor till elstöd 2027 i budgetuppgörelsen, riksdagen röstar om budgetens ramar 9 december och stödet för november blir 35 öre per kWh i elområde 3 och 1,14 kronor i elområde 4",
+      alt: "Grafik med stapeldiagram över spotpriset i elområde 3 och 4 mot gränsen 1,50 kronor per kWh: 0,82 och 1,57 kronor i oktober, 1,85 och 2,64 i november och 1,93 och 3,04 under 1–6 december 2026. Nyckeltal: 2 miljarder kronor till elstöd 2027 i budgetuppgörelsen, riksdagen sa ja till budgetens ramar 9 december och stödet för november blir 35 öre per kWh i elområde 3 och 1,14 kronor i elområde 4",
       credit: "Grafik: Optimera Energi · Källa: Nord Pool, Regeringen, Sveriges riksdag",
     },
     searchPhrases: [
@@ -293,7 +293,7 @@ export const NEWS: NewsArticle[] = [
         url: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/motion/utgiftsomrade-21-energi_he022799/",
       },
       {
-        title: "Statens budget 2027 – Rambeslutet (betänkande 2026/27:FiU1, planerad behandling i kammaren 9 december)",
+        title: "Statens budget 2027 – Rambeslutet (betänkande 2026/27:FiU1, beslut 9 december 2026)",
         publisher: "Sveriges riksdag",
         url: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/statens-budget-2027-rambeslutet_he01fiu1/",
       },
