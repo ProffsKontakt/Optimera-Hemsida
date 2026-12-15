@@ -81,6 +81,97 @@ export type NewsArticle = {
 
 export const NEWS: NewsArticle[] = [
   {
+    slug: "slopad-indexering-av-elskatten-bohlin-inget-datum",
+    status: "published",
+    title:
+      "När slopas indexeringen av elskatten? Bohlin: den ska bort – men inget datum, och 36,2 öre gäller från nyår",
+    excerpt:
+      "Regeringen ska slopa indexeringen av elskatten, sa energiminister Carl-Oskar Bohlin (M) i SVT:s Agenda den 13 december. Men något datum finns inte, och den nya elskatten för 2027 – 36,2 öre per kilowattimme – är redan fastställd. För en villa handlar slopad indexering om 50 kronor nästa år och några hundra kronor om året längre fram. Här är vad som gäller, och när elskatten kan sänkas.",
+    category: "Energipolitik",
+    publishedAt: "2026-12-15",
+    updatedAt: "2026-12-15",
+    readTimeMin: 6,
+    image: {
+      src: "/news/slopad-indexering-av-elskatten-bohlin-inget-datum-grafik.jpg",
+      alt: "Grafik med ett gult trähus en snöig vinterkväll, elstolpar och en tidslinje: den 9 december antog riksdagen budgeten för 2027 utan slopad indexering, den 13 december sa energiministern i SVT:s Agenda att indexeringen ska tas bort, och den 1 januari blir elskatten 36,2 öre per kWh. För ett lagförslag finns inget datum. Nyckeltal: 36,0 öre om indexeringen slopas, 50 kronor mindre per år för en villa med 20 000 kWh och 2,2 öre lägre skatt 2029 enligt Finansdepartementets beräkning",
+      credit:
+        "Grafik: Optimera Energi · Källa: Skatteverket, Finansdepartementet, Sveriges riksdag",
+      creditUrl:
+        "https://regeringen.se/rattsliga-dokument/departementsserien-och-promemorior/2026/03/slopad-indexering-av-energiskatten-pa-el/",
+    },
+    searchPhrases: [
+      "slopad indexering av energiskatten på el",
+      "indexeringen av elskatten",
+      "ny elskatt 2027",
+      "när sänks elskatten",
+      "hur mycket ska elskatten sänkas",
+      "sänkt moms på el",
+      "hur mycket tjänar staten på elskatten",
+      "carl-oskar bohlin intervju svt",
+    ],
+    sources: [
+      {
+        title:
+          "Carl-Oskar Bohlin: ”Vi ska ta bort indexeringen av elskatten” (14 december 2026)",
+        publisher: "Tidningen Energi",
+        url: "https://www.energi.se/artiklar/2026/december-2026/carl-oskar-bohlin-vi-ska-ta-bort-indexeringen-av-elskatten/",
+      },
+      {
+        title:
+          "Energiministerns besked: Indexeringen av elskatt stoppas (TT, 13 december 2026)",
+        publisher: "Ny Teknik",
+        url: "https://www.nyteknik.se/energi/energiministerns-besked-indexeringen-av-elskatt-stoppas/4522247",
+      },
+      {
+        title:
+          "Villaägarna: ”Våra medlemmar är förtvivlade” (14 december 2026)",
+        publisher: "TV4 Nyheterna",
+        url: "https://tv4.se/artikel/2bQHCI9EXefrWx7iPbc4Od/sa-lite-tjaenar-du-pa-bohlins-skattesaenkning",
+      },
+      {
+        title:
+          "Genomför tillfällig sänkning av elskatt och moms – utöver slopad indexering (14 december 2026)",
+        publisher: "Energiföretagen Sverige",
+        url: "https://www.energiforetagen.se/pressrum/nyheter/2026/december/genomfor-tillfallig-sankning-av-elskatt-och-moms--utover-slopad-indexering/",
+      },
+      {
+        title:
+          "Slopad indexering av energiskatten på el (promemoria Fi2026/00776, mars 2026)",
+        publisher: "Regeringen",
+        url: "https://regeringen.se/rattsliga-dokument/departementsserien-och-promemorior/2026/03/slopad-indexering-av-energiskatten-pa-el/",
+      },
+      {
+        title: "Skatt på el – skattesats för 2027 och tidigare år",
+        publisher: "Skatteverket",
+        url: "https://www.skatteverket.se/foretag/skatterochavdrag/punktskatter/energiskatter/skattpael",
+      },
+      {
+        title:
+          "Mikroproduktion av förnybar el privat – bostad (ingen energiskatt på solel under 500 kW)",
+        publisher: "Skatteverket",
+        url: "https://www.skatteverket.se/privat/fastigheterochbostad/inkomsterfranbostad/mikroproduktionavfornybarelprivatbostad.4.12815e4f14a62bc048f41a7.html",
+      },
+      {
+        title:
+          "Statens budget 2027 – Rambeslutet (betänkande 2026/27:FiU1, motioner om elskatten och inkomstberäkning för skatt på elektrisk kraft)",
+        publisher: "Sveriges riksdag",
+        url: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/statens-budget-2027-rambeslutet_he01fiu1/",
+      },
+      {
+        title:
+          "Budgetbråk: SD nobbar M, KD och L:s förslag – vill förhandla om extra ändringsbudget efter nyår",
+        publisher: "TV4 Nyheterna",
+        url: "https://www.tv4.se/artikel/2ZYYqgmRXucC7iRI4iE0i1/budgetbrak-sd-nobbar-m-kd-och-l-s-foerslag",
+      },
+      {
+        title:
+          "Bohlin bjuder in Dadgostar till elpriskris-möte (Anderssons krav på sänkt elskatt, 11 december 2026)",
+        publisher: "TV4 Nyheterna",
+        url: "https://www.tv4.se/artikel/4v1w6CE1Q4krODYM5CT56g/bohlin-bjuder-in-dadgostar-till-elpriskris-moete-tackat-ja",
+      },
+    ],
+  },
+  {
     slug: "sankt-elskatt-2027-elskatten-hojs-36-2-ore",
     status: "published",
     title:
