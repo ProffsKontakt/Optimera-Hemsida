@@ -81,6 +81,88 @@ export type NewsArticle = {
 
 export const NEWS: NewsArticle[] = [
   {
+    slug: "nar-far-man-pengar-tillbaka-pa-elen-elstod-flaskhalsintakter",
+    status: "published",
+    title:
+      "När får man pengar tillbaka på elen? Elstödet betalas ut i vår – för flaskhalspengarna finns inget datum",
+    excerpt:
+      "När får man pengar tillbaka på elen? Elstödet för hösten är beslutat och betalas ut av Försäkringskassan under vårvintern 2027. Statsminister Ulf Kristersson lovar att även flaskhalsintäkterna ska gå tillbaka till hushåll och företag, men för de pengarna finns varken datum eller belopp, och EU-brevet som regeringen stöder sig på har villkor. Här är vad som är beslutat och vad som återstår.",
+    category: "Stöd & avdrag",
+    publishedAt: "2026-12-18",
+    updatedAt: "2026-12-18",
+    readTimeMin: 6,
+    image: {
+      src: "/news/nar-far-man-pengar-tillbaka-pa-elen-elstod-flaskhalsintakter-grafik.jpg",
+      alt: "Grafik med ett blågrått trähus en snöig vinterkväll, en brevlåda med uppfälld flagga, elstolpar och ett stapeldiagram över elstödet per kilowattimme för 90 procent av förbrukningen: 0,07 kronor i elområde 4 för oktober, 0,35 kronor i elområde 3 och 1,14 kronor i elområde 4 för november. Nyckeltal: 1,14 kronor per kWh i elområde 4, utbetalas under vårvintern, 35 öre i elområde 3, 97 miljarder kronor i outnyttjade flaskhalsintäkter i slutet av september och 14 januari, då Svenska kraftnät redovisar hur pengarna kan återföras",
+      credit: "Grafik: Optimera Energi · Källa: Regeringen, Svenska kraftnät",
+      creditUrl:
+        "https://www.regeringen.se/regeringens-politik/energi/fragor-och-svar-om-hogkostnadsskyddet-for-el/",
+    },
+    searchPhrases: [
+      "när får man pengar tillbaka på elen",
+      "vilka får pengar tillbaka på elen",
+      "hur mycket pengar får man tillbaka på elen",
+      "får alla tillbaka pengar på elen",
+      "flaskhalsintäkter eu",
+      "flaskhalsintäkter elstöd",
+      "kristersson elstöd",
+    ],
+    sources: [
+      {
+        title:
+          "Regeringen har beslutat om utbetalningarna av elstödet (17 december 2026)",
+        publisher: "Regeringen",
+        url: "https://www.regeringen.se/pressmeddelanden/2026/12/regeringen-har-beslutat-om-utbetalningarna-av-elstodet/",
+      },
+      {
+        title: "Frågor och svar om elstödet (högkostnadsskyddet)",
+        publisher: "Regeringen",
+        url: "https://www.regeringen.se/regeringens-politik/energi/fragor-och-svar-om-hogkostnadsskyddet-for-el/",
+      },
+      {
+        title:
+          "Brevet från danska EU-kommissionären som regeringen lutar sig emot (17 december 2026)",
+        publisher: "SVT Nyheter",
+        url: "https://www.svt.se/nyheter/inrikes/brevet-fran-danska-eu-kommissionaren-som-regeringen-lutar-sig-emot",
+      },
+      {
+        title:
+          "Sågar regeringen – trots löfte om ersättning: ”Kan inte vänta” (16 december 2026)",
+        publisher: "TV4 Nyheterna",
+        url: "https://www.tv4.se/artikel/5w0GOszmsFynPHPeUeWmMx/sagar-regeringen-trots-loefte-om-ersaettning-kan-inte-vaenta",
+      },
+      {
+        title:
+          "Bohlins svar efter elilskan: ”Kan inte ge dig ett exakt datum” (15 december 2026)",
+        publisher: "TV4 Nyheterna",
+        url: "https://www.tv4.se/artikel/3n4eVB1RzWkjOxnUpPbRJO/bohlins-svar-efter-eliskan-kan-inte-ge-dig-ett-exakt-datum",
+      },
+      {
+        title: "Kristersson öppnar för sänkt elskatt (16 december 2026)",
+        publisher: "Placera",
+        url: "https://www.placera.se/nyheter/kristersson-oppnar-for-sankt-elskatt-2026-12-16",
+      },
+      {
+        title:
+          "Energiminister Bohlin tar flaskhalsstriden till EU-kollegorna (TT, 10 december 2026)",
+        publisher: "Europaportalen",
+        url: "https://www.europaportalen.se/2026/12/energiminister-bohlin-tar-flaskhalsstriden-till-eu-kollegorna",
+      },
+      {
+        title:
+          "Lär av det norska elstödet – ge stöd till hushåll med gemensam el (17 december 2026)",
+        publisher: "Fastighetsägarna",
+        url: "https://via.tt.se/pressmeddelande/4695903/lar-av-det-norska-elstodet-ge-stod-till-hushall-med-gemensam-el?publisherId=3235504",
+      },
+      {
+        title:
+          "Mikroproduktion av förnybar el privat – bostad (ingen energiskatt på solel under 500 kW)",
+        publisher: "Skatteverket",
+        url: "https://www.skatteverket.se/privat/fastigheterochbostad/inkomsterfranbostad/mikroproduktionavfornybarelprivatbostad.4.12815e4f14a62bc048f41a7.html",
+      },
+    ],
+  },
+  {
     slug: "slopad-indexering-av-elskatten-bohlin-inget-datum",
     status: "published",
     title:
