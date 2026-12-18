@@ -38,6 +38,104 @@ export type NewsContent = {
 };
 
 const CONTENT: Record<string, NewsContent> = {
+  "nar-far-man-pengar-tillbaka-pa-elen-elstod-flaskhalsintakter": {
+    tldr: [
+      "Elstödet ersätter den del av månadens snittpris som ligger över 1,50 kr/kWh, för 90 procent av förbrukningen: 7 öre i elområde 4 i oktober, i november 1,14 kr i elområde 4 och 35 öre i elområde 3.",
+      "Svenska kraftnät redovisar den 14 januari hur flaskhalsintäkter kan återföras. Enligt EU-kommissionären kan pengar gå till statsbudgeten först när målen i elmarknadsförordningen är uppnådda.",
+      "Hushåll med gemensam el, uppskattningsvis 800 000, får inget elstöd eftersom det krävs ett eget elnätsavtal. Fastighetsägarna vill att regeringen ändrar det.",
+    ],
+    sections: [
+      {
+        h2: "När får man pengar tillbaka på elen?",
+        body: [
+          "Det handlar om två olika pengar. Elstödet, som regeringen också kallar högkostnadsskyddet, är beslutat. Den 17 december fattade regeringen beslut om förordningen för stödet till hushållen för oktober–december, och Försäkringskassan betalar ut det under vårvintern 2027, samlat för alla tre månaderna. Något exakt datum har regeringen inte angett.",
+          "Flaskhalsintäkterna är en annan sak. Statsminister Ulf Kristersson (M) lovade den 16 december att både hushåll och företag ska kompenseras med dem och sa att regeringen har långt gångna planer på preliminära utbetalningar, enligt TV4 Nyheterna. Svenska kraftnäts återrapport den 14 januari kan enligt Kristersson ligga till grund för omfattande återbetalningar, enligt Placera. Men utbetalningarna kan dröja minst en månad, skriver TV4.",
+          "”Jag kan inte ge dig ett exakt datum, vi arbetar naturligtvis så fort det bara är möjligt”, sa energiminister Carl-Oskar Bohlin (M) i TV4:s Nyhetsmorgon den 15 december.",
+        ],
+      },
+      {
+        h2: "Hur mycket pengar får man tillbaka på elen?",
+        body: [
+          "Elstödet ersätter den del av månadens genomsnittliga elpris som ligger över 1,50 kronor per kilowattimme, för 90 procent av de kilowattimmar hushållet har använt. Momsen ingår inte. I oktober blev snittpriset i elområde 4 cirka 1,57 kronor, och i november cirka 2,64 kronor i elområde 4 och 1,85 kronor i elområde 3, enligt regeringen. Stödet blir därför 7 öre per kilowattimme i elområde 4 för oktober, och för november 1,14 kronor i elområde 4 och 35 öre i elområde 3.",
+          "För december betalas stöd ut bara om månadens snittpris hamnar över 1,50 kronor i något elområde. Det avgörs när månaden är slut.",
+          "Flaskhalspengarna har inget belopp ännu. Bohlin kunde inte säga hur mycket pengar det kan handla om eller hur stor del av elräkningen som kan täckas, enligt TV4 Nyheterna. Så mycket blir elstödet för november, räknat på de kilowattimmar du använde:",
+        ],
+        bullets: [
+          "Per 1 000 kWh: 1 026 kronor i elområde 4 och 315 kronor i elområde 3",
+          "En villa i elområde 4 som använde 2 000 kWh: 2 052 kronor",
+          "Samma villa i elområde 3: 630 kronor",
+        ],
+      },
+      {
+        h2: "Vilka får pengar tillbaka på elen – och får alla det?",
+        body: [
+          "Elstödet går till hushåll som har ett avtal med ett elnätsföretag, enligt regeringen. För oktober betalas det ut i elområde 4 och för november i elområde 3 och 4. Hushåll i elområde 1 och 2 får inget stöd för de månaderna. Har du flera bostäder, till exempel ett fritidshus, får du stöd för båda om de ligger i ett elområde där stöd betalas ut.",
+          "Alla får inte stödet. Den som bor i en hyresrätt eller bostadsrätt där hyresvärden eller föreningen har ett gemensamt elnätsavtal hamnar utanför, eftersom stödet går till hushåll med eget elabonnemang. Det gäller uppskattningsvis 800 000 hushåll, enligt Fastighetsägarna. Organisationen vill att regeringen gör som Norge, där elstödet i januari 2022 utvidgades till hushåll med gemensamt uppmätt el.",
+          "Flaskhalspengarna ska enligt Kristersson gå till både hushåll och företag. Svenska kraftnät ska redovisa hur de kan användas för att kompensera hushåll och företag, främst i de södra elområdena, enligt SVT. Vem som får pengar och hur mycket är inte bestämt.",
+        ],
+      },
+      {
+        h2: "Flaskhalsintäkter och EU: det här står i brevet",
+        body: [
+          "Regeringen stöder sig på ett brev från EU:s energikommissionär Dan Jørgensen till dåvarande energiminister Ebba Busch (KD) och finansminister Elisabeth Svantesson (M). SVT Nyheter publicerade brevet den 17 december. Kommissionären skriver att kommissionen är medveten om Sveriges särskilda situation, med flera elområden och stora flaskhalsintäkter vid de inre gränserna.",
+          "Den mening regeringen lutar sig mot lyder i SVT:s översättning: ”Jag anser att det faller inom Sveriges nationella befogenheter att undersöka möjligheterna att föra över en del av de intäkter som transmissionsnätsoperatören har uppburit till den offentliga budgeten, när de mål som fastställs i elmarknadsförordningen har uppnåtts.”",
+          "Brevet beskriver också reglerna. Hur flaskhalsintäkterna får användas styrs av EU:s elmarknadsförordning, som inte ändras av det nya nätpaketet. Pengarna ska i första hand gå till elnätet, för att minska flaskhalsarna och prisskillnaderna mellan elområdena. Därefter kan de användas för att sänka nätavgifterna, även när intäkterna är större än avgifterna.",
+          "”Jag förutser att vi kommer att bli framgångsrika med detta”, sa Bohlin till TT den 17 december, enligt SVT. Han har också sagt att det ”blir bråk” om EU motsätter sig planerna.",
+          "Energimarknadsinspektionen, Ei, bedömde i en rapport i november att olika typer av elstöd ”med stor sannolikhet” inte ryms i regelverket, enligt TT. Under energikrisen 2022 fick flaskhalsintäkter tillfälligt användas till elstöd, men den möjligheten upphörde vid utgången av 2023. Regeringen och Ei gör alltså olika bedömningar, och hur EU-kommissionen ser på en konkret modell är inte känt.",
+        ],
+      },
+      {
+        h2: "Hur mycket flaskhalsintäkter finns det – och vad händer härnäst?",
+        body: [
+          "I slutet av september fanns 97 miljarder kronor i outnyttjade flaskhalsintäkter, enligt Svenska kraftnät. Myndigheten räknar med att intäkterna blir minst 30 miljarder kronor i år, och under 2020–2025 var de sammanlagt över 170 miljarder kronor, enligt Ei. Pengarna uppstår när elnätet inte räcker till för att föra över all el mellan elområdena och priserna därför skiljer sig.",
+          "Har du tidigare anmält ditt konto till Försäkringskassan behöver du inte göra något för att få elstödet. Annars bör du anmäla kontot när Försäkringskassan meddelar att det går. Stödet betalas ut ändå, men det tar längre tid. Regeringen avser också att ge Energimyndigheten i uppdrag att göra det som behövs för att stödet ska kunna betalas ut.",
+        ],
+        bullets: [
+          "December 2026: stöd betalas ut om månadens snittpris går över 1,50 kronor per kWh i något elområde.",
+          "14 januari 2027: Svenska kraftnät redovisar hur flaskhalsintäkter kan återföras till hushåll och företag.",
+          "Vårvintern 2027: Försäkringskassan betalar ut elstödet för oktober–december.",
+          "Första halvåret 2027: riksdagen har avsatt två miljarder kronor så att regeringen kan aktivera ett fortsatt elstöd.",
+        ],
+      },
+      {
+        h2: "Vad betyder det för din kalkyl?",
+        body: [
+          "Räkna med elstödet för oktober och november, men inte med flaskhalspengarna. Elstödet är beslutat och beloppen per kilowattimme är kända. För flaskhalspengarna finns ännu varken modell, belopp eller datum.",
+          "Stödet räknas per kilowattimme du har använt men täcker bara en del av priset över 1,50 kronor, för 90 procent av förbrukningen och utan moms. I november var snittpriset 2,64 kronor i elområde 4 och stödet 1,14 kronor. Varje kilowattimme du sparar eller flyttar till en billigare timme sänker därför räkningen mer än den minskar stödet.",
+          "Egen solel som du använder själv minskar det du behöver köpa, och har du en solcellsanläggning under 500 kilowatt betalar du ingen energiskatt på den elen, enligt Skatteverket. I december och januari producerar solcellerna lite, så den effekten märks mest från vår till höst. Ett batteri kan däremot flytta köpt el från dyra till billiga timmar redan i vinter.",
+        ],
+        bullets: [
+          "Elstöd november: 1,14 kr/kWh i elområde 4 och 35 öre i elområde 3, för 90 procent av förbrukningen.",
+          "Elstöd oktober: 7 öre/kWh i elområde 4.",
+          "Utbetalning: samlat under vårvintern 2027, via Försäkringskassan.",
+          "Flaskhalspengar: inget belopp eller datum. Svenska kraftnät redovisar 14 januari.",
+          "Gemensam el i hyresrätt eller bostadsrätt: inget elstöd med dagens regler.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "När får man pengar tillbaka på elen?",
+        a: "Elstödet för oktober–december betalas ut av Försäkringskassan under vårvintern 2027, samlat för alla månaderna. Regeringen har inte angett något exakt datum. För pengar från flaskhalsintäkterna finns inget datum. Svenska kraftnät redovisar först den 14 januari hur de kan återföras.",
+      },
+      {
+        q: "Hur mycket pengar får man tillbaka på elen?",
+        a: "Elstödet blir 1,14 kronor per kilowattimme i elområde 4 och 35 öre i elområde 3 för november, och 7 öre i elområde 4 för oktober, för 90 procent av förbrukningen. En villa i elområde 4 som använde 2 000 kilowattimmar i november får 2 052 kronor för den månaden. Hur mycket flaskhalsintäkterna kan ge är inte känt.",
+      },
+      {
+        q: "Vilka får pengar tillbaka på elen?",
+        a: "Elstödet går till hushåll med eget elnätsavtal: i elområde 4 för oktober och i elområde 3 och 4 för november. Flaskhalspengarna ska enligt statsminister Ulf Kristersson gå till både hushåll och företag, främst i södra Sverige, men vem som får vad är inte bestämt.",
+      },
+      {
+        q: "Får alla tillbaka pengar på elen?",
+        a: "Nej. Hushåll i elområde 1 och 2 får inget elstöd för oktober och november. Den som har gemensam el via hyresvärden eller bostadsrättsföreningen omfattas inte heller, eftersom stödet går till hushåll med eget elabonnemang. Det gäller uppskattningsvis 800 000 hushåll, enligt Fastighetsägarna.",
+      },
+      {
+        q: "Får flaskhalsintäkter användas till elstöd?",
+        a: "Det är omstritt. Enligt EU:s elmarknadsförordning ska pengarna i första hand gå till elnätet, och därefter kan de sänka nätavgifterna. EU:s energikommissionär skriver att Sverige kan undersöka att föra över en del till statsbudgeten när målen i förordningen är uppnådda, och regeringen tolkar det som en öppning. Ei bedömde i november att elstöd med stor sannolikhet inte ryms i regelverket.",
+      },
+    ],
+  },
   "slopad-indexering-av-elskatten-bohlin-inget-datum": {
     tldr: [
       "Från den 1 januari gäller 36,2 öre, eller 45,25 öre med moms, tills riksdagen har ändrat lagen om skatt på energi. Med slopad indexering blir det 36,0 öre, samma som i år.",
