@@ -81,7 +81,7 @@ export const FAQ_CATEGORIES: FaqCategory[] = [
     items: [
       {
         q: "Hur mycket tjänar jag på stödtjänster?",
-        a: "Det varierar. Ett hembatteri säljer oftast FCR-D via en aggregator – Svenska kraftnät betalar aggregatorn, inte villaägaren direkt – och ersättningen sätts på en marknad. Den har fallit med över 90 % från toppåren 2022–2023. Mölndal Energi betalade sina kunder i snitt 52 kr per kW och månad 2025 och cirka 33 kr under januari–juni 2026, exklusive moms. Med en 10 kW-växelriktare blir det cirka 4 000–6 200 kr per år, och under de timmar batteriet är sålt kan det inte användas till annat. Det kräver en styrning som kör stödtjänster, till exempel Energy IQ eller Enequi Core. Vi räknar alltid både med och utan stödtjänster.",
+        a: "Det varierar. Ett hembatteri säljer oftast FCR-D via en aggregator – Svenska kraftnät betalar aggregatorn, inte villaägaren direkt – och ersättningen sätts på en marknad. Den har fallit med över 90 % från toppåren 2022–2023. Mölndal Energi betalade sina kunder i snitt 52 kr per kW och månad 2025 och cirka 33 kr under januari–oktober 2026, exklusive moms. Med en 10 kW-växelriktare blir det cirka 4 000–6 200 kr per år, och under de timmar batteriet är sålt kan det inte användas till annat. Det kräver en styrning som kör stödtjänster, till exempel Energy IQ eller Enequi Core. Vi räknar alltid både med och utan stödtjänster.",
       },
       {
         q: "Kan jag ladda batteriet från elnätet när det är billigt?",

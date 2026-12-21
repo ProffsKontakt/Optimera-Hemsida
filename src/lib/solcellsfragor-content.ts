@@ -172,7 +172,8 @@ export const QUESTIONS: SolarQuestion[] = [
       "ersattning-for-sald-solel",
       "skatt-pa-sald-solel",
       "lonar-sig-solceller",
-      "solceller-utan-batteri"
+      "solceller-utan-batteri",
+      "hur-mycket-sparar-man-med-solceller-och-batteri"
     ],
     concepts: [
       "sjalvforbrukning",
@@ -185,6 +186,93 @@ export const QUESTIONS: SolarQuestion[] = [
       }
     ],
     updatedAt: "2026-11-09"
+  },
+  {
+    slug: "hur-mycket-sparar-man-med-solceller-och-batteri",
+    category: "kostnad-och-lonsamhet",
+    question: "Hur mycket sparar man med solceller och batteri?",
+    description: "I ett räkneexempel sparar 7 kWp solceller och ett batteri på 10 kWh cirka 7 900 kr per år, varav batteriet står för runt 2 000 kr genom mer egen solel.",
+    shortAnswer: "I kunskapsbankens räkneexempel sparar 7 kWp solceller i Stockholm cirka 5 900 kronor per år 2026, och ett batteri på 10 kWh lägger till runt 2 000 kronor genom att mer solel används i huset. Tillsammans blir det cirka 7 900 kronor per år.",
+    body: [
+      {
+        h2: "Hur mycket sparar man med solceller och batteri? Räkneexemplet",
+        paragraphs: [
+          "Exemplet gäller en villa i Stockholm med 7 000 kWh solel per år och 35 procents egenanvändning utan batteri, samma antaganden som i kunskapsbankens exempel för solceller. Det räknar med 2026 års energiskatt och Ellevios nätavgift från juni 2026."
+        ],
+        bullets: [
+          "Solcellerna: cirka 3 420 kronor för egenanvänd el och cirka 2 500 kronor för såld el, totalt cirka 5 900 kronor per år.",
+          "Batteriet: lagrar dagens överskott till kvällen och flyttar cirka 1 350 kWh per år från försäljning till egen användning. Varje flyttad kWh är värd cirka 1,55 kronor mer, eftersom du slipper köpa el med energiskatt, nätavgift och moms. Med förlusterna inräknade blir det runt 2 000 kronor per år.",
+          "Egenanvändningen ökar från cirka 35 till drygt 50 procent."
+        ]
+      },
+      {
+        h2: "Är det värt med solceller och batteri – är det lönsamt?",
+        paragraphs: [
+          "Det beror främst på priset efter grönt avdrag och på hur mycket du kan använda batteriet. Batteriet kan också tjäna pengar på spotprisstyrning, lägre effektavgift och stödtjänster, men de delar på samma kapacitet och går inte att lägga ihop rakt av. Stödtjänsterna ger mindre än förr: Mölndal Energi betalade i snitt 52 kronor per kW och månad 2025 och mellan 17 och 59 kronor per kW och månad under januari–oktober 2026, exklusive moms.",
+          "Bedömningarna av återbetalningstiden går isär. Optimera Energis bedömning är ungefär 4–7 år för solceller och batteri tillsammans, medan grossisten Senergia bedömer cirka 7–9 år i ett väl dimensionerat typfall. Skillnaderna beror främst på antagandena om prisskillnader, förbrukning och batteristorlek."
+        ]
+      }
+    ],
+    searchPhrases: [
+      "hur mycket sparar man med solceller och batteri",
+      "är det värt med solceller och batteri",
+      "är solceller med batteri lönsamt"
+    ],
+    sources: [
+      {
+        title: "Skatt på el (skattesats 2026)",
+        publisher: "Skatteverket",
+        url: "https://www.skatteverket.se/foretag/skatterochavdrag/punktskatter/energiskatter/skattpael"
+      },
+      {
+        title: "Säkringsabonnemang – priser från 1 juni 2026",
+        publisher: "Ellevio",
+        url: "https://www.ellevio.se/globalassets/content/priserabonnemang-pdf/2026/sakring/sakringsabonnemang-16-63a_260601.pdf"
+      },
+      {
+        title: "Solelkalkylen",
+        publisher: "Energimyndigheten (Solelportalen)",
+        url: "https://www.energimyndigheten.se/effektiv-energianvandning/guider/solelportalen/vad-kostar-det/solelkalkyl/"
+      },
+      {
+        title: "Koppla batterier till solcellerna",
+        publisher: "Energimyndigheten (Solelportalen)",
+        url: "https://www.energimyndigheten.se/effektiv-energianvandning/guider/solelportalen/hur-stor-anlaggning-passar-mig/batterier-kopplat-till-solceller/"
+      },
+      {
+        title: "Day-ahead prices (dagen före-priser per kvart, bl.a. SE3)",
+        publisher: "Energinet, Energi Data Service",
+        url: "https://www.energidataservice.dk/tso-electricity/DayAheadPrices"
+      },
+      {
+        title: "Vad är stödtjänster – allt du behöver veta (utbetalningar via FlexME)",
+        publisher: "Mölndal Energi",
+        url: "https://www.molndalenergi.se/kunskap/vad-ar-stodtjanster"
+      },
+      {
+        title: "Vad händer med priset på solpaneler och batterier hösten 2026?",
+        publisher: "Senergia",
+        url: "https://senergia.se/teknikblogg/vad-hander-med-priset-pa-solpaneler-och-batterier-hosten-2026/"
+      }
+    ],
+    related: [
+      "hur-mycket-sparar-man-pa-solceller",
+      "vad-kostar-solceller-med-batteri",
+      "aterbetalningstid-solceller",
+      "solceller-utan-batteri"
+    ],
+    concepts: [
+      "sjalvforbrukning",
+      "batteriets-intaktskallor",
+      "spotprisstyrning"
+    ],
+    links: [
+      {
+        href: "/kalkylator",
+        label: "Räkna på ditt hus i kalkylatorn"
+      }
+    ],
+    updatedAt: "2026-12-21"
   },
   {
     slug: "nar-lonar-sig-solceller-inte",
@@ -316,7 +404,8 @@ export const QUESTIONS: SolarQuestion[] = [
       "vad-kostar-solceller",
       "bidrag-for-solceller",
       "solceller-utan-batteri",
-      "aterbetalningstid-solceller"
+      "aterbetalningstid-solceller",
+      "hur-mycket-sparar-man-med-solceller-och-batteri"
     ],
     concepts: [
       "gront-avdrag-for-batteri",
@@ -3411,15 +3500,16 @@ export const QUESTIONS: SolarQuestion[] = [
           "Gången ser oftast ut så här:"
         ],
         bullets: [
-          "Installatören anmäler anläggningen till nätbolaget. Efter färdiganmälan byter nätbolaget vid behov elmätaren, i dag utan kostnad, så att den kan mäta det du matar in.",
-          "Nätbolaget skickar uppgifter om din anläggning, som du anger när du tecknar avtal med elhandlaren.",
+          "Installatören anmäler anläggningen till nätbolaget. Efter färdiganmälan byter nätbolaget vid behov elmätaren så att den kan mäta det du matar in. Med en säkring på högst 63 A är bytet kostnadsfritt, så länge du över året köper mer el än du matar in.",
+          "Hos nätbolaget får du ett inmatningsabonnemang. Sedan kontaktar du ett elhandelsföretag och tecknar avtal om att sälja elen.",
           "Har du ett batteri kan du dessutom sälja flexibilitet, till exempel stödtjänster till Svenska kraftnät, via en så kallad aggregator."
         ]
       },
       {
         h2: "Vad du får betalt",
         paragraphs: [
-          "Sedan den 1 januari 2026 finns ingen skattereduktion för såld el. Du får elhandlarens ersättning, som oftast följer spotpriset, och en mindre ersättning från nätbolaget för så kallad nätnytta – att din el minskar förlusterna i elnätet. Den 1 januari 2027 ersätts ellagen av en ny elmarknadslag, men både elhandlarens skyldighet att ta emot din el och rätten till nätnytta finns kvar i den."
+          "Sedan den 1 januari 2026 finns ingen skattereduktion för såld el. Du får elhandlarens ersättning, som oftast följer spotpriset, och en mindre ersättning från nätbolaget för så kallad nätnytta – att din el minskar förlusterna i elnätet.",
+          "Den 1 januari 2027 ersätts ellagen av en ny elmarknadslag. Både elhandlarens skyldighet att ta emot din el på skäliga villkor och rätten till nätnytta finns kvar i den, och skyldigheten gäller då även el från ett batteri. Samtidigt upphävs ellagens regel om att den som har en säkring på högst 63 A och matar in högst 43,5 kW inte betalar någon avgift för inmatningen. Nätbolaget kan då ta ut en avgift som motsvarar kostnaderna, men för en villa med samma säkring för inmatning och uttag bedömer Ei att kostnadsökningen kan bli begränsad."
         ]
       }
     ],
@@ -3455,6 +3545,21 @@ export const QUESTIONS: SolarQuestion[] = [
         title: "Elmarknadslag (2026:1281)",
         publisher: "Sveriges riksdag",
         url: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/elmarknadslag-20261281_sfs-2026-1281/"
+      },
+      {
+        title: "Frågor och svar om slopad reduktion av nätavgifter för småskaliga produktionsanläggningar",
+        publisher: "Energimarknadsinspektionen",
+        url: "https://ei.se/bransch/tariffer-nattariffer/fragor-och-svar-om-slopad-reduktion-av-natavgifter-for-smaskaliga-produktionsanlaggningar"
+      },
+      {
+        title: "Fördjupning om löpande intäkter",
+        publisher: "Energimyndigheten",
+        url: "https://www.energimyndigheten.se/effektiv-energianvandning/guider/solelportalen/vilka-stod-och-intakter-kan-jag-fa/fordjupning-om-lopande-intakter/"
+      },
+      {
+        title: "Det här ingår i en solcellsanläggning",
+        publisher: "Energimyndigheten",
+        url: "https://www.energimyndigheten.se/effektiv-energianvandning/guider/solelportalen/har-mitt-hus-ratt-forutsattningar/det-har-ingar-i-en-solcellsanlaggning/"
       }
     ],
     related: [
@@ -3474,7 +3579,7 @@ export const QUESTIONS: SolarQuestion[] = [
         label: "Solpaneler från Optimera Energi"
       }
     ],
-    updatedAt: "2026-10-03"
+    updatedAt: "2026-12-21"
   },
   {
     slug: "solceller-vid-minuspris",
@@ -3486,13 +3591,13 @@ export const QUESTIONS: SolarQuestion[] = [
       {
         h2: "Varför blir priset negativt?",
         paragraphs: [
-          "Minuspris uppstår när det finns mer el än vad som går åt och elen inte kan lagras. Det händer oftast på natten, men också soliga eftermiddagar när mycket solel produceras. Under 2025 var priset negativt i 345 timmar i elområde 3 (Stockholm) och i 679 timmar i elområde 2 (Sundsvall)."
+          "Minuspris uppstår när det finns mer el än vad som går åt och elen inte kan lagras. Det händer oftast på natten, men också soliga eftermiddagar när mycket solel produceras. Under 2025 var priset negativt i 345 timmar i elområde 3 (Stockholm), 374 timmar i elområde 4 (Malmö) och 679 timmar i elområde 2 (Sundsvall), enligt Energiföretagen."
         ]
       },
       {
         h2: "Vad det betyder för din ersättning",
         paragraphs: [
-          "I det vanligaste upplägget köper elhandlaren din solel till spotpriset. När spotpriset är negativt betalar du alltså för den el du matar ut. Nätnyttan från nätbolaget, några öre per kWh, betalas fortfarande. Förr behövde priset ned till ungefär minus 65 öre innan det kostade något, tack vare skattereduktionen på 60 öre, men den finns inte för el som matas in från 2026."
+          "I det vanligaste upplägget köper elhandlaren din solel till spotpriset. När spotpriset är negativt betalar du alltså för den el du matar ut. Nätnyttan från nätbolaget, några öre per kWh, betalas fortfarande. Fram till och med 2025 fick du dessutom en skattereduktion på 60 öre per såld kilowattimme, som gjorde att du oftast gick plus även när spotpriset var negativt. Den finns inte för el som matas in från 2026."
         ]
       },
       {
@@ -3537,6 +3642,11 @@ export const QUESTIONS: SolarQuestion[] = [
         title: "Minuspriser på el – så funkar det",
         publisher: "Skellefteå Kraft",
         url: "https://www.skekraft.se/privat/elavtal/aktuellt-pa-elmarknaden/minuspriser-pa-el-sa-funkar-det/"
+      },
+      {
+        title: "Fördjupning om löpande intäkter",
+        publisher: "Energimyndigheten",
+        url: "https://www.energimyndigheten.se/effektiv-energianvandning/guider/solelportalen/vilka-stod-och-intakter-kan-jag-fa/fordjupning-om-lopande-intakter/"
       }
     ],
     related: [
@@ -3557,7 +3667,7 @@ export const QUESTIONS: SolarQuestion[] = [
         label: "Solcellsbatteri: pris, storlek och märken"
       }
     ],
-    updatedAt: "2026-10-03"
+    updatedAt: "2026-12-21"
   },
   {
     slug: "ersattning-for-sald-solel",
@@ -3733,8 +3843,9 @@ export const QUESTIONS: SolarQuestion[] = [
       {
         h2: "Ansluten men utan säljavtal",
         paragraphs: [
-          "När solcellerna producerar mer än huset använder matas överskottet in på nätet. Enligt ellagen ska det elhandelsföretag som levererar din el ta emot den på skäliga villkor, om du inte har avtal med någon annan. Du får alltså betalt även utan eget säljavtal, men det lönar sig att undersöka vilket bolag som ger bäst villkor.",
-          "Oavsett om du säljer eller inte ska installatören göra en föranmälan till nätbolaget innan arbetet börjar och en färdiganmälan innan anläggningen tas i drift."
+          "När solcellerna producerar mer än huset använder matas överskottet in på nätet. Enligt ellagen, och från den 1 januari 2027 enligt den nya elmarknadslagen, ska det elhandelsföretag som levererar din el ta emot den på skäliga villkor, om du inte har avtal med någon annan. Du får alltså betalt även utan eget säljavtal, men det lönar sig att undersöka vilket bolag som ger bäst villkor.",
+          "Oavsett om du säljer eller inte ska installatören göra en föranmälan till nätbolaget innan arbetet börjar och en färdiganmälan innan anläggningen tas i drift.",
+          "Från den 1 januari 2027 kan nätbolaget också ta ut en avgift för inmatningen, eftersom ellagens undantag för små anläggningar med högst 63 A och 43,5 kW upphävs, enligt Ei."
         ]
       },
       {
@@ -3756,6 +3867,16 @@ export const QUESTIONS: SolarQuestion[] = [
         title: "Ellag (1997:857)",
         publisher: "Sveriges riksdag",
         url: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/ellag-1997857_sfs-1997-857/"
+      },
+      {
+        title: "Elmarknadslag (2026:1281)",
+        publisher: "Sveriges riksdag",
+        url: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/elmarknadslag-20261281_sfs-2026-1281/"
+      },
+      {
+        title: "Frågor och svar om slopad reduktion av nätavgifter för småskaliga produktionsanläggningar",
+        publisher: "Energimarknadsinspektionen",
+        url: "https://ei.se/bransch/tariffer-nattariffer/fragor-och-svar-om-slopad-reduktion-av-natavgifter-for-smaskaliga-produktionsanlaggningar"
       },
       {
         title: "Fördjupning om löpande intäkter",
@@ -3795,7 +3916,7 @@ export const QUESTIONS: SolarQuestion[] = [
         label: "Solcellsbatteri: pris, storlek och märken"
       }
     ],
-    updatedAt: "2026-10-03"
+    updatedAt: "2026-12-21"
   },
   {
     slug: "sakring-for-solceller",
