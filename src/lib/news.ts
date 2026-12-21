@@ -81,6 +81,86 @@ export type NewsArticle = {
 
 export const NEWS: NewsArticle[] = [
   {
+    slug: "elpris-januari-2027-terminer-prognos",
+    status: "published",
+    title:
+      "Vad blir elpriset i januari 2027? Terminerna pekar på 1,61 kronor i elområde 4 och 1,32 i elområde 3",
+    excerpt:
+      "Vad blir elpriset i januari 2027? Terminsmarknaden ger en fingervisning: vid stängningen den 18 december motsvarade januarikontrakten cirka 1,61 kronor per kilowattimme i elområde 4 och 1,32 kronor i elområde 3, exklusive moms och skatter. Det är en tredjedel respektive knappt en fjärdedel lägre än snittet hittills i december, men mer än i januari 2026. Här är prognosen för vintern, om elpriset kommer att gå ner under 2027 och vad det kan betyda för elräkningen.",
+    category: "Elpriser",
+    publishedAt: "2026-12-21",
+    updatedAt: "2026-12-21",
+    readTimeMin: 6,
+    image: {
+      src: "/news/elpris-januari-2027-terminer-prognos-grafik.jpg",
+      alt: "Grafik med ett rött trähus en snöig vinterkväll, en spark och en snöskyffel vid trappan, elstolpar och ett stapeldiagram över elpriset i kronor per kilowattimme exklusive moms och skatt: i elområde 3 1,08 kronor i januari 2026, 1,72 kronor 1–21 december 2026 och 1,32 kronor i terminspris för januari 2027, i elområde 4 1,13, 2,39 och 1,61 kronor. Nyckeltal: 1,61 och 1,32 kronor per kWh i januari i elområde 4 och 3 enligt terminen den 18 december, 1,02 kronor för helåret 2027 i elområde 4 och 2 miljarder kronor avsatta för ett möjligt elstöd första halvåret 2027",
+      credit: "Grafik: Optimera Energi · Källa: Euronext, Nord Pool, Riksbanken, Regeringen",
+      creditUrl: "https://live.euronext.com/en/product/commodities-futures/NSBM-DAMS/market-information",
+    },
+    searchPhrases: [
+      "vad blir elpriset i januari 2027",
+      "elpris januari 2027",
+      "prognos elpris januari 2027",
+      "elpris februari 2027",
+      "kommer elpriset gå ner",
+      "elpris prognos 2027",
+      "hur blir elpriset 2027",
+      "vad var elpriset i januari 2026",
+    ],
+    sources: [
+      {
+        title: "Nordic System Price Electricity Base Load Month Future: stängningskurser för januari–mars 2027 (18 december 2026)",
+        publisher: "Euronext",
+        url: "https://live.euronext.com/en/product/commodities-futures/NSBM-DAMS/market-information",
+      },
+      {
+        title: "Nordic EPAD Electricity Base Load Month Future, Malmö (elområde 4): stängningskurser för januari–mars 2027 (18 december 2026)",
+        publisher: "Euronext",
+        url: "https://live.euronext.com/en/product/commodities-futures/MABM-DAMS/market-information",
+      },
+      {
+        title: "Nordic EPAD Electricity Base Load Month Future, Stockholm (elområde 3): stängningskurser för januari–mars 2027 (18 december 2026)",
+        publisher: "Euronext",
+        url: "https://live.euronext.com/en/product/commodities-futures/STBM-DAMS/market-information",
+      },
+      {
+        title: "Nordic System Price Electricity Base Load Year Future: stängningskurs för 2027 (18 december 2026)",
+        publisher: "Euronext",
+        url: "https://live.euronext.com/en/product/commodities-futures/NSBY-DAMS/market-information",
+      },
+      {
+        title: "Nordic EPAD Electricity Base Load Year Future, Malmö (elområde 4): stängningskurs för 2027 (18 december 2026)",
+        publisher: "Euronext",
+        url: "https://live.euronext.com/en/product/commodities-futures/MABY-DAMS/market-information",
+      },
+      {
+        title: "Nordic EPAD Electricity Base Load Year Future, Stockholm (elområde 3): stängningskurs för 2027 (18 december 2026)",
+        publisher: "Euronext",
+        url: "https://live.euronext.com/en/product/commodities-futures/STBY-DAMS/market-information",
+      },
+      {
+        title: "Sök räntor och valutakurser: euro (EUR/SEK) 18 december 2026",
+        publisher: "Sveriges riksbank",
+        url: "https://www.riksbank.se/sv/statistik/rantor-och-valutakurser/sok-rantor-och-valutakurser/",
+      },
+      {
+        title: "Day-ahead-priser per elområde: kvarts-, månads- och årssnitt 2025–2026 (till och med 21 december 2026)",
+        publisher: "Nord Pool",
+        url: "https://data.nordpoolgroup.com/auction/day-ahead/prices?deliveryDate=2026-12-21&currency=SEK&aggregation=Monthly&deliveryAreas=SE3,SE4",
+      },
+      {
+        title: "Bixias vinterprognos: Dyr vinter väntar – elpriset nästan tre gånger högre i syd än i norr (17 november 2026)",
+        publisher: "Bixia",
+        url: "https://news.cision.com/se/bixia/r/bixias-vinterprognos--dyr-vinter-vantar---elpriset-nastan-tre-ganger-hogre-i-syd-an-i-norr,c4424996",
+      },
+      {
+        title: "Regeringen har beslutat om utbetalningarna av elstödet – med avsnittet Elstöd under 2027 (17 december 2026)",
+        publisher: "Regeringskansliet",
+        url: "https://www.regeringen.se/pressmeddelanden/2026/12/regeringen-har-beslutat-om-utbetalningarna-av-elstodet/",
+      },
+    ],
+  },
+  {
     slug: "nar-far-man-pengar-tillbaka-pa-elen-elstod-flaskhalsintakter",
     status: "published",
     title:

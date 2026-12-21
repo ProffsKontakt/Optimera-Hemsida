@@ -38,6 +38,102 @@ export type NewsContent = {
 };
 
 const CONTENT: Record<string, NewsContent> = {
+  "elpris-januari-2027-terminer-prognos": {
+    tldr: [
+      "Februari ligger på samma nivå som januari: 1,60 kr/kWh i elområde 4 och 1,33 kr i elområde 3. I mars sjunker terminerna till 1,26 respektive 0,95 kr.",
+      "Helårskontrakten för 2027 motsvarar 1,02 kr/kWh i elområde 4 och 77 öre i elområde 3. Det är 16–17 procent billigare än 2026 års snitt till och med 19 december.",
+      "Riksdagen har avsatt 2 miljarder kronor för ett möjligt elstöd under första halvåret 2027. Hur stödet ska se ut och om januari omfattas är inte beslutat.",
+    ],
+    sections: [
+      {
+        h2: "Vad blir elpriset i januari 2027?",
+        body: [
+          "Ingen kan säga exakt vad elpriset blir, men terminsmarknaden visar vad el för leverans i januari kostar i dag. Vid stängningen fredagen den 18 december låg januarikontraktet för det nordiska systempriset på elbörsen Euronext på 126,60 euro per megawattimme. Prisskillnadskontrakten (EPAD) mot systempriset låg på plus 16,13 euro för elområde 4 (Malmö) och minus 9,50 euro för elområde 3 (Stockholm).",
+          "Med Riksbankens eurokurs samma dag, 11,283 kronor, motsvarar det cirka 1,61 kronor per kilowattimme i elområde 4 och 1,32 kronor i elområde 3. Det är priset på elbörsen, utan moms, energiskatt, elhandlarens påslag och elnätsavgift.",
+          "Hittills i december, 1–21 december, har spotpriset i snitt varit 2,39 kronor i elområde 4 och 1,72 kronor i elområde 3, enligt Nord Pool. Blir januari som terminen blir elen alltså ungefär en tredjedel billigare i elområde 4 och knappt en fjärdedel billigare i elområde 3 än i december.",
+        ],
+        bullets: [
+          "Elområde 4 (Malmö): cirka 1,61 kr/kWh i januari och 1,60 kr i februari",
+          "Elområde 3 (Stockholm): cirka 1,32 kr/kWh i januari och 1,33 kr i februari",
+          "Nordiskt systempris: cirka 1,43 kr/kWh i januari",
+          "Stängningskurser den 18 december, exklusive moms och skatter",
+        ],
+      },
+      {
+        h2: "Vad var elpriset i januari 2026?",
+        body: [
+          "I januari 2026 var snittpriset 1,13 kronor per kilowattimme i elområde 4 och 1,08 kronor i elområde 3, enligt Nord Pool. I januari 2025 var det 76 öre respektive 63 öre.",
+          "Januariterminen för 2027 ligger alltså drygt 40 procent över förra januari i elområde 4 och drygt 20 procent över i elområde 3. Skillnaden mellan elområde 4 och elområde 3 är också större: 29 öre per kilowattimme enligt terminerna, mot 5 öre i januari 2026.",
+        ],
+      },
+      {
+        h2: "Kommer elpriset gå ner under 2027?",
+        body: [
+          "Ja, om terminerna får rätt, men först efter vintern. Februari kostar ungefär lika mycket som januari. I mars motsvarar terminerna 1,26 kronor i elområde 4 och 95 öre i elområde 3, alltså drygt 20 respektive nästan 30 procent mindre än i januari.",
+          "För helåret 2027 låg stängningskurserna den 18 december på motsvarande 1,02 kronor per kilowattimme i elområde 4 och 77 öre i elområde 3. Hittills i år har snittet varit 1,23 kronor respektive 92 öre, och 2025 var det 67 respektive 51 öre, enligt Nord Pool. Enligt terminerna blir 2027 alltså billigare än 2026, men dyrare än 2025.",
+        ],
+        bullets: [
+          "Januari 2027: 1,61 kr i elområde 4 och 1,32 kr i elområde 3",
+          "Februari 2027: 1,60 kr och 1,33 kr",
+          "Mars 2027: 1,26 kr och 0,95 kr",
+          "Helåret 2027: 1,02 kr och 0,77 kr",
+          "Utfall 2026 till och med 19 december: 1,23 kr och 0,92 kr",
+        ],
+      },
+      {
+        h2: "Därför kan elpriset bli både högre och lägre än terminen",
+        body: [
+          "Terminspriset är vad köpare och säljare är överens om i dag, inte ett löfte, och det kan slå fel åt båda hållen. När vi skrev om novemberpriset den 27 oktober motsvarade terminerna cirka 1,90 kronor för november i elområde 4. Utfallet blev 2,64 kronor, enligt Nord Pool.",
+          "Bakom vinterns höga priser ligger framför allt vattenbristen i Norge och höga gaspriser i Europa, enligt Bixias vinterprognos från den 17 november. I södra Norge har vattennivåerna varit de lägsta på 20 år, och gaspriserna har stigit kraftigt till följd av kriget i Mellanöstern. Bixia pekade också på kärnkraften: planen var att 90–95 procent av den skulle vara i drift från början av december.",
+          "Bixia räknade då med ett snitt för december–februari på 1,80 kronor per kilowattimme i elområde 4, 1,50 kronor i elområde 3 och 70 öre i elområde 1 och 2. Januari- och februariterminerna ligger nu under de nivåerna i elområde 3 och 4, medan december hittills har legat över.",
+          "Johan Sigvardsson, elmarknadsanalytiker på Bixia, sa när prognosen kom att ”osäkerheten är ovanligt stor och priserna kan svänga kraftigt åt båda håll”. Han tillade: ”En mildare vinter än väntat skulle däremot innebära lägre förbrukning och mer billig elproduktion, vilket kan pressa ner priserna.”",
+        ],
+      },
+      {
+        h2: "Blir det elstöd för januari 2027?",
+        body: [
+          "Det är inte bestämt. Riksdagen beslutade den 16 december att tillföra ytterligare två miljarder kronor för 2027. Syftet är att regeringen ska kunna ”aktivera ett fortsatt elstöd under första halvåret 2027”, enligt regeringen. Något sådant beslut har inte fattats, och hur stödet i så fall ska se ut är inte känt. Räkna därför inte med ett stöd för januari förrän det finns ett beslut.",
+          "För december gäller samma regel som för oktober och november: går månadsmedelpriset över 1,50 kronor per kilowattimme i ett elområde betalas stöd ut även för december, enligt regeringen. Hittills i december har snittet legat på 2,39 kronor i elområde 4 och 1,72 kronor i elområde 3, men det avgörs när månaden är slut.",
+        ],
+      },
+      {
+        h2: "Vad betyder det för din kalkyl?",
+        body: [
+          "Räkna med att januari blir ungefär lika dyr som februari och klart billigare än december, men dyrare än januari i fjol. Använder villan 2 000 kilowattimmar i januari kostar elen på börsen enligt terminen cirka 3 220 kronor i elområde 4 och 2 640 kronor i elområde 3, före moms. I januari 2026 kostade samma mängd 2 260 respektive 2 170 kronor. Med moms blir skillnaden cirka 1 200 kronor i elområde 4 och 590 kronor i elområde 3. Till det kommer energiskatt, elhandlarens påslag och elnätsavgift, som inte beror på spotpriset.",
+          "Det du kan påverka är när du använder elen. Hittills i december har dygnets fyra dyraste timmar i snitt kostat 1,31 kronor mer per kilowattimme än de fyra billigaste i elområde 4, och 93 öre mer i elområde 3, enligt Nord Pool. Har du ett elavtal med tim- eller kvartspris lönar det sig att lägga disk, tvätt och laddning på billiga timmar, och ett hembatteri kan ladda när elen är billig och användas när den är dyr. Solcellerna producerar lite i januari, så deras effekt märks först från vår till höst.",
+        ],
+        bullets: [
+          "Elpris januari 2027 enligt terminen: cirka 1,61 kr/kWh i elområde 4 och 1,32 kr i elområde 3, exklusive moms och skatt.",
+          "Elpris februari 2027 enligt terminen: cirka 1,60 kr och 1,33 kr.",
+          "December 2026 (1–21 december): 2,39 kr i elområde 4 och 1,72 kr i elområde 3.",
+          "Januari 2026: 1,13 kr i elområde 4 och 1,08 kr i elområde 3.",
+          "Elstöd för januari 2027: inte beslutat. 2 miljarder kronor finns avsatta för första halvåret.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Vad blir elpriset i januari 2027?",
+        a: "Enligt terminerna på Euronext den 18 december cirka 1,61 kronor per kilowattimme i elområde 4 och 1,32 kronor i elområde 3, exklusive moms och skatter. Det är lägre än snittet hittills i december men högre än i januari 2026. Terminen är ingen garanti: väder, gaspriser och kärnkraft kan ändra utfallet.",
+      },
+      {
+        q: "Kommer elpriset gå ner?",
+        a: "Enligt terminerna ja, men först efter vintern. Januari och februari ligger på ungefär samma nivå och mars 20–30 procent lägre. För hela 2027 motsvarar terminerna 1,02 kronor per kilowattimme i elområde 4 och 77 öre i elområde 3, lägre än snittet hittills 2026.",
+      },
+      {
+        q: "Hur blir elpriset 2027?",
+        a: "Terminerna för helåret 2027 motsvarade den 18 december cirka 1,02 kronor per kilowattimme i elområde 4 och 77 öre i elområde 3. Hittills 2026 har snittet varit 1,23 kronor respektive 92 öre, och 2025 var det 67 och 51 öre, enligt Nord Pool. Terminerna är ingen garanti för utfallet.",
+      },
+      {
+        q: "Vad var elpriset i januari 2026?",
+        a: "Snittpriset i januari 2026 var 1,13 kronor per kilowattimme i elområde 4 och 1,08 kronor i elområde 3, exklusive moms, enligt Nord Pool. I januari 2025 var det 76 respektive 63 öre.",
+      },
+      {
+        q: "Blir det elstöd för januari 2027?",
+        a: "Det är inte beslutat. Riksdagen har tillfört två miljarder kronor för 2027 så att regeringen ska kunna aktivera ett fortsatt elstöd under första halvåret, men regeringen har inte beslutat hur ett stöd ska se ut eller om januari omfattas.",
+      },
+    ],
+  },
   "nar-far-man-pengar-tillbaka-pa-elen-elstod-flaskhalsintakter": {
     tldr: [
       "Elstödet ersätter den del av månadens snittpris som ligger över 1,50 kr/kWh, för 90 procent av förbrukningen: 7 öre i elområde 4 i oktober, i november 1,14 kr i elområde 4 och 35 öre i elområde 3.",
