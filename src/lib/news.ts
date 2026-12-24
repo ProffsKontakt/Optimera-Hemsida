@@ -81,6 +81,72 @@ export type NewsArticle = {
 
 export const NEWS: NewsArticle[] = [
   {
+    slug: "maste-man-betala-for-att-salja-solel-2027-inmatningsavgift",
+    status: "published",
+    title:
+      "Måste man betala för att sälja solel 2027? Undantaget slopas vid nyår – så gör Ellevio och Vattenfall",
+    excerpt:
+      "Måste man betala för att sälja solel 2027? Den 1 januari ersätts ellagen av den nya elmarknadslagen, och undantaget som har låtit villaägare med högst 63 ampere och 43,5 kilowatt mata in el utan avgift försvinner. Nätbolagen får då ta ut en inmatningsavgift, men Ellevio skriver i sina prislistor för 2027 att ingen avgift tas ut, och Vattenfall Eldistribution höjer ersättningen för nätnytta. Här är de nya reglerna för solceller 2027 och vad de betyder för kalkylen.",
+    category: "Energipolitik",
+    publishedAt: "2026-12-24",
+    updatedAt: "2026-12-24",
+    readTimeMin: 6,
+    image: {
+      src: "/news/maste-man-betala-for-att-salja-solel-2027-inmatningsavgift-grafik.jpg",
+      alt: "Grafik med ett gult trähus en snöig vinterkväll med solen nere vid horisonten, en elmätare på väggen, en pil mot elledningen för såld el, en snöskyffel och en kvarglömd pulka. Ett stapeldiagram visar ersättningen för nätnytta 2027 i öre per kilowattimme exklusive moms: Vattenfall Eldistribution 10,5 dygnet runt och Ellevio under låglasttid 6,90 på Västkusten, 5,90 i Västra Svealand, 4,20 i Stockholm och 3,20 i Dalarna–Södra Norrland. Nyckeltal: 1 januari upphävs undantaget för högst 63 ampere och 43,5 kilowatt, 0 kronor i inmatningsavgift hos Ellevio enligt prislistan för 2027, 10,5 öre per kWh i nätnytta hos Vattenfall Eldistribution och minst 15 dagars varsel innan en ny avgift får börja gälla",
+      credit: "Grafik: Optimera Energi · Källa: Energimarknadsinspektionen, Ellevio, Vattenfall Eldistribution",
+      creditUrl:
+        "https://ei.se/bransch/tariffer-nattariffer/fragor-och-svar-om-slopad-reduktion-av-natavgifter-for-smaskaliga-produktionsanlaggningar",
+    },
+    searchPhrases: [
+      "solceller nya regler 2027",
+      "betala för att sälja el solceller",
+      "inmatningsavgift solel",
+      "elmarknadslagen 2027",
+      "mikroproducent el nya regler",
+      "nätnytta ersättning",
+      "nätnytta vattenfall",
+      "nätnytta ellevio",
+    ],
+    sources: [
+      {
+        title: "Frågor och svar om slopad reduktion av nätavgifter för småskaliga produktionsanläggningar",
+        publisher: "Energimarknadsinspektionen",
+        url: "https://ei.se/bransch/tariffer-nattariffer/fragor-och-svar-om-slopad-reduktion-av-natavgifter-for-smaskaliga-produktionsanlaggningar",
+      },
+      {
+        title: "Elmarknadslag (2026:1281): 2 kap. 14 § om ersättning vid inmatning, 6 kap. 3 § om anslutning och 12 kap. 13 § om elleverantörens skyldighet att ta emot el",
+        publisher: "Sveriges riksdag",
+        url: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/elmarknadslag-20261281_sfs-2026-1281/",
+      },
+      {
+        title: "Mikroproduktion 16–25 A: ersättning för överskottsproduktion, gäller från 1 januari 2027 (PDF)",
+        publisher: "Ellevio",
+        url: "https://www.ellevio.se/globalassets/content/priserabonnemang-pdf/2027/produktion/prislista_mikro_16-25a_270101.pdf",
+      },
+      {
+        title: "Mikroproduktion 35–63 A: ersättning för överskottsproduktion, gäller från 1 januari 2027 (PDF)",
+        publisher: "Ellevio",
+        url: "https://www.ellevio.se/globalassets/content/priserabonnemang-pdf/2027/produktion/prislista_mikro_35-63a_270101.pdf",
+      },
+      {
+        title: "Ersättning för egenproducerad el 2026 och 2027",
+        publisher: "Vattenfall Eldistribution",
+        url: "https://www.vattenfalleldistribution.se/elnatsanslutning/anslut-elproduktion/ersattning-egen-el/",
+      },
+      {
+        title: "Egen elproduktion 2027, privat: gäller från 2027-01-01 (PDF)",
+        publisher: "Vattenfall Eldistribution",
+        url: "https://www.vattenfalleldistribution.se/globalassets/1.-privat/abonnemang-och-avgifter/om-avtal-och-avgifter/ersattning-och-avgifter-elproduktion/ersattning-egen-elproduktion-privat-2027-01-01.pdf",
+      },
+      {
+        title: "Mikroproduktion av förnybar el – privatbostad (ingen skattereduktion för el som levereras efter 2025)",
+        publisher: "Skatteverket",
+        url: "https://www.skatteverket.se/privat/fastigheterochbostad/mikroproduktionavfornybarel.4.12815e4f14a62bc048f41a7.html",
+      },
+    ],
+  },
+  {
     slug: "elpris-januari-2027-terminer-prognos",
     status: "published",
     title:

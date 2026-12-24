@@ -38,6 +38,86 @@ export type NewsContent = {
 };
 
 const CONTENT: Record<string, NewsContent> = {
+  "maste-man-betala-for-att-salja-solel-2027-inmatningsavgift": {
+    tldr: [
+      "Ei bedömer att merkostnaden kan bli begränsad för en villa som har samma säkring för inmatning och uttag. Större påslag kan bli aktuellt för den som har en större separat produktionssäkring.",
+      "Enligt Ei ska en prisändring varslas minst 15 dagar innan den börjar gälla. Batterier och laddboxar berörs inte av ändringen.",
+      "Elhandlaren som levererar din el måste även enligt den nya lagen ta emot överskottet på skäliga villkor, och skyldigheten gäller också el från ett batteri.",
+    ],
+    sections: [
+      {
+        h2: "Måste man betala för att sälja solel 2027?",
+        body: [
+          "Det kan bli så, men inte automatiskt. Den 1 januari 2027 upphävs ellagens regler om reducerade nätavgifter för små produktionsanläggningar, enligt Energimarknadsinspektionen (Ei). Enligt ellagen ska den som har ett abonnemang på högst 63 ampere och kan mata in högst 43,5 kilowatt inte betala någon avgift för inmatningen. Samma dag ersätts ellagen av den nya elmarknadslagen, som inte har något motsvarande undantag.",
+          "Ei bedömer att undantaget strider mot EU:s elmarknadsförordning, som kräver att nätavgifterna speglar kostnaderna. Därför ska även den som har solceller på villataket betala de faktiska kostnaderna för att mata in el, så att de inte läggs på andra nätkunder.",
+          "Det betyder inte att en avgift dyker upp på nyårsdagen. Nätbolagen behöver först räkna fram kostnadsriktiga avgifter och anpassa sina tariffer, så tidpunkten kan variera, skriver Ei. Enligt de allmänna avtalsvillkoren ska en prisändring varslas minst 15 dagar innan den börjar gälla.",
+        ],
+      },
+      {
+        h2: "Vad gör Ellevio och Vattenfall?",
+        body: [
+          "Ellevio skriver i sina prislistor för mikroproduktion, som gäller från den 1 januari 2027, att ingen avgift tas ut för inmatning av mikroproduktion till elnätet. Det gäller både abonnemang för 16–25 ampere och för 35–63 ampere.",
+          "Ellevios ersättning för nätnytta är 5,40 öre per kilowattimme under höglasttid och 4,20 öre under låglasttid i Stockholm, exklusive moms. På Västkusten är den 8,10 respektive 6,90 öre, i Västra Svealand och Västergötland 6,90 respektive 5,90 öre och i Dalarna och Södra Norrland 4,10 respektive 3,20 öre. Höglasttid är vardagar klockan 6–22 från november till mars.",
+          "Vattenfall Eldistribution har ingen avgift för inmatning i sin prislista för egen elproduktion 2027. Ersättningen för nätnytta höjs där från 10,4 till 10,5 öre per kilowattimme på lågspänning och är densamma dygnet runt.",
+          "Andra nätbolag kan göra på andra sätt. Merkostnaden kommer att variera mellan nätföretagen, precis som avgifterna för uttag gör, skriver Ei.",
+        ],
+      },
+      {
+        h2: "Hur mycket kan inmatningsavgiften för solel bli?",
+        body: [
+          "Det finns ingen fast nivå. För en mindre solcellsanläggning på villatak bedömer Ei att kostnadsökningen kan bli begränsad, så länge samma säkringsnivå används för inmatning och uttag. Men nättarifferna skiljer sig mycket åt, så merkostnaden varierar mellan nätområden.",
+          "Större påslag kan det bli för den som har en separat produktionssäkring som är större än säkringen för uttaget. Inmatningen använder då mer nätkapacitet, och nätbolag som inte har tagit betalt för det kommer att behöva göra större kostnadspåslag, enligt Ei.",
+          "Utan undantaget kan också en anslutningsavgift behöva betalas när en ny produktionsanläggning på högst 43,5 kilowatt ansluts, även om det redan finns ett uttagsabonnemang med motsvarande effekt. Avgiften ska motsvara de kundspecifika kostnaderna för att ansluta anläggningen, skriver Ei.",
+        ],
+      },
+      {
+        h2: "Vad gäller för batteriet och för försäljningen av elen?",
+        body: [
+          "Batterilager och laddstationer berörs inte. De räknas inte som produktionsanläggningar och omfattas inte av reglerna om reducerad nätavgift, enligt Ei.",
+          "Elhandlaren som levererar din el ska även enligt elmarknadslagen ta emot el som du matar in på skäliga villkor, om du inte har avtal med någon annan. Skyldigheten gäller el från både produktions- och energilagringsanläggningar, alltså även ett batteri. Rätten till ersättning för nätnytta finns också kvar: nätbolaget ska betala för värdet av de minskade energiförlusterna i nätet och de lägre avgifterna mot det överliggande nätet som din inmatning ger.",
+          "Rätten att ansluta finns kvar. Nätbolaget får bara avstå från att ansluta en anläggning för förnybar el på högst 43,5 kilowatt om det saknas kapacitet eller finns andra särskilda skäl, och det måste i så fall meddela dig inom en månad.",
+          "Skattereduktionen för såld el är redan borta. För el som levereras efter 2025 kan man inte få någon skattereduktion för mikroproduktion, enligt Skatteverket.",
+        ],
+      },
+      {
+        h2: "Vad betyder det för din kalkyl?",
+        body: [
+          "Har du Ellevio eller Vattenfall Eldistribution som nätbolag behöver du inte räkna med någon inmatningsavgift från den 1 januari: ingen av dem har en sådan i sina prislistor för 2027. Nätnyttan är däremot en liten del av intäkten. Matar du in 3 000 kilowattimmar under ett år ger den cirka 315 kronor hos Vattenfall. Hos Ellevio i Stockholm blir det cirka 130 kronor, eftersom det mesta matas in under sommarhalvåret när låglastpriset på 4,20 öre gäller. Betalningen för själva elen kommer från elhandlaren som du säljer till.",
+          "Har du ett annat nätbolag: håll utkik efter besked. Som mikroproducent ska du få veta om en ny avgift minst 15 dagar i förväg, genom ett särskilt meddelande eller genom annons i dagspressen och information på nätbolagets webbplats.",
+          "Planerar du en ny anläggning eller en större växelriktare: fråga nätbolaget om både inmatningsavgift och anslutningsavgift innan du bestämmer storlek. El som du använder själv slipper du köpa, med energiskatt, överföringsavgift och moms, medan såld el bara ger elhandlarens pris och nätnyttan. Ju mindre du matar in, desto mindre betyder också en eventuell avgift per kilowattimme.",
+        ],
+        bullets: [
+          "1 januari 2027: ellagens undantag från inmatningsavgift för högst 63 A och 43,5 kW upphävs.",
+          "Ellevio 2027: ingen avgift för inmatning av mikroproduktion. Nätnytta 4,20–5,40 öre/kWh i Stockholm.",
+          "Vattenfall Eldistribution 2027: ingen inmatningsavgift i prislistan. Nätnytta 10,5 öre/kWh.",
+          "Ny avgift: ska varslas minst 15 dagar innan den börjar gälla.",
+          "Batteri och laddbox: berörs inte av ändringen.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Måste man betala för att sälja el från solceller?",
+        a: "Från den 1 januari 2027 får nätbolaget ta ut en avgift för inmatningen, eftersom ellagens undantag för anläggningar med högst 63 ampere och 43,5 kilowatt upphävs. Det sker inte automatiskt. Ellevio tar ingen avgift enligt sina prislistor för 2027, Vattenfall Eldistribution har ingen i sin, och en ny avgift ska varslas minst 15 dagar i förväg.",
+      },
+      {
+        q: "Vilka nya regler gäller för solceller 2027?",
+        a: "Den 1 januari ersätts ellagen av elmarknadslagen. Undantaget från inmatningsavgift för små anläggningar försvinner, så nätbolagen får ta ut en avgift som speglar kostnaderna. Elhandlarens skyldighet att ta emot överskottet och rätten till ersättning för nätnytta finns kvar, och skyldigheten gäller även el från ett batteri.",
+      },
+      {
+        q: "Vad är inmatningsavgift för solel?",
+        a: "En nätavgift för att mata in el på elnätet. Ei anser att den ska spegla nätbolagets faktiska kostnader för inmatningen. För en mindre solcellsanläggning med samma säkring för inmatning och uttag bedömer Ei att kostnadsökningen kan bli begränsad, men nivån varierar mellan nätbolagen.",
+      },
+      {
+        q: "Hur mycket ersättning för nätnytta får man 2027?",
+        a: "Det beror på nätbolaget. Vattenfall Eldistribution betalar 10,5 öre per kilowattimme på lågspänning dygnet runt. Ellevio betalar mellan 3,20 och 8,10 öre beroende på område och tid, till exempel 4,20–5,40 öre i Stockholm. Alla belopp är exklusive moms.",
+      },
+      {
+        q: "Påverkas batteriet av de nya reglerna?",
+        a: "Nej. Batterilager och laddstationer räknas inte som produktionsanläggningar och omfattas inte av reglerna om reducerad nätavgift, enligt Ei. Enligt elmarknadslagen ska elhandlaren också ta emot el som matas in från ett batteri på skäliga villkor.",
+      },
+    ],
+  },
   "elpris-januari-2027-terminer-prognos": {
     tldr: [
       "Februari ligger på samma nivå som januari: 1,60 kr/kWh i elområde 4 och 1,33 kr i elområde 3. I mars sjunker terminerna till 1,26 respektive 0,95 kr.",
