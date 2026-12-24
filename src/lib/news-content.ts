@@ -38,6 +38,182 @@ export type NewsContent = {
 };
 
 const CONTENT: Record<string, NewsContent> = {
+  "maste-man-betala-for-att-salja-solel-2027-inmatningsavgift": {
+    tldr: [
+      "Ei bedömer att merkostnaden kan bli begränsad för en villa som har samma säkring för inmatning och uttag. Större påslag kan bli aktuellt för den som har en större separat produktionssäkring.",
+      "Enligt Ei ska en prisändring varslas minst 15 dagar innan den börjar gälla. Batterier och laddboxar berörs inte av ändringen.",
+      "Elhandlaren som levererar din el måste även enligt den nya lagen ta emot överskottet på skäliga villkor, och skyldigheten gäller också el från ett batteri.",
+    ],
+    sections: [
+      {
+        h2: "Måste man betala för att sälja solel 2027?",
+        body: [
+          "Det kan bli så, men inte automatiskt. Den 1 januari 2027 upphävs ellagens regler om reducerade nätavgifter för små produktionsanläggningar, enligt Energimarknadsinspektionen (Ei). Enligt ellagen ska den som har ett abonnemang på högst 63 ampere och kan mata in högst 43,5 kilowatt inte betala någon avgift för inmatningen. Samma dag ersätts ellagen av den nya elmarknadslagen, som inte har något motsvarande undantag.",
+          "Ei bedömer att undantaget strider mot EU:s elmarknadsförordning, som kräver att nätavgifterna speglar kostnaderna. Därför ska även den som har solceller på villataket betala de faktiska kostnaderna för att mata in el, så att de inte läggs på andra nätkunder.",
+          "Det betyder inte att en avgift dyker upp på nyårsdagen. Nätbolagen behöver först räkna fram kostnadsriktiga avgifter och anpassa sina tariffer, så tidpunkten kan variera, skriver Ei. Enligt de allmänna avtalsvillkoren ska en prisändring varslas minst 15 dagar innan den börjar gälla.",
+        ],
+      },
+      {
+        h2: "Vad gör Ellevio och Vattenfall?",
+        body: [
+          "Ellevio skriver i sina prislistor för mikroproduktion, som gäller från den 1 januari 2027, att ingen avgift tas ut för inmatning av mikroproduktion till elnätet. Det gäller både abonnemang för 16–25 ampere och för 35–63 ampere.",
+          "Ellevios ersättning för nätnytta är 5,40 öre per kilowattimme under höglasttid och 4,20 öre under låglasttid i Stockholm, exklusive moms. På Västkusten är den 8,10 respektive 6,90 öre, i Västra Svealand och Västergötland 6,90 respektive 5,90 öre och i Dalarna och Södra Norrland 4,10 respektive 3,20 öre. Höglasttid är vardagar klockan 6–22 från november till mars.",
+          "Vattenfall Eldistribution har ingen avgift för inmatning i sin prislista för egen elproduktion 2027. Ersättningen för nätnytta höjs där från 10,4 till 10,5 öre per kilowattimme på lågspänning och är densamma dygnet runt.",
+          "Andra nätbolag kan göra på andra sätt. Merkostnaden kommer att variera mellan nätföretagen, precis som avgifterna för uttag gör, skriver Ei.",
+        ],
+      },
+      {
+        h2: "Hur mycket kan inmatningsavgiften för solel bli?",
+        body: [
+          "Det finns ingen fast nivå. För en mindre solcellsanläggning på villatak bedömer Ei att kostnadsökningen kan bli begränsad, så länge samma säkringsnivå används för inmatning och uttag. Men nättarifferna skiljer sig mycket åt, så merkostnaden varierar mellan nätområden.",
+          "Större påslag kan det bli för den som har en separat produktionssäkring som är större än säkringen för uttaget. Inmatningen använder då mer nätkapacitet, och nätbolag som inte har tagit betalt för det kommer att behöva göra större kostnadspåslag, enligt Ei.",
+          "Utan undantaget kan också en anslutningsavgift behöva betalas när en ny produktionsanläggning på högst 43,5 kilowatt ansluts, även om det redan finns ett uttagsabonnemang med motsvarande effekt. Avgiften ska motsvara de kundspecifika kostnaderna för att ansluta anläggningen, skriver Ei.",
+        ],
+      },
+      {
+        h2: "Vad gäller för batteriet och för försäljningen av elen?",
+        body: [
+          "Batterilager och laddstationer berörs inte. De räknas inte som produktionsanläggningar och omfattas inte av reglerna om reducerad nätavgift, enligt Ei.",
+          "Elhandlaren som levererar din el ska även enligt elmarknadslagen ta emot el som du matar in på skäliga villkor, om du inte har avtal med någon annan. Skyldigheten gäller el från både produktions- och energilagringsanläggningar, alltså även ett batteri. Rätten till ersättning för nätnytta finns också kvar: nätbolaget ska betala för värdet av de minskade energiförlusterna i nätet och de lägre avgifterna mot det överliggande nätet som din inmatning ger.",
+          "Rätten att ansluta finns kvar. Nätbolaget får bara avstå från att ansluta en anläggning för förnybar el på högst 43,5 kilowatt om det saknas kapacitet eller finns andra särskilda skäl, och det måste i så fall meddela dig inom en månad.",
+          "Skattereduktionen för såld el är redan borta. För el som levereras efter 2025 kan man inte få någon skattereduktion för mikroproduktion, enligt Skatteverket.",
+        ],
+      },
+      {
+        h2: "Vad betyder det för din kalkyl?",
+        body: [
+          "Har du Ellevio eller Vattenfall Eldistribution som nätbolag behöver du inte räkna med någon inmatningsavgift från den 1 januari: ingen av dem har en sådan i sina prislistor för 2027. Nätnyttan är däremot en liten del av intäkten. Matar du in 3 000 kilowattimmar under ett år ger den cirka 315 kronor hos Vattenfall. Hos Ellevio i Stockholm blir det cirka 130 kronor, eftersom det mesta matas in under sommarhalvåret när låglastpriset på 4,20 öre gäller. Betalningen för själva elen kommer från elhandlaren som du säljer till.",
+          "Har du ett annat nätbolag: håll utkik efter besked. Som mikroproducent ska du få veta om en ny avgift minst 15 dagar i förväg, genom ett särskilt meddelande eller genom annons i dagspressen och information på nätbolagets webbplats.",
+          "Planerar du en ny anläggning eller en större växelriktare: fråga nätbolaget om både inmatningsavgift och anslutningsavgift innan du bestämmer storlek. El som du använder själv slipper du köpa, med energiskatt, överföringsavgift och moms, medan såld el bara ger elhandlarens pris och nätnyttan. Ju mindre du matar in, desto mindre betyder också en eventuell avgift per kilowattimme.",
+        ],
+        bullets: [
+          "1 januari 2027: ellagens undantag från inmatningsavgift för högst 63 A och 43,5 kW upphävs.",
+          "Ellevio 2027: ingen avgift för inmatning av mikroproduktion. Nätnytta 4,20–5,40 öre/kWh i Stockholm.",
+          "Vattenfall Eldistribution 2027: ingen inmatningsavgift i prislistan. Nätnytta 10,5 öre/kWh.",
+          "Ny avgift: ska varslas minst 15 dagar innan den börjar gälla.",
+          "Batteri och laddbox: berörs inte av ändringen.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Måste man betala för att sälja el från solceller?",
+        a: "Från den 1 januari 2027 får nätbolaget ta ut en avgift för inmatningen, eftersom ellagens undantag för anläggningar med högst 63 ampere och 43,5 kilowatt upphävs. Det sker inte automatiskt. Ellevio tar ingen avgift enligt sina prislistor för 2027, Vattenfall Eldistribution har ingen i sin, och en ny avgift ska varslas minst 15 dagar i förväg.",
+      },
+      {
+        q: "Vilka nya regler gäller för solceller 2027?",
+        a: "Den 1 januari ersätts ellagen av elmarknadslagen. Undantaget från inmatningsavgift för små anläggningar försvinner, så nätbolagen får ta ut en avgift som speglar kostnaderna. Elhandlarens skyldighet att ta emot överskottet och rätten till ersättning för nätnytta finns kvar, och skyldigheten gäller även el från ett batteri.",
+      },
+      {
+        q: "Vad är inmatningsavgift för solel?",
+        a: "En nätavgift för att mata in el på elnätet. Ei anser att den ska spegla nätbolagets faktiska kostnader för inmatningen. För en mindre solcellsanläggning med samma säkring för inmatning och uttag bedömer Ei att kostnadsökningen kan bli begränsad, men nivån varierar mellan nätbolagen.",
+      },
+      {
+        q: "Hur mycket ersättning för nätnytta får man 2027?",
+        a: "Det beror på nätbolaget. Vattenfall Eldistribution betalar 10,5 öre per kilowattimme på lågspänning dygnet runt. Ellevio betalar mellan 3,20 och 8,10 öre beroende på område och tid, till exempel 4,20–5,40 öre i Stockholm. Alla belopp är exklusive moms.",
+      },
+      {
+        q: "Påverkas batteriet av de nya reglerna?",
+        a: "Nej. Batterilager och laddstationer räknas inte som produktionsanläggningar och omfattas inte av reglerna om reducerad nätavgift, enligt Ei. Enligt elmarknadslagen ska elhandlaren också ta emot el som matas in från ett batteri på skäliga villkor.",
+      },
+    ],
+  },
+  "elpris-januari-2027-terminer-prognos": {
+    tldr: [
+      "Februari ligger på samma nivå som januari: 1,60 kr/kWh i elområde 4 och 1,33 kr i elområde 3. I mars sjunker terminerna till 1,26 respektive 0,95 kr.",
+      "Helårskontrakten för 2027 motsvarar 1,02 kr/kWh i elområde 4 och 77 öre i elområde 3. Det är 16–17 procent billigare än 2026 års snitt till och med 19 december.",
+      "Riksdagen har avsatt 2 miljarder kronor för ett möjligt elstöd under första halvåret 2027. Hur stödet ska se ut och om januari omfattas är inte beslutat.",
+    ],
+    sections: [
+      {
+        h2: "Vad blir elpriset i januari 2027?",
+        body: [
+          "Ingen kan säga exakt vad elpriset blir, men terminsmarknaden visar vad el för leverans i januari kostar i dag. Vid stängningen fredagen den 18 december låg januarikontraktet för det nordiska systempriset på elbörsen Euronext på 126,60 euro per megawattimme. Prisskillnadskontrakten (EPAD) mot systempriset låg på plus 16,13 euro för elområde 4 (Malmö) och minus 9,50 euro för elområde 3 (Stockholm).",
+          "Med Riksbankens eurokurs samma dag, 11,283 kronor, motsvarar det cirka 1,61 kronor per kilowattimme i elområde 4 och 1,32 kronor i elområde 3. Det är priset på elbörsen, utan moms, energiskatt, elhandlarens påslag och elnätsavgift.",
+          "Hittills i december, 1–21 december, har spotpriset i snitt varit 2,39 kronor i elområde 4 och 1,72 kronor i elområde 3, enligt Nord Pool. Blir januari som terminen blir elen alltså ungefär en tredjedel billigare i elområde 4 och knappt en fjärdedel billigare i elområde 3 än i december.",
+        ],
+        bullets: [
+          "Elområde 4 (Malmö): cirka 1,61 kr/kWh i januari och 1,60 kr i februari",
+          "Elområde 3 (Stockholm): cirka 1,32 kr/kWh i januari och 1,33 kr i februari",
+          "Nordiskt systempris: cirka 1,43 kr/kWh i januari",
+          "Stängningskurser den 18 december, exklusive moms och skatter",
+        ],
+      },
+      {
+        h2: "Vad var elpriset i januari 2026?",
+        body: [
+          "I januari 2026 var snittpriset 1,13 kronor per kilowattimme i elområde 4 och 1,08 kronor i elområde 3, enligt Nord Pool. I januari 2025 var det 76 öre respektive 63 öre.",
+          "Januariterminen för 2027 ligger alltså drygt 40 procent över förra januari i elområde 4 och drygt 20 procent över i elområde 3. Skillnaden mellan elområde 4 och elområde 3 är också större: 29 öre per kilowattimme enligt terminerna, mot 5 öre i januari 2026.",
+        ],
+      },
+      {
+        h2: "Kommer elpriset gå ner under 2027?",
+        body: [
+          "Ja, om terminerna får rätt, men först efter vintern. Februari kostar ungefär lika mycket som januari. I mars motsvarar terminerna 1,26 kronor i elområde 4 och 95 öre i elområde 3, alltså drygt 20 respektive nästan 30 procent mindre än i januari.",
+          "För helåret 2027 låg stängningskurserna den 18 december på motsvarande 1,02 kronor per kilowattimme i elområde 4 och 77 öre i elområde 3. Hittills i år har snittet varit 1,23 kronor respektive 92 öre, och 2025 var det 67 respektive 51 öre, enligt Nord Pool. Enligt terminerna blir 2027 alltså billigare än 2026, men dyrare än 2025.",
+        ],
+        bullets: [
+          "Januari 2027: 1,61 kr i elområde 4 och 1,32 kr i elområde 3",
+          "Februari 2027: 1,60 kr och 1,33 kr",
+          "Mars 2027: 1,26 kr och 0,95 kr",
+          "Helåret 2027: 1,02 kr och 0,77 kr",
+          "Utfall 2026 till och med 19 december: 1,23 kr och 0,92 kr",
+        ],
+      },
+      {
+        h2: "Därför kan elpriset bli både högre och lägre än terminen",
+        body: [
+          "Terminspriset är vad köpare och säljare är överens om i dag, inte ett löfte, och det kan slå fel åt båda hållen. När vi skrev om novemberpriset den 27 oktober motsvarade terminerna cirka 1,90 kronor för november i elområde 4. Utfallet blev 2,64 kronor, enligt Nord Pool.",
+          "Bakom vinterns höga priser ligger framför allt vattenbristen i Norge och höga gaspriser i Europa, enligt Bixias vinterprognos från den 17 november. I södra Norge har vattennivåerna varit de lägsta på 20 år, och gaspriserna har stigit kraftigt till följd av kriget i Mellanöstern. Bixia pekade också på kärnkraften: planen var att 90–95 procent av den skulle vara i drift från början av december.",
+          "Bixia räknade då med ett snitt för december–februari på 1,80 kronor per kilowattimme i elområde 4, 1,50 kronor i elområde 3 och 70 öre i elområde 1 och 2. Januari- och februariterminerna ligger nu under de nivåerna i elområde 3 och 4, medan december hittills har legat över.",
+          "Johan Sigvardsson, elmarknadsanalytiker på Bixia, sa när prognosen kom att ”osäkerheten är ovanligt stor och priserna kan svänga kraftigt åt båda håll”. Han tillade: ”En mildare vinter än väntat skulle däremot innebära lägre förbrukning och mer billig elproduktion, vilket kan pressa ner priserna.”",
+        ],
+      },
+      {
+        h2: "Blir det elstöd för januari 2027?",
+        body: [
+          "Det är inte bestämt. Riksdagen beslutade den 16 december att tillföra ytterligare två miljarder kronor för 2027. Syftet är att regeringen ska kunna ”aktivera ett fortsatt elstöd under första halvåret 2027”, enligt regeringen. Något sådant beslut har inte fattats, och hur stödet i så fall ska se ut är inte känt. Räkna därför inte med ett stöd för januari förrän det finns ett beslut.",
+          "För december gäller samma regel som för oktober och november: går månadsmedelpriset över 1,50 kronor per kilowattimme i ett elområde betalas stöd ut även för december, enligt regeringen. Hittills i december har snittet legat på 2,39 kronor i elområde 4 och 1,72 kronor i elområde 3, men det avgörs när månaden är slut.",
+        ],
+      },
+      {
+        h2: "Vad betyder det för din kalkyl?",
+        body: [
+          "Räkna med att januari blir ungefär lika dyr som februari och klart billigare än december, men dyrare än januari i fjol. Använder villan 2 000 kilowattimmar i januari kostar elen på börsen enligt terminen cirka 3 220 kronor i elområde 4 och 2 640 kronor i elområde 3, före moms. I januari 2026 kostade samma mängd 2 260 respektive 2 170 kronor. Med moms blir skillnaden cirka 1 200 kronor i elområde 4 och 590 kronor i elområde 3. Till det kommer energiskatt, elhandlarens påslag och elnätsavgift, som inte beror på spotpriset.",
+          "Det du kan påverka är när du använder elen. Hittills i december har dygnets fyra dyraste timmar i snitt kostat 1,31 kronor mer per kilowattimme än de fyra billigaste i elområde 4, och 93 öre mer i elområde 3, enligt Nord Pool. Har du ett elavtal med tim- eller kvartspris lönar det sig att lägga disk, tvätt och laddning på billiga timmar, och ett hembatteri kan ladda när elen är billig och användas när den är dyr. Solcellerna producerar lite i januari, så deras effekt märks först från vår till höst.",
+        ],
+        bullets: [
+          "Elpris januari 2027 enligt terminen: cirka 1,61 kr/kWh i elområde 4 och 1,32 kr i elområde 3, exklusive moms och skatt.",
+          "Elpris februari 2027 enligt terminen: cirka 1,60 kr och 1,33 kr.",
+          "December 2026 (1–21 december): 2,39 kr i elområde 4 och 1,72 kr i elområde 3.",
+          "Januari 2026: 1,13 kr i elområde 4 och 1,08 kr i elområde 3.",
+          "Elstöd för januari 2027: inte beslutat. 2 miljarder kronor finns avsatta för första halvåret.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Vad blir elpriset i januari 2027?",
+        a: "Enligt terminerna på Euronext den 18 december cirka 1,61 kronor per kilowattimme i elområde 4 och 1,32 kronor i elområde 3, exklusive moms och skatter. Det är lägre än snittet hittills i december men högre än i januari 2026. Terminen är ingen garanti: väder, gaspriser och kärnkraft kan ändra utfallet.",
+      },
+      {
+        q: "Kommer elpriset gå ner?",
+        a: "Enligt terminerna ja, men först efter vintern. Januari och februari ligger på ungefär samma nivå och mars 20–30 procent lägre. För hela 2027 motsvarar terminerna 1,02 kronor per kilowattimme i elområde 4 och 77 öre i elområde 3, lägre än snittet hittills 2026.",
+      },
+      {
+        q: "Hur blir elpriset 2027?",
+        a: "Terminerna för helåret 2027 motsvarade den 18 december cirka 1,02 kronor per kilowattimme i elområde 4 och 77 öre i elområde 3. Hittills 2026 har snittet varit 1,23 kronor respektive 92 öre, och 2025 var det 67 och 51 öre, enligt Nord Pool. Terminerna är ingen garanti för utfallet.",
+      },
+      {
+        q: "Vad var elpriset i januari 2026?",
+        a: "Snittpriset i januari 2026 var 1,13 kronor per kilowattimme i elområde 4 och 1,08 kronor i elområde 3, exklusive moms, enligt Nord Pool. I januari 2025 var det 76 respektive 63 öre.",
+      },
+      {
+        q: "Blir det elstöd för januari 2027?",
+        a: "Det är inte beslutat. Riksdagen har tillfört två miljarder kronor för 2027 så att regeringen ska kunna aktivera ett fortsatt elstöd under första halvåret, men regeringen har inte beslutat hur ett stöd ska se ut eller om januari omfattas.",
+      },
+    ],
+  },
   "nar-far-man-pengar-tillbaka-pa-elen-elstod-flaskhalsintakter": {
     tldr: [
       "Elstödet ersätter den del av månadens snittpris som ligger över 1,50 kr/kWh, för 90 procent av förbrukningen: 7 öre i elområde 4 i oktober, i november 1,14 kr i elområde 4 och 35 öre i elområde 3.",

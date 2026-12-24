@@ -7,6 +7,138 @@ import type { BatteryConcept } from "./kb-types";
  */
 export const CONCEPTS: BatteryConcept[] = [
   {
+    slug: "vilket-solcellsbatteri-ar-bast",
+    group: "grunder",
+    term: "Jämföra hembatterier",
+    title: "Vilket solcellsbatteri är bäst? Så jämför du hembatterier",
+    description: "Inget batteri är bäst för alla. Jämför användbar kapacitet, effekt, verkningsgrad och garanti – ett oberoende test visar stora skillnader i effektivitet.",
+    shortAnswer: "Det finns inget solcellsbatteri som är bäst för alla. Jämför användbar kapacitet i kWh, effekt i kW, verkningsgrad, viloförbrukning, garantivillkor och hur batteriet fungerar med din växelriktare. I ett oberoende tyskt test 2026 skilde det 200 euro per år i besparing mellan det mest och det minst effektiva systemet.",
+    sections: [
+      {
+        h2: "Vilket solcellsbatteri är bäst?",
+        paragraphs: [
+          "Det beror på vad batteriet ska göra. Ett batteri som främst ska spara solel till kvällen behöver inte samma effekt som ett som ska kapa effekttoppar eller sälja stödtjänster. Energimyndigheten råder dig att först fundera på hur mycket energi du behöver lagra och vad du alltid behöver el till, och sedan jämföra tekniska specifikationer som effektivitet, livslängd och laddningstider.",
+          "För hembatterier är litiumjonbatterier av typen litiumjärnfosfat (LFP) vanligast, enligt Energimyndigheten. Blybatterier finns kvar på marknaden men passar enligt myndigheten bättre för fritidsbruk, till exempel i sommarstugan."
+        ]
+      },
+      {
+        h2: "Vad ska man jämföra när man köper hembatteri?",
+        paragraphs: [
+          "Det här skiljer batterierna åt:"
+        ],
+        bullets: [
+          "Användbar kapacitet i kWh: den energi du faktiskt kan ta ut. Tillverkare håller ofta undan en reserv, så jämför användbar och inte nominell kapacitet. I Tyskland ska den användbara energin stå i databladet enligt en standard som gäller sedan november 2025, enligt HTW Berlin.",
+          "Effekt i kW: hur mycket batteriet kan leverera på en gång. Den avgör om batteriet klarar till exempel värmepumpen och spisen samtidigt.",
+          "Verkningsgrad: hur stor del av den lagrade energin som kommer tillbaka. Förluster i batteri och växelriktare minskar värdet av varje lagrad kilowattimme.",
+          "Viloförbrukning: elektroniken drar el även när batteriet står still. I HTW Berlins test drog de snålaste systemen 4 W i viloläge och systemet med lägst effektivitet 64 W.",
+          "Garanti: antal år, hur mycket kapacitet som garanteras och ofta en gräns för levererad energi i MWh.",
+          "Växelriktare och utbyggnad: kontrollera att batteriet fungerar med din växelriktare och om systemet går att bygga ut om behoven ändras.",
+          "Styrning: kan batteriet styras mot spotpriset, och kan det anslutas till en aggregator för stödtjänster? Enligt HTW Berlin klarar inte alla system ännu att ladda från elnätet efter rörliga elpriser.",
+          "Placering: batteriet ska placeras enligt tillverkarens anvisningar. Laddning under fryspunkten kan skada cellerna, enligt Elsäkerhetsverket."
+        ]
+      },
+      {
+        h2: "Finns det något oberoende test av hembatterier?",
+        paragraphs: [
+          "Ja. Tyska HTW Berlin testar varje år hur energieffektiva solcellsbatterier med växelriktare är, i studien Stromspeicher-Inspektion. I 2026 års upplaga jämfördes 12 system från 10 tillverkare med måttet System Performance Index (SPI), som anger hur effektivt hela systemet är, i effektklasserna 5 och 10 kW.",
+          "Skillnaderna var stora. Bästa systemet i 10 kW-klassen nådde ett SPI på 97 procent och det sämsta 89,3 procent. I forskarnas beräkning motsvarade skillnaden 200 euro per år i besparing. Forskarna skriver samtidigt att energieffektiviteten är viktig men inte bör vara det enda kriteriet när man köper batteri, och granskade därför också garantivillkoren hos 20 tillverkare."
+        ]
+      },
+      {
+        h2: "Hur länge ska garantin gälla?",
+        paragraphs: [
+          "De flesta hembatterier har 10 års garanti, enligt Energimyndigheten. Tillverkarna lovar att kapaciteten inte sjunker under 60–85 procent av ursprungsvärdet under garantitiden, enligt HTW Berlins genomgång, och ju högre siffran är desto bättre för dig. Ofta gäller garantin också bara upp till en viss mängd levererad energi eller ett visst antal cykler, enligt HTW Berlin. Ett batteri som cyklar ofta kan därför nå garantins gräns före tio år."
+        ]
+      },
+      {
+        h2: "Vem får installera solcellsbatteriet?",
+        paragraphs: [
+          "Ett elinstallationsföretag som är registrerat hos Elsäkerhetsverket för verksamhetstypen elproduktionsanläggningar, enligt Energimyndigheten. Du kan kontrollera företaget i Elsäkerhetsverkets söktjänst Kolla elföretaget. Som ägare ska du fortlöpande kontrollera att anläggningen är säker, och då behöver du drift- och skötselanvisningar från installatören."
+        ]
+      }
+    ],
+    example: {
+      title: "Exempel: jämför pris per användbar kWh och per garanterad kWh",
+      lines: [
+        "Batteri A: 10 kWh nominellt och 90 procents urladdningsdjup ger 9 kWh användbart. 60 000 kr ÷ 9 kWh ≈ 6 700 kr per användbar kWh.",
+        "Batteri B: 10 kWh nominellt och 95 procents urladdningsdjup ger 9,5 kWh användbart. 65 000 kr ÷ 9,5 kWh ≈ 6 800 kr per användbar kWh.",
+        "Garanti A: 10 år eller 25 MWh levererad energi. 60 000 kr ÷ 25 000 kWh = 2,40 kr per garanterad kWh.",
+        "Garanti B: 10 år eller 35 MWh levererad energi. 65 000 kr ÷ 35 000 kWh ≈ 1,86 kr per garanterad kWh."
+      ],
+      note: "Batterierna och priserna är påhittade och visar bara räknesättet. Med samma pris per användbar kWh kan B:s längre garanti göra det billigare per lagrad kilowattimme. Läs alltid användbar kapacitet och garantivillkor i databladen."
+    },
+    misconceptions: [
+      {
+        myth: "Det batteri som vinner ett test är bäst för alla.",
+        fact: "HTW Berlins test mäter främst hur energieffektivt systemet är. Forskarna skriver själva att effektiviteten inte bör vara det enda kriteriet. Storlek, garanti, pris och hur batteriet passar din växelriktare och ditt hus avgör också."
+      },
+      {
+        myth: "Ett större batteri är alltid bättre.",
+        fact: "Att bli helt självförsörjande kräver mycket stor lagring och blir mycket kostsamt, enligt Energimyndigheten, som råder dig att utgå från hur mycket energi du behöver lagra. Dimensionera efter behovet."
+      }
+    ],
+    faq: [
+      {
+        q: "Vilket hembatteri är bäst?",
+        a: "Det som passar ditt behov: tillräcklig användbar kapacitet och effekt, hög verkningsgrad, låg viloförbrukning, bra garantivillkor och en växelriktare som fungerar med batteriet. LFP är den vanligaste kemin för hembatterier."
+      },
+      {
+        q: "Vilka batterier till solceller är bäst?",
+        a: "För villor dominerar litiumjonbatterier av typen LFP, enligt Energimyndigheten. Blybatterier finns kvar men passar enligt myndigheten bättre för fritidsbruk, till exempel i sommarstugan."
+      },
+      {
+        q: "Kan man bygga ut solcellsbatteriet senare?",
+        a: "Det beror på systemet. Energimyndigheten råder dig att innan köpet kontrollera om systemet enkelt kan byggas ut eller uppgraderas om behoven ändras."
+      }
+    ],
+    searchPhrases: [
+      "vilket solcellsbatteri är bäst",
+      "vilket hembatteri är bäst",
+      "vilka batterier till solceller är bäst",
+      "vilka batterier till solceller"
+    ],
+    sources: [
+      {
+        title: "Koppla batterier till solcellerna",
+        publisher: "Energimyndigheten (Solelportalen)",
+        url: "https://www.energimyndigheten.se/effektiv-energianvandning/guider/solelportalen/hur-stor-anlaggning-passar-mig/batterier-kopplat-till-solceller/"
+      },
+      {
+        title: "Stromspeicher-Inspektion 2026",
+        publisher: "HTW Berlin och aquu",
+        url: "https://solar.htw-berlin.de/wp-content/uploads/HTW-aquu-Stromspeicher-Inspektion-2026.pdf"
+      },
+      {
+        title: "Installation av batterilager",
+        publisher: "Elsäkerhetsverket",
+        url: "https://www.elsakerhetsverket.se/privatpersoner/din-elanlaggning/bygga-och-renovera/installation-av-batterilager/"
+      },
+      {
+        title: "Kontrollera och underhåll ditt batterilager",
+        publisher: "Elsäkerhetsverket",
+        url: "https://www.elsakerhetsverket.se/privatpersoner/din-elanlaggning/bygga-och-renovera/installation-av-batterilager/kontrollera-och-underhall-ditt-batterilager/"
+      }
+    ],
+    related: [
+      "dimensionering",
+      "lfp-nmc-och-natriumjon",
+      "livslangd-och-cykler",
+      "verkningsgrad",
+      "vaxelriktare-hybrid-ac-dc"
+    ],
+    questions: [
+      "vad-kostar-solceller-med-batteri",
+      "hur-mycket-sparar-man-med-solceller-och-batteri"
+    ],
+    links: [
+      {
+        href: "/solcellsbatteri",
+        label: "Solcellsbatteri till villa – pris, storlek och grönt avdrag"
+      }
+    ],
+    updatedAt: "2026-12-21"
+  },
+  {
     slug: "sa-fungerar-ett-solcellsbatteri",
     group: "grunder",
     term: "Solcellsbatteri",
@@ -542,7 +674,8 @@ export const CONCEPTS: BatteryConcept[] = [
       "livslangd-och-cykler",
       "brandsakerhet-och-placering",
       "verkningsgrad",
-      "sa-fungerar-ett-solcellsbatteri"
+      "sa-fungerar-ett-solcellsbatteri",
+      "vilket-solcellsbatteri-ar-bast"
     ],
     questions: [
       "kan-solceller-borja-brinna",
@@ -671,7 +804,8 @@ export const CONCEPTS: BatteryConcept[] = [
       "verkningsgrad",
       "spotprisstyrning",
       "batteriets-intaktskallor",
-      "dimensionering"
+      "dimensionering",
+      "vilket-solcellsbatteri-ar-bast"
     ],
     questions: [
       "hur-lange-haller-solceller",
@@ -2099,7 +2233,8 @@ export const CONCEPTS: BatteryConcept[] = [
     questions: [
       "vad-kostar-solceller-med-batteri",
       "aterbetalningstid-solceller",
-      "lonar-sig-solceller"
+      "lonar-sig-solceller",
+      "hur-mycket-sparar-man-med-solceller-och-batteri"
     ],
     links: [
       {

@@ -81,6 +81,152 @@ export type NewsArticle = {
 
 export const NEWS: NewsArticle[] = [
   {
+    slug: "maste-man-betala-for-att-salja-solel-2027-inmatningsavgift",
+    status: "published",
+    title:
+      "Måste man betala för att sälja solel 2027? Undantaget slopas vid nyår – så gör Ellevio och Vattenfall",
+    excerpt:
+      "Måste man betala för att sälja solel 2027? Den 1 januari ersätts ellagen av den nya elmarknadslagen, och undantaget som har låtit villaägare med högst 63 ampere och 43,5 kilowatt mata in el utan avgift försvinner. Nätbolagen får då ta ut en inmatningsavgift, men Ellevio skriver i sina prislistor för 2027 att ingen avgift tas ut, och Vattenfall Eldistribution höjer ersättningen för nätnytta. Här är de nya reglerna för solceller 2027 och vad de betyder för kalkylen.",
+    category: "Energipolitik",
+    publishedAt: "2026-12-24",
+    updatedAt: "2026-12-24",
+    readTimeMin: 6,
+    image: {
+      src: "/news/maste-man-betala-for-att-salja-solel-2027-inmatningsavgift-grafik.jpg",
+      alt: "Grafik med ett gult trähus en snöig vinterkväll med solen nere vid horisonten, en elmätare på väggen, en pil mot elledningen för såld el, en snöskyffel och en kvarglömd pulka. Ett stapeldiagram visar ersättningen för nätnytta 2027 i öre per kilowattimme exklusive moms: Vattenfall Eldistribution 10,5 dygnet runt och Ellevio under låglasttid 6,90 på Västkusten, 5,90 i Västra Svealand, 4,20 i Stockholm och 3,20 i Dalarna–Södra Norrland. Nyckeltal: 1 januari upphävs undantaget för högst 63 ampere och 43,5 kilowatt, 0 kronor i inmatningsavgift hos Ellevio enligt prislistan för 2027, 10,5 öre per kWh i nätnytta hos Vattenfall Eldistribution och minst 15 dagars varsel innan en ny avgift får börja gälla",
+      credit: "Grafik: Optimera Energi · Källa: Energimarknadsinspektionen, Ellevio, Vattenfall Eldistribution",
+      creditUrl:
+        "https://ei.se/bransch/tariffer-nattariffer/fragor-och-svar-om-slopad-reduktion-av-natavgifter-for-smaskaliga-produktionsanlaggningar",
+    },
+    searchPhrases: [
+      "solceller nya regler 2027",
+      "betala för att sälja el solceller",
+      "inmatningsavgift solel",
+      "elmarknadslagen 2027",
+      "mikroproducent el nya regler",
+      "nätnytta ersättning",
+      "nätnytta vattenfall",
+      "nätnytta ellevio",
+    ],
+    sources: [
+      {
+        title: "Frågor och svar om slopad reduktion av nätavgifter för småskaliga produktionsanläggningar",
+        publisher: "Energimarknadsinspektionen",
+        url: "https://ei.se/bransch/tariffer-nattariffer/fragor-och-svar-om-slopad-reduktion-av-natavgifter-for-smaskaliga-produktionsanlaggningar",
+      },
+      {
+        title: "Elmarknadslag (2026:1281): 2 kap. 14 § om ersättning vid inmatning, 6 kap. 3 § om anslutning och 12 kap. 13 § om elleverantörens skyldighet att ta emot el",
+        publisher: "Sveriges riksdag",
+        url: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/elmarknadslag-20261281_sfs-2026-1281/",
+      },
+      {
+        title: "Mikroproduktion 16–25 A: ersättning för överskottsproduktion, gäller från 1 januari 2027 (PDF)",
+        publisher: "Ellevio",
+        url: "https://www.ellevio.se/globalassets/content/priserabonnemang-pdf/2027/produktion/prislista_mikro_16-25a_270101.pdf",
+      },
+      {
+        title: "Mikroproduktion 35–63 A: ersättning för överskottsproduktion, gäller från 1 januari 2027 (PDF)",
+        publisher: "Ellevio",
+        url: "https://www.ellevio.se/globalassets/content/priserabonnemang-pdf/2027/produktion/prislista_mikro_35-63a_270101.pdf",
+      },
+      {
+        title: "Ersättning för egenproducerad el 2026 och 2027",
+        publisher: "Vattenfall Eldistribution",
+        url: "https://www.vattenfalleldistribution.se/elnatsanslutning/anslut-elproduktion/ersattning-egen-el/",
+      },
+      {
+        title: "Egen elproduktion 2027, privat: gäller från 2027-01-01 (PDF)",
+        publisher: "Vattenfall Eldistribution",
+        url: "https://www.vattenfalleldistribution.se/globalassets/1.-privat/abonnemang-och-avgifter/om-avtal-och-avgifter/ersattning-och-avgifter-elproduktion/ersattning-egen-elproduktion-privat-2027-01-01.pdf",
+      },
+      {
+        title: "Mikroproduktion av förnybar el – privatbostad (ingen skattereduktion för el som levereras efter 2025)",
+        publisher: "Skatteverket",
+        url: "https://www.skatteverket.se/privat/fastigheterochbostad/mikroproduktionavfornybarel.4.12815e4f14a62bc048f41a7.html",
+      },
+    ],
+  },
+  {
+    slug: "elpris-januari-2027-terminer-prognos",
+    status: "published",
+    title:
+      "Vad blir elpriset i januari 2027? Terminerna pekar på 1,61 kronor i elområde 4 och 1,32 i elområde 3",
+    excerpt:
+      "Vad blir elpriset i januari 2027? Terminsmarknaden ger en fingervisning: vid stängningen den 18 december motsvarade januarikontrakten cirka 1,61 kronor per kilowattimme i elområde 4 och 1,32 kronor i elområde 3, exklusive moms och skatter. Det är en tredjedel respektive knappt en fjärdedel lägre än snittet hittills i december, men mer än i januari 2026. Här är prognosen för vintern, om elpriset kommer att gå ner under 2027 och vad det kan betyda för elräkningen.",
+    category: "Elpriser",
+    publishedAt: "2026-12-21",
+    updatedAt: "2026-12-21",
+    readTimeMin: 6,
+    image: {
+      src: "/news/elpris-januari-2027-terminer-prognos-grafik.jpg",
+      alt: "Grafik med ett rött trähus en snöig vinterkväll, en spark och en snöskyffel vid trappan, elstolpar och ett stapeldiagram över elpriset i kronor per kilowattimme exklusive moms och skatt: i elområde 3 1,08 kronor i januari 2026, 1,72 kronor 1–21 december 2026 och 1,32 kronor i terminspris för januari 2027, i elområde 4 1,13, 2,39 och 1,61 kronor. Nyckeltal: 1,61 och 1,32 kronor per kWh i januari i elområde 4 och 3 enligt terminen den 18 december, 1,02 kronor för helåret 2027 i elområde 4 och 2 miljarder kronor avsatta för ett möjligt elstöd första halvåret 2027",
+      credit: "Grafik: Optimera Energi · Källa: Euronext, Nord Pool, Riksbanken, Regeringen",
+      creditUrl: "https://live.euronext.com/en/product/commodities-futures/NSBM-DAMS/market-information",
+    },
+    searchPhrases: [
+      "vad blir elpriset i januari 2027",
+      "elpris januari 2027",
+      "prognos elpris januari 2027",
+      "elpris februari 2027",
+      "kommer elpriset gå ner",
+      "elpris prognos 2027",
+      "hur blir elpriset 2027",
+      "vad var elpriset i januari 2026",
+    ],
+    sources: [
+      {
+        title: "Nordic System Price Electricity Base Load Month Future: stängningskurser för januari–mars 2027 (18 december 2026)",
+        publisher: "Euronext",
+        url: "https://live.euronext.com/en/product/commodities-futures/NSBM-DAMS/market-information",
+      },
+      {
+        title: "Nordic EPAD Electricity Base Load Month Future, Malmö (elområde 4): stängningskurser för januari–mars 2027 (18 december 2026)",
+        publisher: "Euronext",
+        url: "https://live.euronext.com/en/product/commodities-futures/MABM-DAMS/market-information",
+      },
+      {
+        title: "Nordic EPAD Electricity Base Load Month Future, Stockholm (elområde 3): stängningskurser för januari–mars 2027 (18 december 2026)",
+        publisher: "Euronext",
+        url: "https://live.euronext.com/en/product/commodities-futures/STBM-DAMS/market-information",
+      },
+      {
+        title: "Nordic System Price Electricity Base Load Year Future: stängningskurs för 2027 (18 december 2026)",
+        publisher: "Euronext",
+        url: "https://live.euronext.com/en/product/commodities-futures/NSBY-DAMS/market-information",
+      },
+      {
+        title: "Nordic EPAD Electricity Base Load Year Future, Malmö (elområde 4): stängningskurs för 2027 (18 december 2026)",
+        publisher: "Euronext",
+        url: "https://live.euronext.com/en/product/commodities-futures/MABY-DAMS/market-information",
+      },
+      {
+        title: "Nordic EPAD Electricity Base Load Year Future, Stockholm (elområde 3): stängningskurs för 2027 (18 december 2026)",
+        publisher: "Euronext",
+        url: "https://live.euronext.com/en/product/commodities-futures/STBY-DAMS/market-information",
+      },
+      {
+        title: "Sök räntor och valutakurser: euro (EUR/SEK) 18 december 2026",
+        publisher: "Sveriges riksbank",
+        url: "https://www.riksbank.se/sv/statistik/rantor-och-valutakurser/sok-rantor-och-valutakurser/",
+      },
+      {
+        title: "Day-ahead-priser per elområde: kvarts-, månads- och årssnitt 2025–2026 (till och med 21 december 2026)",
+        publisher: "Nord Pool",
+        url: "https://data.nordpoolgroup.com/auction/day-ahead/prices?deliveryDate=2026-12-21&currency=SEK&aggregation=Monthly&deliveryAreas=SE3,SE4",
+      },
+      {
+        title: "Bixias vinterprognos: Dyr vinter väntar – elpriset nästan tre gånger högre i syd än i norr (17 november 2026)",
+        publisher: "Bixia",
+        url: "https://news.cision.com/se/bixia/r/bixias-vinterprognos--dyr-vinter-vantar---elpriset-nastan-tre-ganger-hogre-i-syd-an-i-norr,c4424996",
+      },
+      {
+        title: "Regeringen har beslutat om utbetalningarna av elstödet – med avsnittet Elstöd under 2027 (17 december 2026)",
+        publisher: "Regeringskansliet",
+        url: "https://www.regeringen.se/pressmeddelanden/2026/12/regeringen-har-beslutat-om-utbetalningarna-av-elstodet/",
+      },
+    ],
+  },
+  {
     slug: "nar-far-man-pengar-tillbaka-pa-elen-elstod-flaskhalsintakter",
     status: "published",
     title:
