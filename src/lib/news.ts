@@ -81,6 +81,71 @@ export type NewsArticle = {
 
 export const NEWS: NewsArticle[] = [
   {
+    slug: "vilka-laddboxar-forbjuds-1-januari-2027-iso-15118-20",
+    status: "published",
+    title:
+      "Vilka laddboxar förbjuds 1 januari? Ingen befintlig – men nya måste klara ISO 15118-20",
+    excerpt:
+      "Vilka laddboxar förbjuds 1 januari? Ingen laddbox som redan sitter på väggen behöver bytas. Men enligt en EU-förordning ska privata laddpunkter som installeras eller renoveras från och med den 1 januari 2027 klara kommunikationsstandarden EN ISO 15118-20:2022. Det stoppar flera äldre modeller, och för de nya hänger det på programuppdateringar. Här är de nya reglerna för laddbox 2027, vilka modeller som berörs och vad du ska kontrollera före installationen.",
+    category: "Marknad",
+    publishedAt: "2026-12-27",
+    updatedAt: "2026-12-27",
+    readTimeMin: 6,
+    image: {
+      src: "/news/vilka-laddboxar-forbjuds-1-januari-2027-iso-15118-20-grafik.jpg",
+      alt: "Grafik med ett blågrått trähus en snöig vinterkväll, en laddbox utan märke på gaveln med laddkabel till en vit elbil på uppfarten, en snöskyffel och en kvarglömd pulka. En panel visar hur kravet gäller enligt EU-förordning 2025/656: laddbox installerad före 1 januari 2027 får användas som vanligt, ny eller renoverad från 1 januari måste klara EN ISO 15118-20:2022, kravet gäller privata laddboxar i läge 3 och 4 och elbilen behöver inte stödja standarden. Nyckeltal: 1 januari 2027, ISO 15118-20, inget byte för laddboxar som redan sitter på väggen och installationsdatumet avgör, inte köpdatumet",
+      credit: "Grafik: Optimera Energi · Källa: EU:s förordning 2025/656, Zaptec, Easee",
+      creditUrl: "https://eur-lex.europa.eu/eli/reg_del/2025/656/oj/swe",
+    },
+    searchPhrases: [
+      "vilka laddboxar förbjuds 1 januari",
+      "nya regler laddbox 2027",
+      "laddbox förbjuden",
+      "iso 15118-20 laddbox",
+      "iso 15118-20 zaptec go 2",
+      "laddbox regler 2027",
+      "laddbox afir",
+      "laddbox nya krav",
+    ],
+    sources: [
+      {
+        title: "Kommissionens delegerade förordning (EU) 2025/656 om ändring av förordning (EU) 2023/1804 – bilaga II punkt 2.1.3 om privata laddningspunkter (EUT L, 18.6.2025)",
+        publisher: "Europeiska unionen",
+        url: "https://eur-lex.europa.eu/eli/reg_del/2025/656/oj/swe",
+      },
+      {
+        title: "Förordning (EU) 2023/1804 om utbyggnad av infrastrukturen för alternativa drivmedel (AFIR)",
+        publisher: "Europeiska unionen",
+        url: "https://eur-lex.europa.eu/eli/reg/2023/1804/oj/swe",
+      },
+      {
+        title: "AFIR compliance 2027: Zaptec Pro and Zaptec Go 2",
+        publisher: "Zaptec",
+        url: "https://help.zaptec.com/product-information/afir-compliance-2027-zaptec-pro-and-zaptec-go-2",
+      },
+      {
+        title: "AFIR and ISO 15118-20: what the 2027 EU requirement means for Easee chargers",
+        publisher: "Easee",
+        url: "https://support.easee.com/hc/en-gb/articles/52240202900113-AFIR-and-ISO-15118-20-The-new-EU-requirement-for-bidirectional-charging-and-what-it-means-for-your-Easee-charger",
+      },
+      {
+        title: "Easee streamlines its EU charger range to two products, ending the guessing game on AFIR and ISO 15118 (23 september 2026)",
+        publisher: "Easee",
+        url: "https://easee.com/en/2026/09/easee-streamlines-its-eu-charger-range-to-two-products-ending-the-guessing-game-on-afir-and-iso-15118/",
+      },
+      {
+        title: "Nya krav på laddboxar – äldre modeller säljs fortfarande (9 december 2026)",
+        publisher: "Vi Bilägare",
+        url: "https://www.vibilagare.se/nyheter/nya-krav-pa-laddboxar-aldre-modeller-saljs-fortfarande",
+      },
+      {
+        title: "EU:s stopp – då förbjuds de billigaste laddstationerna (15 september 2026)",
+        publisher: "Dagens PS",
+        url: "https://www.dagensps.se/motor/eus-stopp-da-forbjuds-de-billigaste-laddstationerna/",
+      },
+    ],
+  },
+  {
     slug: "maste-man-betala-for-att-salja-solel-2027-inmatningsavgift",
     status: "published",
     title:

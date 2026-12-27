@@ -38,6 +38,83 @@ export type NewsContent = {
 };
 
 const CONTENT: Record<string, NewsContent> = {
+  "vilka-laddboxar-forbjuds-1-januari-2027-iso-15118-20": {
+    tldr: [
+      "Zaptec Go 2 klarar kravet när en gratis programuppdatering har aktiverat ISO 15118-20, enligt Zaptec. Den äldre Zaptec Go saknar stöd och ska inte väljas till en ny installation.",
+      "Easee säljer från nyår bara Charge Max och Charge Pro i EU. Charge Up och Charge Core kan inte uppgraderas till kravet och fasas ut senast 31 december.",
+      "Det är installationsdatumet som räknas, inte köpdatumet. Funktionen ska finnas i programvaran när laddboxen sätts upp, skriver Easee.",
+    ],
+    sections: [
+      {
+        h2: "Vilka laddboxar förbjuds 1 januari?",
+        body: [
+          "Ingen laddbox blir förbjuden att använda. Kravet gäller laddpunkter som installeras eller renoveras från och med den 1 januari 2027. Enligt EU:s delegerade förordning 2025/656, som ändrar förordningen om infrastruktur för alternativa drivmedel (AFIR), ska privata laddpunkter då klara standarden EN ISO 15118-20:2022 för laddningsläge 3 eller 4. Läge 3 är en vanlig fast monterad laddbox för växelström.",
+          "Det betyder att modeller utan stöd för standarden inte ska installeras som nya efter nyår, även om de finns kvar i butik. Flera e-handlare säljer fortfarande äldre varianter utan att informera om att de inte får installeras efter årsskiftet, enligt Vi Bilägare.",
+          "– Det som räknas är när laddboxen installeras, inte när den köptes. Köper du en box nu i december och elektrikern kommer först i januari måste den klara de nya kraven, säger Hugo Flygare, marknadschef på Elbilsvaruhuset, till Vi Bilägare.",
+        ],
+      },
+      {
+        h2: "Vad är ISO 15118-20 för en laddbox?",
+        body: [
+          "ISO 15118 är en standard för digital kommunikation mellan elbilen och laddpunkten genom laddkabeln. ISO 15118-20 är den nyare versionen. Den ger starkare säkerhet och gör plats för funktioner som dubbelriktad laddning och Plug & Charge, enligt Easee.",
+          "Kravet gäller laddpunkten, inte bilen. Bilen behöver inte stödja standarden, och du kopplar in och laddar på samma sätt som i dag. Stödjer bilen inte ISO 15118 använder laddboxen den grundläggande laddmetod som elbilar använder nu, skriver Easee.",
+          "Att en laddbox klarar standarden betyder inte att den kan skicka tillbaka el till huset eller nätet. Det kräver att bilen stödjer det, att någon erbjuder en tjänst för det och att reglerna och elinstallationen tillåter det, enligt Easee. Funktionerna är inte obligatoriska enligt AFIR.",
+        ],
+      },
+      {
+        h2: "Klarar Zaptec Go 2 och Easees laddboxar kravet?",
+        body: [
+          "Zaptec Go 2 klarar kravet när en firmwareuppdatering har aktiverat ISO 15118-20, enligt Zaptec. Det gäller alla varianter av Go 2 och alla varianter av Zaptec Pro sedan 2021. Uppdateringen är gratis och ingen hårdvara behöver bytas. Zaptec uppmanar den som planerar en ny installation att kontrollera utrullningen av firmware innan laddboxen installeras.",
+          "Den äldre Zaptec Go saknar stöd för den nya standarden. Den får användas om den redan är installerad, men till en ny installation eller en renovering som omfattas av kravet ska man välja Go 2 i stället, skriver Zaptec.",
+          "Easee säljer från den 1 januari 2027 bara två laddboxar i EU: Charge Max för villor och Charge Pro för flerbostadshus, arbetsplatser och kommersiella platser. Båda har hårdvaran för ISO 15118. Easee räknar med programvara och testresultat för ISO 15118-20 den 1 januari 2027, och att uppdateringen kan skickas ut över nätet under 2027.",
+          "Charge Up och Charge Core konstruerades innan kraven fanns och kan inte uppgraderas till dem, skriver Easee. Båda fasas ut i EU senast den 31 december 2026, och sista beställningsdag var den 31 oktober. Redan installerade exemplar behöver inte bytas och omfattas av Easees garanti och service.",
+        ],
+      },
+      {
+        h2: "Måste jag byta min laddbox?",
+        body: [
+          "Nej. Har du redan en laddbox behöver du inte göra något. Laddpunkter som har installerats före den 1 januari 2027 behöver inte uppgraderas eller bytas på grund av kravet, enligt både Zaptec och Easee.",
+          "Köper du en laddbox nu men installerar den efter nyår gäller de nya kraven. Easee skriver dessutom att funktionen måste finnas i laddboxens programvara när den installeras – rätt hårdvara räcker inte. Byter du ut en laddbox efter nyår är den nya en nyinstallation och ska klara kravet. Förordningen omfattar också laddpunkter som renoveras.",
+        ],
+      },
+      {
+        h2: "Vad betyder det för din kalkyl?",
+        body: [
+          "Har du redan en laddbox ändras ingenting. Planerar du att installera en i början av 2027, se till att modellen stöder EN ISO 15118-20:2022 och att den programvara som krävs finns när elektrikern sätter upp den. Fråga installatören och kontrollera tillverkarens besked, eftersom stödet för ISO 15118-20 kommer genom programuppdateringar som rullas ut efter hand.",
+          "Var försiktig med reapriser på äldre modeller. Flera e-handlare säljer fortfarande modeller som inte får installeras efter nyår, enligt Vi Bilägare, och en branschföreträdare som finska Tekniikan Maailma har talat med bedömer att de enklaste laddarna kan försvinna från marknaden, skriver Dagens PS. Hinner elektrikern installera laddboxen före nyår gäller de gamla reglerna, eftersom det är installationsdatumet som avgör.",
+        ],
+        bullets: [
+          "Nya regler för laddbox 2027: nya och renoverade privata laddpunkter ska klara EN ISO 15118-20:2022 från den 1 januari.",
+          "Redan installerade laddboxar: behöver inte bytas eller uppgraderas.",
+          "Zaptec Go 2: klarar kravet med en gratis programuppdatering. Äldre Zaptec Go: inte för nya installationer.",
+          "Easee: Charge Max och Charge Pro säljs i EU från nyår. Charge Up och Charge Core fasas ut.",
+          "Installationsdatumet avgör, inte köpdatumet.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Vilka laddboxar förbjuds 1 januari?",
+        a: "Ingen laddbox som redan är installerad förbjuds. Från den 1 januari 2027 ska nya och renoverade privata laddpunkter klara standarden EN ISO 15118-20:2022, så modeller utan stöd ska inte installeras som nya. Det gäller till exempel den äldre Zaptec Go och Easee Charge Up och Charge Core, enligt tillverkarna.",
+      },
+      {
+        q: "Måste jag byta min laddbox 2027?",
+        a: "Nej. Kravet gäller bara laddpunkter som installeras eller renoveras från och med den 1 januari 2027. En laddbox som redan sitter på väggen får användas som vanligt, enligt både Zaptec och Easee.",
+      },
+      {
+        q: "Klarar Zaptec Go 2 ISO 15118-20?",
+        a: "Ja, enligt Zaptec, när en firmwareuppdatering har aktiverat ISO 15118-20. Det gäller alla varianter, uppdateringen är gratis och ingen hårdvara behöver bytas. Zaptec uppmanar den som ska installera att kontrollera utrullningen av firmware före installationen.",
+      },
+      {
+        q: "Vad kräver AFIR av en laddbox?",
+        a: "AFIR är EU:s förordning om infrastruktur för alternativa drivmedel. En ändring från 2025 kräver att privata laddpunkter som installeras eller renoveras från och med den 1 januari 2027 klarar EN ISO 15118-20:2022 för laddningsläge 3 eller 4. Kravet gäller laddpunkten, inte bilen.",
+      },
+      {
+        q: "Gäller köpdatum eller installationsdatum?",
+        a: "Installationsdatumet. En laddbox som köps i december men installeras i januari måste klara de nya kraven, och enligt Easee ska funktionen då finnas i programvaran. Installeras den före nyår gäller de gamla reglerna.",
+      },
+    ],
+  },
   "maste-man-betala-for-att-salja-solel-2027-inmatningsavgift": {
     tldr: [
       "Ei bedömer att merkostnaden kan bli begränsad för en villa som har samma säkring för inmatning och uttag. Större påslag kan bli aktuellt för den som har en större separat produktionssäkring.",
