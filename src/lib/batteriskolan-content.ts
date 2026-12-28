@@ -499,7 +499,7 @@ export const CONCEPTS: BatteryConcept[] = [
       },
       {
         q: "Hur många kWh har ett solcellsbatteri?",
-        a: "Svensk Solenergis riktlinje utgår från att villabatterier i huvudsak ligger på omkring 5–20 kWh. Optimera Energi dimensionerar ofta större batterier till hus med elvärme och hög förbrukning."
+        a: "Det varierar. I HTW Berlins test 2026 hade de åtta namngivna hembatterierna mellan 6,6 och 15,0 kWh användbar kapacitet. Modulära batterier kan bli betydligt större, till exempel upp till 98,28 kWh för Fox ESS CQ7. Optimera Energi dimensionerar ofta större batterier till hus med elvärme och hög förbrukning."
       }
     ],
     searchPhrases: [
@@ -536,9 +536,9 @@ export const CONCEPTS: BatteryConcept[] = [
         url: "https://solar.huawei.com/admin/asset/v1/pro/view/7fa828aede004fb1b1658929a49d6242.pdf"
       },
       {
-        title: "Riktlinje för brandskydd av stationära batterier (SSE.R8)",
-        publisher: "Svensk Solenergi",
-        url: "https://svensksolenergi.se/ny-riktlinje-for-brandskydd-av-batterilager/"
+        title: "CQ7 Datenblatt (V1.1, juni 2026)",
+        publisher: "Fox ESS",
+        url: "https://de.fox-ess.com/Public/Uploads/uploadfile/files/20260602/DECQ7DatasheetV1.120260602.pdf"
       }
     ],
     related: [
