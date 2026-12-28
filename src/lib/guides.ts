@@ -46,6 +46,43 @@ export type Guide = {
 
 export const GUIDES: Guide[] = [
   {
+    slug: "nya-regler-varmepumpar-2027",
+    status: "published",
+    title: "Vilka nya regler gäller för värmepumpar 2027?",
+    excerpt:
+      "Från 1 januari 2027 får nya luft-vattenvärmepumpar upp till 12 kW inte ha köldmedier med GWP 150 eller mer. Så påverkas luft-vatten, luft-luft och din befintliga pump.",
+    category: "Värmepump",
+    publishedAt: "2026-12-28",
+    updatedAt: "2026-12-28",
+    readTimeMin: 6,
+    searchPhrases: [
+      "nya regler värmepumpar 2027",
+      "nya regler värmepump 2027",
+      "nya regler luftvärmepump",
+      "r32 förbud",
+      "nytt köldmedium värmepump",
+      "luft vatten värmepump propan",
+    ],
+    services: ["vaermepumpar"],
+    sources: [
+      {
+        title: "Förordning (EU) 2024/573 om fluorerade växthusgaser – bilaga IV, förbud mot utsläppande på marknaden",
+        publisher: "Europeiska unionen",
+        url: "https://eur-lex.europa.eu/eli/reg/2024/573/oj/swe",
+      },
+      {
+        title: "Kort om reglerna om växthusgaser",
+        publisher: "Kemikalieinspektionen",
+        url: "https://www.kemi.se/lagar-och-regler/lagstiftningar-inom-kemikalieomradet/eu-gemensam-lagstiftning/fluorerade-vaxthusgaser/kort-om-reglerna-om-vaxthusgaser",
+      },
+      {
+        title: "Begrepp och definitioner – fluorerade växthusgaser",
+        publisher: "Naturvårdsverket",
+        url: "https://www.naturvardsverket.se/vagledning-och-stod/kemikalier/fluorerade-vaxthusgaser/begrepp-och-definitioner/",
+      },
+    ],
+  },
+  {
     slug: "luft-vattenvarmepump-vinter",
     status: "published",
     title: "Hur kallt klarar en luft-vattenvärmepump – och fungerar den på vintern?",

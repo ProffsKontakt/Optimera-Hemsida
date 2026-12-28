@@ -3657,6 +3657,7 @@ export const QUESTIONS: SolarQuestion[] = [
       "vad-kostar-solceller-med-batteri"
     ],
     concepts: [
+      "minuspris-pa-el",
       "spotprisstyrning",
       "kvartspris",
       "sjalvforbrukning"
@@ -3793,6 +3794,12 @@ export const QUESTIONS: SolarQuestion[] = [
         paragraphs: [
           "Skattereduktionen för mikroproduktion, 60 öre per inmatad kWh, gällde el som matades in till och med den 31 december 2025. För el som matas in från 2026 finns ingen reduktion, vilket märks första gången i deklarationen 2027."
         ]
+      },
+      {
+        h2: "Vad gäller för solceller och skatt 2027?",
+        paragraphs: [
+          "Ersättningen för såld el deklareras som förut, och schablonavdraget på 40 000 kronor per år och privatbostad finns kvar. Solel från anläggningar under 500 kW är fortfarande fri från energiskatt. Installerar du solceller 2027 ger arbete och material grönt avdrag på 15 procent, enligt Skatteverkets regler."
+        ]
       }
     ],
     searchPhrases: [
@@ -3801,7 +3808,9 @@ export const QUESTIONS: SolarQuestion[] = [
       "skattereduktion solel",
       "skattereduktion såld solel",
       "skattereduktion solel 2026",
-      "skattereduktion solceller 60 öre"
+      "skattereduktion solceller 60 öre",
+      "solceller skatt 2027",
+      "skatt på solel 2027"
     ],
     sources: [
       {
@@ -3813,6 +3822,11 @@ export const QUESTIONS: SolarQuestion[] = [
         title: "Ersättning för frekvensreglering",
         publisher: "Skatteverket",
         url: "https://www.skatteverket.se/privat/fastigheterochbostad/inkomsterfranbostad/ersattningforfrekvensreglering.4.17b07b1e194a69bf2769d7.html"
+      },
+      {
+        title: "Så fungerar skattereduktionen för grön teknik",
+        publisher: "Skatteverket",
+        url: "https://www.skatteverket.se/privat/fastigheterochbostad/gronteknik/safungerarskattereduktionenforgronteknik.4.676f4884175c97df4192870.html"
       }
     ],
     related: [
@@ -3831,7 +3845,7 @@ export const QUESTIONS: SolarQuestion[] = [
         label: "Guide: Grönt avdrag 2026"
       }
     ],
-    updatedAt: "2026-10-19"
+    updatedAt: "2026-12-28"
   },
   {
     slug: "maste-man-salja-elen",

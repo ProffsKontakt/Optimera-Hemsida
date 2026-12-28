@@ -34,6 +34,79 @@ export type GuideContent = {
 };
 
 export const GUIDE_CONTENT: Record<string, GuideContent> = {
+  "nya-regler-varmepumpar-2027": {
+    answer:
+      "Från 1 januari 2027 får nya luft-vattenvärmepumpar på upp till 12 kW, både monoblock och split, inte släppas ut på EU-marknaden om köldmediet har ett GWP-värde på 150 eller mer, enligt EU:s f-gasförordning. Samma gräns gäller andra fristående värmepumpar på upp till 50 kW. Det stoppar till exempel köldmediet R32, som har GWP 675, i de produkterna. För delade luft-luftvärmepumpar kommer gränsen 2029. Redan installerade värmepumpar berörs inte.",
+    keyFacts: [
+      { label: "Luft-vatten upp till 12 kW (2027)", value: "Monoblock och split: inga nya med köldmedium med GWP 150 eller mer från 1 januari 2027" },
+      { label: "Fristående värmepumpar (2027)", value: "Upp till 12 kW och 12–50 kW: samma gräns från 1 januari 2027" },
+      { label: "Luft-luft split upp till 12 kW", value: "GWP 150 eller mer förbjuds från 1 januari 2029, alla f-gaser från 1 januari 2035" },
+      { label: "Köldmedier", value: "R32 har GWP 675 och propan (R290) GWP 0,02 enligt förordningen" },
+      { label: "Lager", value: "Lagligt utsläppta produkter får levereras vidare i ett år efter förbudsdatumet" },
+      { label: "Befintlig värmepump", value: "Berörs inte – förbuden gäller nya produkter som släpps ut på marknaden" },
+    ],
+    sections: [
+      {
+        h2: "Vilka nya regler gäller för värmepumpar 2027?",
+        body: [
+          "Från 1 januari 2027 får nya luft-vattenvärmepumpar och fristående värmepumpar inte släppas ut på EU-marknaden om de innehåller fluorerade växthusgaser, f-gaser, med ett GWP-värde på 150 eller mer. Det står i bilaga IV till EU:s f-gasförordning (EU) 2024/573, som har tillämpats sedan den 11 mars 2024.",
+          "GWP står för global uppvärmningspotential. Den anger hur mycket ett kilo av en gas värmer klimatet jämfört med ett kilo koldioxid under 100 år. Ju lägre värde, desto mindre klimatpåverkan om köldmediet läcker ut.",
+        ],
+        bullets: [
+          "Delade luft-vattensystem (split) på upp till 12 kW: GWP 150 eller mer förbjuds från 1 januari 2027.",
+          "Fristående värmepumpar, som monoblock, på upp till 12 kW: GWP 150 eller mer förbjuds från 1 januari 2027, och alla f-gaser från 1 januari 2032.",
+          "Fristående värmepumpar på mer än 12 kW men högst 50 kW: GWP 150 eller mer förbjuds från 1 januari 2027.",
+          "Undantag finns om säkerhetskrav på platsen inte tillåter köldmedier med lägre GWP. Då är gränsen för fristående värmepumpar GWP 750.",
+        ],
+      },
+      {
+        h2: "Vad räknas som en fristående värmepump?",
+        body: [
+          "En fristående värmepump är enligt förordningen ett komplett fabrikstillverkat system där inga delar som innehåller gas ansluts på plats. En monoblock-luftvattenvärmepump, där hela köldmediekretsen sitter i utedelen, är ett sådant system. I ett delat system, en split, kopplas köldmediebärande delar ihop på plats.",
+          "Även en frånluftsvärmepump räknas som fristående om hela köldmediekretsen är fabrikstillverkad och inga gasförande delar ansluts vid installationen. Är du osäker, fråga leverantören vilket köldmedium pumpen har och vilket GWP-värde det har.",
+        ],
+      },
+      {
+        h2: "Gäller de nya reglerna luftvärmepumpar, alltså luft-luft?",
+        body: [
+          "Inte 2027. För delade luft-luftsystem på upp till 12 kW, den vanliga luftvärmepumpen med en innedel och en utedel, förbjuds köldmedier med GWP 150 eller mer från 1 januari 2029. Från 1 januari 2035 förbjuds alla f-gaser i delade system på upp till 12 kW.",
+          "För större delade system, över 12 kW, gäller GWP 750 eller mer från 1 januari 2029 och GWP 150 eller mer från 1 januari 2033. Undantag finns om säkerhetskrav på platsen kräver det.",
+        ],
+      },
+      {
+        h2: "Blir R32 förbjudet, och vilket nytt köldmedium används i värmepumpar?",
+        body: [
+          "R32 förbjuds inte som ämne, men det får inte användas i nya produkter som omfattas av förbuden. R32, som i förordningen heter HFC-32, har GWP 675 och ligger alltså över gränsen 150. Det betyder att nya luft-vattenvärmepumpar och fristående värmepumpar inte kan släppas ut med R32 från 2027, medan nya delade luft-luftvärmepumpar får ha R32 till och med 2028.",
+          "Propan, med beteckningen R290, är inte en f-gas och har GWP 0,02 enligt förordningen. Det är ett exempel på ett köldmedium som klarar gränsen, och det finns redan luft-vattenvärmepumpar med propan. Förordningen anger bara gränsvärdena, inte vilket köldmedium tillverkarna ska välja.",
+        ],
+      },
+      {
+        h2: "Måste jag byta min värmepump?",
+        body: [
+          "Nej. Förbuden i bilaga IV gäller utsläppande på marknaden, alltså när en produkt för första gången tillhandahålls i EU, enligt Naturvårdsverket. En värmepump som redan är installerad får du fortsätta använda.",
+          "Utrustning som lagligt släppts ut på marknaden före ett förbudsdatum får dessutom levereras vidare under ett år från förbudsdatumet, om det kan visas att den släpptes ut lagligt, enligt Kemikalieinspektionen. Det kan alltså finnas luft-vattenvärmepumpar med R32 kvar till försäljning under 2027. Kemikalieinspektionen är marknadskontrollmyndighet för reglerna.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Vilka nya regler gäller för värmepumpar 2027?",
+        a: "Från 1 januari 2027 får nya luft-vattenvärmepumpar på upp till 12 kW och fristående värmepumpar på upp till 50 kW inte släppas ut på EU-marknaden med köldmedier som har GWP 150 eller mer, enligt EU:s f-gasförordning. Befintliga värmepumpar berörs inte.",
+      },
+      {
+        q: "Är R32 förbjudet i värmepumpar?",
+        a: "Inte som ämne, men R32 har GWP 675 och får därför inte finnas i nya luft-vattenvärmepumpar på upp till 12 kW eller fristående värmepumpar som släpps ut från 2027. I nya delade luft-luftvärmepumpar på upp till 12 kW förbjuds R32 från 1 januari 2029.",
+      },
+      {
+        q: "Blir luftvärmepumpar förbjudna?",
+        a: "Nej. Delade luft-luftvärmepumpar på upp till 12 kW får inte ha köldmedier med GWP 150 eller mer från 2029 och inga f-gaser alls från 2035. Pumparna får fortfarande säljas med köldmedier som klarar kraven, och redan installerade pumpar får användas.",
+      },
+      {
+        q: "Får man köpa en luft-vattenvärmepump med R32 under 2027?",
+        a: "Det kan gå. Utrustning som lagligt släppts ut på marknaden före förbudsdatumet får levereras vidare under ett år från förbudsdatumet, om det kan visas att den släpptes ut lagligt, enligt Kemikalieinspektionen.",
+      },
+    ],
+  },
   "luft-vattenvarmepump-vinter": {
     answer: "En luft-vattenvärmepump värmer huset även vid minusgrader, men effekten och verkningsgraden sjunker när det blir riktigt kallt. I södra och mellersta Sverige fungerar den bra året om, eftersom det sällan blir kallare än −20 °C. Under −25 °C kan pumpen stanna, enligt ett faktablad för kommunernas energi- och klimatrådgivare (2022). De kallaste dagarna hjälper elpatronen till. Luft-vatten har ett SCOP på 3,0–4,5, enligt energi- och klimatrådgivningen 2025.",
     keyFacts: [

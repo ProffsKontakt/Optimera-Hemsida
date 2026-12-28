@@ -7,6 +7,154 @@ import type { BatteryConcept } from "./kb-types";
  */
 export const CONCEPTS: BatteryConcept[] = [
   {
+    slug: "minuspris-pa-el",
+    group: "ekonomi",
+    term: "Minuspris på el",
+    title: "Minuspris på el: får man betalt för att använda el?",
+    description: "Vid minuspris är spotpriset under noll, men energiskatt, nätavgift och moms betalar du ändå. Så ofta var elpriset negativt 2026 och så tar du vara på det.",
+    shortAnswer: "Minuspris betyder att spotpriset på elbörsen är under noll. Du får ändå inte betalt för att använda el, eftersom energiskatt, nätavgift och moms tillkommer. Under 2026 var det lägsta spotpriset cirka −17 öre/kWh, medan energiskatten var 36 öre. Med kvartspris blir elen däremot mycket billig de timmarna.",
+    sections: [
+      {
+        h2: "Vad innebär minuspris på el?",
+        paragraphs: [
+          "Minuspris, eller negativt elpris, betyder att spotpriset på elbörsen är under noll för en viss kvart. Det händer när det finns mer el än vad som behövs. El kan inte lagras i nätet, utan produktion och förbrukning måste hela tiden vara i balans, förklarar Svenska kraftnät.",
+          "En del producenter fortsätter ändå att producera, till exempel för att de har avtal som ger betalt för varje kilowattimme oavsett börspriset. Enligt Svenska kraftnät inträffar minuspriser framför allt nätter med låg förbrukning och soliga eftermiddagar när solcellerna producerar mycket."
+        ]
+      },
+      {
+        h2: "Får man betalt när elpriset är negativt?",
+        paragraphs: [
+          "Bara för själva elpriset. Energiskatten var 36,0 öre/kWh under 2026 och är 36,2 öre/kWh från den 1 januari 2027, enligt Skatteverket. Till det kommer elnätsbolagets överföringsavgift och 25 procents moms. Det lägsta spotpriset 2026 var −15,7 öre/kWh i SE3 och −16,9 öre/kWh i SE4, söndagen den 24 maj. Det räckte inte ens för att väga upp energiskatten.",
+          "Ditt elavtal avgör hur mycket du märker av minuspriset. Med kvartspris betalar du elbörsens pris för varje kvart plus påslag och moms, och du kan sänka kostnaden genom att flytta förbrukning till billiga kvartar, enligt Ei. Med månadspris kan du bara påverka kostnaden genom att använda mindre el, och med fast pris är priset bestämt för hela avtalsperioden."
+        ]
+      },
+      {
+        h2: "Hur ofta är elpriset negativt?",
+        paragraphs: [
+          "Under 2025 var spotpriset negativt i 345 timmar i SE3 och 374 timmar i SE4, enligt Energiföretagen. Under 2026 blev det knappt en tredjedel så många: 103 timmar i SE3 och 109 timmar i SE4 till och med den 28 december, enligt vår beräkning på elbörsens dagen före-priser.",
+          "Ungefär sex av tio negativa kvartar i SE3 inföll under april–juni, och drygt hälften mellan klockan 11 och 16. SE3 och SE4 hänger ihop med Tyskland, där det finns mycket solel, och därför blir det oftare minuspris mitt på dagen, enligt Vattenfall. De flesta negativa elpriser är små: hälften låg mindre än 1 öre/kWh under noll."
+        ]
+      },
+      {
+        h2: "Hur tar man vara på minuspriser?",
+        paragraphs: [
+          "Så tar du vara på de billiga kvartarna:"
+        ],
+        bullets: [
+          "Välj ett elavtal med kvartspris. Med fast pris eller månadspris syns minuspriset inte direkt på elräkningen.",
+          "Styr elbilsladdningen efter spotpriset.",
+          "Låt batteriet ladda från nätet när priset är negativt och använd elen när den är dyr.",
+          "Har du solceller: använd eller lagra solelen i stället för att sälja den. Vid minuspris får den som säljer el i regel betala för att leverera."
+        ]
+      }
+    ],
+    example: {
+      title: "Exempel: ladda elbilen natten till 27 december 2026",
+      lines: [
+        "Spotpris i SE3 klockan 00–04: i snitt −3,9 öre/kWh. Med ett påslag på 4 öre blir elhandelspriset ungefär 0 öre/kWh.",
+        "Energiskatt 36,0 öre/kWh och överföringsavgift 35,6 öre/kWh (Vattenfall Eldistribution, enkeltariff 2026, 44,5 öre med moms).",
+        "Totalt 71,7 öre/kWh, eller cirka 90 öre/kWh med moms. 30 kWh kostar cirka 27 kr.",
+        "Samma laddning natten till söndagen den 20 december, när spotpriset var 141,3 öre/kWh: cirka 271 öre/kWh med moms, alltså cirka 81 kr.",
+        "Minuspriset sparade cirka 54 kr, men elen var inte gratis. För att få betalt hade spotpriset behövt ligga under cirka −76 öre/kWh."
+      ],
+      note: "Antaganden: kvartsprisavtal med 4 öre/kWh i påslag exklusive moms, 30 kWh laddning jämnt fördelad klockan 00–04, Nord Pools dagen före-priser för SE3 och 25 procents moms. Fasta avgifter är inte med. Andra elnätsbolag har andra överföringsavgifter."
+    },
+    misconceptions: [
+      {
+        myth: "Vid minuspris får man betalt för att använda el.",
+        fact: "Bara för spotpriset. Energiskatt, överföringsavgift och moms betalar du ändå. Under 2026 var det lägsta spotpriset i SE3 och SE4 cirka −17 öre/kWh, alltså mindre än energiskatten på 36 öre."
+      },
+      {
+        myth: "Minuspriserna blir fler för varje år.",
+        fact: "Inte i SE3 och SE4 under 2026. Där var de negativa timmarna knappt en tredjedel så många som 2025."
+      }
+    ],
+    faq: [
+      {
+        q: "Vad händer när elpriset är negativt?",
+        a: "Den som säljer el får betala för att leverera, och den som köper el med kvartspris betalar mindre än vanligt. Svenska kraftnät kan också behöva aktivera bud på balansmarknaderna för att reglera ned systemet och hålla balansen."
+      },
+      {
+        q: "Hur mycket kostar elen när spotpriset är negativt?",
+        a: "Fortfarande en hel del. I vårt exempel kostade elen cirka 90 öre/kWh med moms natten till den 27 december 2026, trots ett spotpris på −3,9 öre. Nästan hela kostnaden var skatt, överföringsavgift och moms."
+      },
+      {
+        q: "Kan elpriset bli negativt på vintern?",
+        a: "Ja, men det är ovanligt. I SE3 var priset aldrig negativt under januari, februari eller november 2026. Natten efter annandag jul var spotpriset däremot negativt i ungefär tolv timmar i SE3 och fjorton timmar i SE4."
+      },
+      {
+        q: "Ska man ladda batteriet när elpriset är negativt?",
+        a: "Ja, om batteriet har plats och elen kan användas senare när priset är högre. Skatt och överföringsavgift betalar du ändå, så vinsten är prisskillnaden minus förlusterna i batteriet. Med solceller är det oftast bättre att lagra solelen än att sälja den vid minuspris."
+      }
+    ],
+    searchPhrases: [
+      "minuspris el",
+      "vad innebär minuspris el",
+      "negativt elpris får man betalt",
+      "vad händer när elpriset är negativt",
+      "negativa elpriser 2026"
+    ],
+    sources: [
+      {
+        title: "”Minuspriser kan vara en utmaning”",
+        publisher: "Svenska kraftnät",
+        url: "https://www.svk.se/press-och-nyheter/temasidor/tema-elmarknad-och-elpriser/minuspriser-kan-vara-en-utmaning/"
+      },
+      {
+        title: "7 fakta om elåret 2025 (negativa timmar per elområde)",
+        publisher: "Energiföretagen Sverige (tidningen Energi)",
+        url: "https://www.energi.se/artiklar/2026/januari-2026/7-fakta-om-elaret-2025/"
+      },
+      {
+        title: "Skatt på el (skattesatser 2026 och 2027)",
+        publisher: "Skatteverket",
+        url: "https://www.skatteverket.se/foretag/skatterochavdrag/punktskatter/energiskatter/skattpael"
+      },
+      {
+        title: "Elhandelsavtal med kvartspris",
+        publisher: "Energimarknadsinspektionen",
+        url: "https://ei.se/konsument/anvand-el-smartare/elhandelsavtal-med-kvartspris"
+      },
+      {
+        title: "Säkringsabonnemang 2026, privat (prislista)",
+        publisher: "Vattenfall Eldistribution",
+        url: "https://www.vattenfalleldistribution.se/globalassets/1.-privat/abonnemang-och-avgifter/om-avtal-och-avgifter/elnatsavgifter/sakringsabonnemang/prislista-sakringsabonnemang-privat-2026-01-01.pdf"
+      },
+      {
+        title: "Så undviker du att sälja din egenproducerade el till minuspriser",
+        publisher: "Vattenfall",
+        url: "https://www.vattenfall.se/fokus/tips-rad/mikroproduktion-vid-minuspriser/"
+      },
+      {
+        title: "Dagen före-priser 20 och 27 december 2026 (SE3, SE4)",
+        publisher: "Nord Pool",
+        url: "https://data.nordpoolgroup.com/auction/day-ahead/prices?deliveryDate=2026-12-27&currency=SEK&aggregation=DeliveryPeriod&deliveryAreas=SE3,SE4"
+      },
+      {
+        title: "Day-ahead prices (dagen före-priser per kvart 2025–2026, SE3 och SE4)",
+        publisher: "Energinet, Energi Data Service",
+        url: "https://www.energidataservice.dk/tso-electricity/DayAheadPrices"
+      }
+    ],
+    related: [
+      "spotprisstyrning",
+      "kvartspris",
+      "batteriets-intaktskallor",
+      "sjalvforbrukning"
+    ],
+    questions: [
+      "solceller-vid-minuspris",
+      "ersattning-for-sald-solel"
+    ],
+    links: [
+      {
+        href: "/kalkylator",
+        label: "Räkna på batteriet i kalkylatorn"
+      }
+    ],
+    updatedAt: "2026-12-28"
+  },
+  {
     slug: "vilket-solcellsbatteri-ar-bast",
     group: "grunder",
     term: "Jämföra hembatterier",
@@ -308,6 +456,13 @@ export const CONCEPTS: BatteryConcept[] = [
         ]
       },
       {
+        h2: "Hur länge räcker ett hembatteri?",
+        paragraphs: [
+          "Dela batteriets användbara kapacitet i kWh med hur många kW huset drar. Ett hembatteri med 10 kWh användbar kapacitet räcker cirka 10 timmar om huset drar 1 kW, men bara cirka 2 timmar vid 5 kW.",
+          "En villa utan elvärme som använder runt 14 kWh per dygn drar i snitt knappt 0,6 kW. Då räcker 10 kWh i omkring 15 timmar, räknat med 10 procents förluster. En villa med elvärme som drar runt 90 kWh per dygn i januari tömmer samma solcellsbatteri på drygt 2 timmar. Hur många år batteriet håller är en annan fråga, som handlar om livslängd och cykler."
+        ]
+      },
+      {
         h2: "Hur många kWh drar ett hus per dag?",
         paragraphs: [
           "En genomsnittlig villa i Sverige använder ungefär 20 000 kWh per år, enligt Konsumenternas Energimarknadsbyrå. Det blir i snitt cirka 55 kWh per dygn. En villa som inte värms med el använder ofta omkring 5 000 kWh per år, runt 14 kWh per dygn.",
@@ -355,7 +510,9 @@ export const CONCEPTS: BatteryConcept[] = [
       "hur många kwh drar ett hus per år",
       "hur många kwh drar ett normalt hus",
       "hembatteri kwh",
-      "batterilager kwh"
+      "batterilager kwh",
+      "hur länge räcker ett hembatteri",
+      "hur länge räcker ett solcellsbatteri"
     ],
     sources: [
       {
@@ -389,7 +546,8 @@ export const CONCEPTS: BatteryConcept[] = [
       "sa-fungerar-ett-solcellsbatteri",
       "effektavgift",
       "peak-shaving-och-effektvakt",
-      "verkningsgrad"
+      "verkningsgrad",
+      "livslangd-och-cykler"
     ],
     questions: [
       "vad-ar-kwp",
@@ -406,7 +564,7 @@ export const CONCEPTS: BatteryConcept[] = [
         label: "Kalkylator för sol och batteri"
       }
     ],
-    updatedAt: "2026-10-03"
+    updatedAt: "2026-12-28"
   },
   {
     slug: "dimensionering",
@@ -434,7 +592,7 @@ export const CONCEPTS: BatteryConcept[] = [
           "Elsäkerhetsverket råder dig att tänka igenom hur anläggningen ska användas innan du väljer kapacitet:"
         ],
         bullets: [
-          "Mer egen solel: storleken styrs av sommarens överskott och kvällens förbrukning. I tyska fältmätningar gjorde sådana batterier knappt några fulla cykler vintertid.",
+          "Mer egen solel: storleken styrs av sommarens överskott och kvällens förbrukning.",
           "Prisstyrning och effekttoppar: storleken styrs av hur mycket av dygnets förbrukning som ska flyttas från dyra till billiga timmar. Den nyttan kan finnas även på vintern, när solcellerna ger lite.",
           "Backup vid strömavbrott: storleken styrs av vilka laster som ska drivas och hur länge."
         ]
@@ -444,6 +602,13 @@ export const CONCEPTS: BatteryConcept[] = [
         paragraphs: [
           "Optimera Energi dimensionerar efter årsförbrukningen i kWh delad med 200–275, ungefär så många dygn per år som elen är dyr och batteriet gör full nytta. Tanken är att kapaciteten ska räcka för ett helt dygns förbrukning. Företaget loggar kundens timförbrukning, i regel i 14 dagar, innan det föreslår en storlek.",
           "Bedömningarna varierar. HTW Berlin, som testar hembatterier, skriver att kapaciteten ska anpassas efter den egna förbrukningen och att överdimensionering varken är ekonomiskt eller ekologiskt meningsfull, eftersom omvandlings- och standbyförluster äter upp nyttan. HTW utgår från tyska solcellshushåll. Optimera Energis tumregel bygger i stället på hur många dygn per år elen är dyr, och företaget dimensionerar ofta större till hus med elvärme."
+        ]
+      },
+      {
+        h2: "Hur stora solcellsbatterier finns det?",
+        paragraphs: [
+          "De flesta hembatterier byggs av moduler, så storleken kan väljas i steg. I HTW Berlins test 2026 hade de åtta namngivna systemen mellan 6,6 och 15,0 kWh användbar kapacitet, uppbyggda av moduler på 1,7–7,0 kWh.",
+          "Det finns också betydligt större hembatterier. Fox ESS CQ7, som Optimera Energi säljer, har moduler på 7,02 kWh och kan byggas ut till 14 moduler, alltså 98,28 kWh, i en stack."
         ]
       },
       {
@@ -479,7 +644,7 @@ export const CONCEPTS: BatteryConcept[] = [
       },
       {
         q: "Hur stort solcellsbatteri får man ha?",
-        a: "Boverkets regler sätter ingen övre gräns, men har utrymmet mer än 20 kWh sammanlagt ska det som utgångspunkt vara en egen brandcell med möjlighet till brandgasventilation. Energilagret ska också föranmälas till elnätsbolaget, som kan behöva utreda hur det påverkar nätet."
+        a: "Boverkets regler sätter ingen övre gräns, men har utrymmet mer än 20 kWh sammanlagt ska det som utgångspunkt vara en egen brandcell, och utrymmet ska ha brandgasventilation. Energilagret ska också föranmälas till elnätsbolaget, som kan behöva utreda hur det påverkar nätet."
       },
       {
         q: "Räcker ett 10 kWh-batteri?",
@@ -500,7 +665,9 @@ export const CONCEPTS: BatteryConcept[] = [
       "dimensionera solcellsbatteri",
       "hembatteri storlek",
       "batterilager storlek",
-      "hur stort hembatteri får man ha"
+      "hur stort hembatteri får man ha",
+      "hur stora solcellsbatterier finns det",
+      "hur stora hembatterier finns det"
     ],
     sources: [
       {
@@ -519,14 +686,19 @@ export const CONCEPTS: BatteryConcept[] = [
         url: "https://solar.htw-berlin.de/wp-content/uploads/HTW-aquu-Stromspeicher-Inspektion-2026.pdf"
       },
       {
-        title: "Multi-year field measurements of home storage systems and their use in capacity estimation",
-        publisher: "Nature Energy (Figgener m.fl., RWTH Aachen)",
-        url: "https://www.nature.com/articles/s41560-024-01620-9"
-      },
-      {
         title: "Brandcellsindelning",
         publisher: "Boverket",
         url: "https://www.boverket.se/sv/PBL-kunskapsbanken/regler-om-byggande/brandskydd/spridning-inom-byggnad/brandcellsindelning/"
+      },
+      {
+        title: "Brandgasventilation",
+        publisher: "Boverket",
+        url: "https://www.boverket.se/sv/PBL-kunskapsbanken/regler-om-byggande/brandskydd/raddningspersonalens-sakerhet/brandgasventilation/"
+      },
+      {
+        title: "CQ7 Datenblatt (V1.1, juni 2026)",
+        publisher: "Fox ESS",
+        url: "https://de.fox-ess.com/Public/Uploads/uploadfile/files/20260602/DECQ7DatasheetV1.120260602.pdf"
       },
       {
         title: "Så fungerar skattereduktionen för grön teknik",
@@ -556,7 +728,7 @@ export const CONCEPTS: BatteryConcept[] = [
         label: "Testa olika batteristorlekar i kalkylatorn"
       }
     ],
-    updatedAt: "2026-10-03"
+    updatedAt: "2026-12-28"
   },
   {
     slug: "lfp-nmc-och-natriumjon",
@@ -1334,6 +1506,7 @@ export const CONCEPTS: BatteryConcept[] = [
     ],
     related: [
       "kvartspris",
+      "minuspris-pa-el",
       "sjalvforbrukning",
       "verkningsgrad",
       "batteriets-intaktskallor",
@@ -1496,6 +1669,7 @@ export const CONCEPTS: BatteryConcept[] = [
     ],
     related: [
       "spotprisstyrning",
+      "minuspris-pa-el",
       "effektavgift",
       "batteriets-intaktskallor"
     ],
@@ -2977,9 +3151,9 @@ export const CONCEPTS: BatteryConcept[] = [
     slug: "gront-avdrag-for-batteri",
     group: "trygghet",
     term: "Grönt avdrag för batteri",
-    title: "Grönt avdrag för batteri 2026 – regler och villkor",
+    title: "Grönt avdrag för batteri 2026 och 2027 – regler och villkor",
     description: "Batteri till egna solceller ger 50 % grönt avdrag på arbete och material, 48,5 % av totalpriset vid fast pris. Tak 50 000 kr per person och år.",
-    shortAnswer: "Ett batteri som lagrar el från dina egna nätanslutna solceller ger 2026 grönt avdrag på 50 procent av kostnaden för arbete och material, vilket blir 48,5 procent av totalpriset vid fast pris. Taket är 50 000 kronor per person och år. Utan egen elproduktion blir det inget avdrag för batteriet.",
+    shortAnswer: "Ett batteri som lagrar el från dina egna nätanslutna solceller ger grönt avdrag på 50 procent av kostnaden för arbete och material, vilket blir 48,5 procent av totalpriset vid fast pris. Taket är 50 000 kronor per person och år, och inga ändringar är beslutade inför 2027. Utan egen elproduktion blir det inget avdrag för batteriet.",
     sections: [
       {
         h2: "Så räknas avdraget",
@@ -2996,9 +3170,10 @@ export const CONCEPTS: BatteryConcept[] = [
         bullets: [
           "Batteriet ska vara kopplat till en nätansluten anläggning för egen produktion av förnybar el, till exempel solceller, och installeras på samma fastighet som bostaden. Installationer på till exempel samfälld mark godkänns inte.",
           "Batteriet ska helt eller delvis lagra egenproducerad el för senare användning och öka andelen egen el som du använder själv.",
+          "Batteriet får inte lagra el som även går till till exempel en uthyrd bostad eller en ekonomibyggnad. I december 2026 nekade Högsta förvaltningsdomstolen en lantbrukare i Tidaholm avdrag för solcellsbatterier eftersom elen även skulle gå till två ekonomibyggnader, rapporterar Dagens PS.",
           "Det ska bara komma ditt eller dina föräldrars hushåll till del och höra till ett småhus eller en ägarlägenhet som du äger, eller en bostadsrätt som du innehar. För bostadsrätt ska avtalet tecknas med dig, nyttan enbart tillfalla din lägenhet och installationen följa med lägenheten vid en försäljning.",
           "Installationen ska vara färdig och slutbetald, och betalningen elektronisk.",
-          "Frakt, resor, maskiner, projektering samt reparation och underhåll ger inget avdrag. Avdraget kan inte kombineras med rotavdrag, försäkringsersättning eller bidrag för samma åtgärd."
+          "Restid, transportkostnader, maskiner och utrustning, administration, projektering samt reparation och underhåll ger inget avdrag. Avdraget kan inte kombineras med rotavdrag, försäkringsersättning eller bidrag för samma åtgärd."
         ]
       },
       {
@@ -3008,9 +3183,9 @@ export const CONCEPTS: BatteryConcept[] = [
         ]
       },
       {
-        h2: "Finns det bidrag för batteri 2026?",
+        h2: "Finns det bidrag för batteri 2026 eller 2027?",
         paragraphs: [
-          "Nej. Det tidigare statliga bidraget för lagring av egenproducerad el gällde åtgärder som slutfördes senast den 30 juni 2021, och i dag är grönt avdrag stödet för hembatterier. Får du bidrag från stat, kommun eller region för installationen kan du inte samtidigt få grönt avdrag. Eventuella ändringar inför 2027 avgörs i budgeten för 2027."
+          "Nej. Det tidigare statliga bidraget för lagring av egenproducerad el gällde åtgärder som slutfördes senast den 30 juni 2021, och i dag är grönt avdrag stödet för hembatterier. Får du bidrag från stat, kommun eller region för installationen kan du inte samtidigt få grönt avdrag. Inga ändringar av det gröna avdraget är beslutade inför 2027, och avdraget räknas mot taket för det år du betalar för installationen."
         ]
       }
     ],
@@ -3040,8 +3215,12 @@ export const CONCEPTS: BatteryConcept[] = [
         a: "Nej. Skatteverket godkänner inte installation av system för lagring av el utan egen elproduktion. Batteriet måste vara kopplat till en nätansluten anläggning för egen förnybar el."
       },
       {
-        q: "Hur mycket grönt avdrag får man för batteri 2026?",
-        a: "50 procent av arbete och material, vilket blir 48,5 procent av totalpriset vid fast pris. Avdraget är högst 50 000 kronor per person och år, sammanlagt för solceller, batteri och laddbox."
+        q: "Hur mycket grönt avdrag får man för batteri 2026 och 2027?",
+        a: "50 procent av arbete och material, vilket blir 48,5 procent av totalpriset vid fast pris. Avdraget är högst 50 000 kronor per person och år, sammanlagt för solceller, batteri och laddbox. Inga ändringar är beslutade inför 2027."
+      },
+      {
+        q: "Gäller grönt avdrag för batteri 2027?",
+        a: "Ja. Skattereduktionen för grön teknik gäller tills vidare, och inga ändringar är beslutade inför 2027. Avdraget räknas mot taket för det år du betalar för installationen, så den som redan har använt hela taket för 2026 får ett nytt tak på 50 000 kronor 2027."
       },
       {
         q: "Kan batteriet användas till stödtjänster och ändå ge avdrag?",
@@ -3058,7 +3237,9 @@ export const CONCEPTS: BatteryConcept[] = [
       "solcellsbatteri bidrag 2026",
       "hembatteri bidrag 2026",
       "grönt avdrag solceller batteri 2026",
-      "solcellsbatteri avdrag"
+      "solcellsbatteri avdrag",
+      "grönt avdrag batteri 2027",
+      "gäller grönt avdrag 2027"
     ],
     sources: [
       {
@@ -3095,6 +3276,11 @@ export const CONCEPTS: BatteryConcept[] = [
         title: "Batteri utan solceller – 4 frågor om hur du undviker återbetalningskrav",
         publisher: "Elinstallatören",
         url: "https://www.elinstallatoren.se/batteri-utan-solceller-4-fragor-om-hur-du-undviker-aterbetalningskrav/"
+      },
+      {
+        title: "Solcellsbatteriets avdrag stoppas efter ny dom (22 december 2026)",
+        publisher: "Dagens PS",
+        url: "https://www.dagensps.se/privatekonomi/solcellsbatteriets-avdrag-stoppas-efter-ny-dom/"
       }
     ],
     related: [
@@ -3122,6 +3308,6 @@ export const CONCEPTS: BatteryConcept[] = [
         label: "Budgeten 12 november och grönt avdrag 2027"
       }
     ],
-    updatedAt: "2026-10-03"
+    updatedAt: "2026-12-28"
   }
 ];
