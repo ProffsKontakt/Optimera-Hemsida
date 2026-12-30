@@ -63,7 +63,7 @@ export const FAQ_CATEGORIES: FaqCategory[] = [
     items: [
       {
         q: "Hur stort grönt avdrag får jag på solceller och batteri?",
-        a: "Grönt avdrag 2026 är 15 % av arbete och material för solceller och 50 % för batteri och laddbox – vid fast pris 14,55 % respektive 48,5 % av totalpriset. Batteriet ska lagra egen solel för att ge avdrag. Värmepumpar ger i stället ROT-avdrag på 30 % av arbetskostnaden. Taket för grönt avdrag är 50 000 kr per person och år, så två ägare kan dela på två tak. Avdraget dras direkt på fakturan. Budgetpropositionen för 2027 ändrar inte procentsatserna eller taket.",
+        a: "Grönt avdrag är 15 % av arbete och material för solceller och 50 % för batteri och laddbox – vid fast pris 14,55 % respektive 48,5 % av totalpriset. Batteriet ska lagra egen solel för att ge avdrag. Värmepumpar ger i stället ROT-avdrag på 30 % av arbetskostnaden. Taket för grönt avdrag är 50 000 kr per person och år, så två ägare kan dela på två tak. Avdraget dras direkt på fakturan. Budgeten för 2027 ändrar inte procentsatserna eller taket, så samma nivåer gäller 2027.",
       },
       {
         q: "Hur lång är återbetalningstiden för sol och batteri?",
@@ -81,7 +81,7 @@ export const FAQ_CATEGORIES: FaqCategory[] = [
     items: [
       {
         q: "Hur mycket tjänar jag på stödtjänster?",
-        a: "Det varierar. Ett hembatteri säljer oftast FCR-D via en aggregator – Svenska kraftnät betalar aggregatorn, inte villaägaren direkt – och ersättningen sätts på en marknad. Den har fallit med över 90 % från toppåren 2022–2023. Mölndal Energi betalade sina kunder i snitt 52 kr per kW och månad 2025 och cirka 33 kr under januari–juni 2026, exklusive moms. Med en 10 kW-växelriktare blir det cirka 4 000–6 200 kr per år, och under de timmar batteriet är sålt kan det inte användas till annat. Det kräver en styrning som kör stödtjänster, till exempel Energy IQ eller Enequi Core. Vi räknar alltid både med och utan stödtjänster.",
+        a: "Det varierar. Ett hembatteri säljer oftast FCR-D via en aggregator – Svenska kraftnät betalar aggregatorn, inte villaägaren direkt – och ersättningen sätts på en marknad. Den har fallit med över 90 % från toppåren 2022–2023. Mölndal Energi betalade sina kunder i snitt 52 kr per kW och månad 2025 och cirka 33 kr under januari–oktober 2026, exklusive moms. Med en 10 kW-växelriktare blir det cirka 4 000–6 200 kr per år, och under de timmar batteriet är sålt kan det inte användas till annat. Det kräver en styrning som kör stödtjänster, till exempel Energy IQ eller Enequi Core. Vi räknar alltid både med och utan stödtjänster.",
       },
       {
         q: "Kan jag ladda batteriet från elnätet när det är billigt?",
