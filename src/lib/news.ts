@@ -81,6 +81,76 @@ export type NewsArticle = {
 
 export const NEWS: NewsArticle[] = [
   {
+    slug: "blir-det-elstod-i-december-elomrade-4-men-inte-elomrade-3",
+    status: "published",
+    title:
+      "Blir det elstöd i december? Ja i elområde 4 – men elområde 3 hamnar under gränsen efter julens billiga el",
+    excerpt:
+      "Blir det elstöd i december? Ja, men bara i elområde 4. Efter 30 av decembers 31 dagar är snittpriset där 1,92 kronor per kilowattimme, medan elområde 3 har sjunkit till 1,41 kronor efter julveckans låga priser. Därför får elområde 3, där Stockholm och Göteborg ligger, inget elstöd för december, och inte heller elområde 1 och 2. Så mycket blir stödet i område 4, och så betalas elstödet för oktober, november och december ut.",
+    category: "Stöd & avdrag",
+    publishedAt: "2026-12-30",
+    updatedAt: "2026-12-30",
+    readTimeMin: 6,
+    image: {
+      src: "/news/blir-det-elstod-i-december-elomrade-4-men-inte-elomrade-3-grafik.jpg",
+      alt: "Grafik med ett mörkgrönt trähus en snöig vinterkväll, en utslängd julgran lutad mot väggen, en snöskyffel vid trappan och en röd pulka i snön. Ett stapeldiagram visar decembers snittpris den 1–30 december per elområde med en streckad gräns för elstöd vid 1,50 kronor: SE1 0,60, SE2 0,64, SE3 1,41 och SE4 1,92 kronor per kilowattimme. Nyckeltal: 1,92 kronor i elområde 4 över gränsen, 1,41 kronor i elområde 3 under gränsen, cirka 39 öre i elstöd per kWh i elområde 4 för 90 procent av förbrukningen och utbetalning under vårvintern utan ansökan",
+      credit: "Grafik: Optimera Energi · Källa: Nord Pool, Regeringen, Försäkringskassan",
+      creditUrl: "https://data.nordpoolgroup.com/auction/day-ahead/prices?deliveryDate=2026-12-30&currency=SEK&aggregation=Monthly&deliveryAreas=SE1,SE2,SE3,SE4",
+    },
+    searchPhrases: [
+      "blir det elstöd i december",
+      "elstöd område 3 december",
+      "får elområde 3 elstöd",
+      "varför får inte elområde 3 elstöd",
+      "elstöd område 3 och 4",
+      "elstöd område 4 hur mycket",
+      "elstöd oktober november december 2026",
+      "elstöd göteborg",
+    ],
+    sources: [
+      {
+        title: "Förordning om elstöd till konsumenter för oktober–december 2026 (10–11 §§ om december)",
+        publisher: "Regeringen",
+        url: "https://www.regeringen.se/contentassets/4bbcc3b3671740ea9dc5f2c16d5bded7/forordning-om-elstod-till-konsumenter-for-oktober-december-2026.pdf",
+      },
+      {
+        title: "Frågor och svar om elstödet (högkostnadsskyddet)",
+        publisher: "Regeringen",
+        url: "https://www.regeringen.se/regeringens-politik/energi/fragor-och-svar-om-hogkostnadsskyddet-for-el/",
+      },
+      {
+        title: "Regeringen har beslutat om utbetalningarna av elstödet (17 december 2026)",
+        publisher: "Regeringen",
+        url: "https://www.regeringen.se/pressmeddelanden/2026/12/regeringen-har-beslutat-om-utbetalningarna-av-elstodet/",
+      },
+      {
+        title: "Utbetalning av elstöd 2027",
+        publisher: "Försäkringskassan",
+        url: "https://www.forsakringskassan.se/privatperson/utbetalning-av-elstod-2027",
+      },
+      {
+        title: "Dagen före-priser, månadssnitt för SE1–SE4 (december 2026, till och med den 30 december)",
+        publisher: "Nord Pool",
+        url: "https://data.nordpoolgroup.com/auction/day-ahead/prices?deliveryDate=2026-12-30&currency=SEK&aggregation=Monthly&deliveryAreas=SE1,SE2,SE3,SE4",
+      },
+      {
+        title: "Elstödet för december kan bli 0 eller 3 300 kronor – beroende på var du bor (8 december 2026)",
+        publisher: "Dagens PS",
+        url: "https://www.dagensps.se/privatekonomi/elstodet-for-december-kan-bli-0-3-300-kronor-beroende-pa-var-du-bor/",
+      },
+      {
+        title: "Regeringen föreslår återställd elskatt från och med februari 2027 (21 december 2026)",
+        publisher: "Regeringen",
+        url: "https://www.regeringen.se/pressmeddelanden/2026/12/regeringen-foreslar-aterstalld-elskatt-fran-och-med-februari-2027/",
+      },
+      {
+        title: "Extra ändringsbudget för 2027 – Återställd energiskatt på elektrisk kraft för 2027 (prop. 2026/27:34)",
+        publisher: "Sveriges riksdag",
+        url: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/_HE0334/",
+      },
+    ],
+  },
+  {
     slug: "vilka-laddboxar-forbjuds-1-januari-2027-iso-15118-20",
     status: "published",
     title:
