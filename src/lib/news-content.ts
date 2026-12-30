@@ -40,8 +40,8 @@ export type NewsContent = {
 const CONTENT: Record<string, NewsContent> = {
   "blir-det-elstod-i-december-elomrade-4-men-inte-elomrade-3": {
     tldr: [
-      "I elområde 4 blir stödet cirka 39 öre per kWh för 90 procent av förbrukningen, om nyårsafton kostar ungefär som den 30 december. En villa som använder 2 500 kWh får då runt 880 kronor.",
-      "Elområde 3 skulle behöva ett dygnssnitt över 4,20 kronor på nyårsafton för att nå gränsen. Månadens dyraste dag hittills, den 4 december, kostade 3,39 kronor.",
+      "I elområde 4 blir stödet 39 öre per kWh för 90 procent av förbrukningen, räknat enligt förordningen. En villa som använde 2 500 kWh i december får runt 880 kronor.",
+      "Elområde 3 landade 11 öre under gränsen. Under månadens första åtta dagar låg snittet på 1,84 kronor, men den 23–30 december kostade elen i snitt bara 56 öre.",
       "Pengarna för hösten kommer i en klump under vårvintern 2027, utan ansökan. Riksdagen har avsatt två miljarder för 2027, men regeringen har inte beslutat om något stöd för januari.",
     ],
     sections: [
@@ -49,26 +49,26 @@ const CONTENT: Record<string, NewsContent> = {
         h2: "Blir det elstöd i december?",
         body: [
           "Ja, men bara i elområde 4. Enligt förordningen om elstöd för oktober–december 2026 får hushållen stöd för december om det genomsnittliga spotpriset på Nord Pool under månaden överstiger 150 öre per kilowattimme i det elområde där bostaden ligger.",
-          "Efter 30 dagar är snittpriset 1,92 kronor i elområde 4, 1,41 kronor i elområde 3, 0,64 kronor i elområde 2 och 0,60 kronor i elområde 1, enligt elbörsens dagen före-priser. Även om elen skulle kosta noll kronor hela nyårsafton landar december på 1,86 kronor i elområde 4. Nyårsaftonens priser blir kända dagen före, den 30 december.",
+          "Decembers snittpris blev 1,89 kronor i elområde 4, 1,39 kronor i elområde 3, 0,65 kronor i elområde 2 och 0,61 kronor i elområde 1, enligt elbörsens dagen före-priser. Bara elområde 4 ligger alltså över gränsen.",
         ],
       },
       {
         h2: "Varför får inte elområde 3 elstöd för december?",
         body: [
           "Julveckan drog ner snittet. Under decembers första åtta dagar låg priset i elområde 3 på 1,84 kronor, och efter 21 dagar på 1,72 kronor. Men den 23–30 december var snittet bara 0,56 kronor, och på annandag jul och dagen efter låg dygnspriset nära noll, med negativa priser under natten.",
-          "För att elområde 3 ändå ska nå 1,50 kronor krävs ett dygnssnitt på över 4,20 kronor på nyårsafton. Månadens dyraste dag i elområde 3 hittills var den 4 december, med 3,39 kronor.",
-          "Utfallet ligger nära den prognos E.ON gav i början av december: att decemberpriset skulle landa omkring 21 procent under november i elområde 3, vilket enligt Dagens PS beräkning skulle ge ett snitt strax under 1,50 kronor. Novembers snitt var 1,85 kronor, och 1,41 kronor är 24 procent lägre. I elområde 3 ligger bland annat Stockholm och Göteborg.",
+          "Till slut landade elområde 3 på 1,39 kronor, 11 öre under gränsen. Nyårsafton kostade 0,91 kronor i snitt, och månadens dyraste dag var den 4 december, med 3,39 kronor.",
+          "Utfallet ligger nära den prognos E.ON gav i början av december: att decemberpriset skulle landa omkring 21 procent under november i elområde 3, vilket enligt Dagens PS beräkning skulle ge ett snitt strax under 1,50 kronor. Novembers snitt var 1,85 kronor, och 1,39 kronor är 25 procent lägre. I elområde 3 ligger bland annat Stockholm och Göteborg.",
         ],
       },
       {
         h2: "Hur mycket blir elstödet i område 4?",
         body: [
           "Stödet är skillnaden mellan decembers snittpris och 1,50 kronor, för 90 procent av den el hushållet har använt under månaden. Momsen ersätts inte, och förbrukning över 5 000 kilowattimmar i månaden ger inget stöd.",
-          "Blir nyårsaftonens pris ungefär som den 30 december, 0,97 kronor, landar december på 1,89 kronor i elområde 4 och stödet på cirka 39 öre per kilowattimme. Hamnar nyårsaftonens snittpris mellan noll och två kronor blir stödet mellan cirka 36 och 43 öre. Räkneexempel med 39 öre:",
+          "Decembers snittpris i elområde 4 blev 1,89 kronor, så stödet blir 39 öre per kilowattimme, räknat enligt förordningen. Räkneexempel:",
         ],
         bullets: [
-          "Villa som använder 1 500 kWh i december: stöd för 1 350 kWh, cirka 530 kronor.",
-          "Villa som använder 2 500 kWh: stöd för 2 250 kWh, cirka 880 kronor.",
+          "Villa som använde 1 500 kWh i december: stöd för 1 350 kWh, cirka 530 kronor.",
+          "Villa som använde 2 500 kWh: stöd för 2 250 kWh, cirka 880 kronor.",
           "Hela hösten i elområde 4, med 2 000 kWh i oktober och 2 500 kWh i både november och december: 126 kronor för oktober, 2 565 för november och cirka 880 för december, sammanlagt runt 3 570 kronor.",
           "Elområde 3 får bara stöd för november, 35 öre per kWh: cirka 790 kronor för en villa som använde 2 500 kWh.",
         ],
@@ -91,7 +91,7 @@ const CONTENT: Record<string, NewsContent> = {
       {
         h2: "Vad betyder det för din kalkyl?",
         body: [
-          "Elstödet kommer i efterhand och täcker bara en del av kostnaden. I elområde 4 kostade själva spotpriset i december cirka 1,92 kronor per kilowattimme, 2,40 kronor med moms, medan stödet blir runt 39 öre. Räkna inte med stöd för januari förrän ett beslut finns.",
+          "Elstödet kommer i efterhand och täcker bara en del av kostnaden. I elområde 4 kostade själva spotpriset i december i snitt 1,89 kronor per kilowattimme, 2,36 kronor med moms, medan stödet blir 39 öre. Räkna inte med stöd för januari förrän ett beslut finns.",
           "Stödet räknas på elområdets snittpris, inte på ditt eget. Den som flyttar förbrukning till billiga timmar, med ett batteri eller nattladdning av elbilen, får alltså samma stöd per kilowattimme men betalar mindre för elen.",
           "December visar hur mycket priset kan svänga: i elområde 4 kostade den 4 december i snitt 5,44 kronor per kilowattimme och annandag jul 8 öre. Med kvartspris går det att flytta förbrukning till de billiga timmarna, och just i sådana månader gör det störst skillnad.",
         ],
@@ -100,15 +100,15 @@ const CONTENT: Record<string, NewsContent> = {
     faq: [
       {
         q: "Får elområde 3 elstöd för december?",
-        a: "Nej, om inte nyårsafton blir dyrare än någon annan dag i december. Efter 30 dagar är snittpriset 1,41 kronor, och för att nå 1,50 kronor skulle nyårsafton behöva kosta över 4,20 kronor i snitt. Hushållen i elområde 3 får däremot stöd för november, 35 öre per kWh.",
+        a: "Nej. Decembers snittpris i elområde 3 blev 1,39 kronor, under gränsen på 1,50 kronor. Hushållen i elområde 3 får däremot stöd för november, 35 öre per kWh.",
       },
       {
         q: "Hur mycket elstöd blir det i område 4 för december?",
-        a: "Cirka 39 öre per kWh för 90 procent av förbrukningen, om nyårsaftonens pris blir ungefär som den 30 december. En villa som använder 2 500 kWh får då cirka 880 kronor. Förbrukning över 5 000 kWh i månaden ger inget stöd.",
+        a: "39 öre per kWh för 90 procent av förbrukningen, eftersom decembers snittpris blev 1,89 kronor. En villa som använde 2 500 kWh får cirka 880 kronor. Förbrukning över 5 000 kWh i månaden ger inget stöd.",
       },
       {
         q: "Får man elstöd i Göteborg och Stockholm?",
-        a: "För november, ja: 35 öre per kWh, eftersom snittpriset i elområde 3 blev 1,85 kronor. För december, nej, eftersom snittet i elområde 3 inte når 1,50 kronor. För oktober fick bara elområde 4 stöd.",
+        a: "För november, ja: 35 öre per kWh, eftersom snittpriset i elområde 3 blev 1,85 kronor. För december, nej, eftersom snittet i elområde 3 blev 1,39 kronor. För oktober fick bara elområde 4 stöd.",
       },
       {
         q: "Måste man söka elstödet?",

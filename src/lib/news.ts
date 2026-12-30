@@ -86,16 +86,16 @@ export const NEWS: NewsArticle[] = [
     title:
       "Blir det elstöd i december? Ja i elområde 4 – men elområde 3 hamnar under gränsen efter julens billiga el",
     excerpt:
-      "Blir det elstöd i december? Ja, men bara i elområde 4. Efter 30 av decembers 31 dagar är snittpriset där 1,92 kronor per kilowattimme, medan elområde 3 har sjunkit till 1,41 kronor efter julveckans låga priser. Därför får elområde 3, där Stockholm och Göteborg ligger, inget elstöd för december, och inte heller elområde 1 och 2. Så mycket blir stödet i område 4, och så betalas elstödet för oktober, november och december ut.",
+      "Blir det elstöd i december? Ja, men bara i elområde 4. Decembers snittpris blev 1,89 kronor per kilowattimme där, medan elområde 3 sjönk till 1,39 kronor efter julveckans låga priser. Därför får elområde 3, där Stockholm och Göteborg ligger, inget elstöd för december, och inte heller elområde 1 och 2. Så mycket blir stödet i område 4, och så betalas elstödet för oktober, november och december ut.",
     category: "Stöd & avdrag",
     publishedAt: "2026-12-30",
     updatedAt: "2026-12-30",
     readTimeMin: 6,
     image: {
       src: "/news/blir-det-elstod-i-december-elomrade-4-men-inte-elomrade-3-grafik.jpg",
-      alt: "Grafik med ett mörkgrönt trähus en snöig vinterkväll, en utslängd julgran lutad mot väggen, en snöskyffel vid trappan och en röd pulka i snön. Ett stapeldiagram visar decembers snittpris den 1–30 december per elområde med en streckad gräns för elstöd vid 1,50 kronor: SE1 0,60, SE2 0,64, SE3 1,41 och SE4 1,92 kronor per kilowattimme. Nyckeltal: 1,92 kronor i elområde 4 över gränsen, 1,41 kronor i elområde 3 under gränsen, cirka 39 öre i elstöd per kWh i elområde 4 för 90 procent av förbrukningen och utbetalning under vårvintern utan ansökan",
+      alt: "Grafik med ett mörkgrönt trähus en snöig vinterkväll, en utslängd julgran lutad mot väggen, en snöskyffel vid trappan och en röd pulka i snön. Ett stapeldiagram visar decembers snittpris per elområde med en streckad gräns för elstöd vid 1,50 kronor: SE1 0,61, SE2 0,65, SE3 1,39 och SE4 1,89 kronor per kilowattimme. Nyckeltal: 1,89 kronor i elområde 4 över gränsen, 1,39 kronor i elområde 3 under gränsen, 39 öre i elstöd per kWh i elområde 4 för 90 procent av förbrukningen och utbetalning under vårvintern utan ansökan",
       credit: "Grafik: Optimera Energi · Källa: Nord Pool, Regeringen, Försäkringskassan",
-      creditUrl: "https://data.nordpoolgroup.com/auction/day-ahead/prices?deliveryDate=2026-12-30&currency=SEK&aggregation=Monthly&deliveryAreas=SE1,SE2,SE3,SE4",
+      creditUrl: "https://data.nordpoolgroup.com/auction/day-ahead/prices?deliveryDate=2026-12-31&currency=SEK&aggregation=Monthly&deliveryAreas=SE1,SE2,SE3,SE4",
     },
     searchPhrases: [
       "blir det elstöd i december",
@@ -129,9 +129,9 @@ export const NEWS: NewsArticle[] = [
         url: "https://www.forsakringskassan.se/privatperson/utbetalning-av-elstod-2027",
       },
       {
-        title: "Dagen före-priser, månadssnitt för SE1–SE4 (december 2026, till och med den 30 december)",
+        title: "Dagen före-priser, månadssnitt för SE1–SE4 (december 2026)",
         publisher: "Nord Pool",
-        url: "https://data.nordpoolgroup.com/auction/day-ahead/prices?deliveryDate=2026-12-30&currency=SEK&aggregation=Monthly&deliveryAreas=SE1,SE2,SE3,SE4",
+        url: "https://data.nordpoolgroup.com/auction/day-ahead/prices?deliveryDate=2026-12-31&currency=SEK&aggregation=Monthly&deliveryAreas=SE1,SE2,SE3,SE4",
       },
       {
         title: "Elstödet för december kan bli 0 eller 3 300 kronor – beroende på var du bor (8 december 2026)",
